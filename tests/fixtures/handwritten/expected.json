@@ -1,0 +1,29 @@
+{
+  "written": "by hand on 2026-11-03, before the analyser was run on these files",
+  "inputs": ["activity.jsonl", "more-records.json"],
+  "completeness": "complete",
+  "counts": {
+    "unique_events": 10,
+    "duplicate_occurrences": 1,
+    "credential_groups": 2,
+    "exact_origin_links": 2,
+    "activity_without_usable_key": 1,
+    "unsupported_identity_events": 4,
+    "conflicted_event_ids": 0,
+    "rejected_records": 0,
+    "events_sharing_a_timestamp": 2
+  },
+  "groups": {
+    "000011112222 HWSESSKEY0000000001A": ["hw-a1", "hw-a2", "hw-a3"],
+    "000011112222 HWSESSKEY0000000002B": ["hw-b1", "hw-b2"]
+  },
+  "origins": {
+    "000011112222 HWSESSKEY0000000001A": ["hw-iss-1"],
+    "000011112222 HWSESSKEY0000000002B": ["hw-iss-2"]
+  },
+  "parents": {"hw-iss-1": "arn:aws:iam::000011112222:user/hw-user", "hw-iss-2": "arn:aws:iam::000011112222:user/hw-user"},
+  "ungrouped": {"hw-c1": {"category": "CANDIDATE_ONLY", "candidate_views": [["hw-iss-1"], ["hw-iss-2"]]}},
+  "issuance_status": {"hw-iss-1": "issued", "hw-iss-2": "issued", "hw-iss-3": "failed_request"},
+  "event_times": {"hw-a3": "2026-02-01T10:03:00Z"},
+  "creation_dates": {"hw-a1": "2026-02-01T10:00:00Z", "hw-b1": "2026-02-01T10:00:00Z"}
+}
