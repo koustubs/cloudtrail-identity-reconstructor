@@ -1,0 +1,18 @@
+.venv/
+.local/
+out/
+build/
+dist/
+*.egg-info/
+__pycache__/
+*.pyc
+.pytest_cache/
+src/p08_trace/_build_info.json
+
+# personal notes kept out of the repo
+scoping*.md
+SCOPING*.md
+*ledger*.md
+*LEDGER*.md
+working.md
+WORKING.md
