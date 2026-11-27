@@ -1,0 +1,1604 @@
+{
+ "failed": 0,
+ "items": [
+  {
+   "check": "exit code 0",
+   "condition": "complete",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "groups",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "c1": [
+      "a1",
+      "a2",
+      "a3",
+      "a4",
+      "a5",
+      "a6"
+     ]
+    },
+    "got": {
+     "c1": [
+      "a1",
+      "a2",
+      "a3",
+      "a4",
+      "a5",
+      "a6"
+     ]
+    }
+   },
+   "passed": true,
+   "scenario": "s1"
+  },
+  {
+   "check": "origin c1",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1"
+    },
+    "got": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1",
+     "reason": null,
+     "views": 1
+    }
+   },
+   "passed": true,
+   "scenario": "s1"
+  },
+  {
+   "check": "parent i1",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "principal": "alice"
+    },
+    "got": {
+     "principal": "alice"
+    }
+   },
+   "passed": true,
+   "scenario": "s1"
+  },
+  {
+   "check": "chain c1",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "hops": 1,
+     "nodes": [
+      "alice",
+      "i1",
+      "c1"
+     ],
+     "status": "complete"
+    },
+    "got": {
+     "hops": 1,
+     "nodes": [
+      "alice",
+      "i1",
+      "c1"
+     ],
+     "status": "complete"
+    }
+   },
+   "passed": true,
+   "scenario": "s1"
+  },
+  {
+   "check": "baseline false merge pairs",
+   "condition": "complete",
+   "detail": {
+    "expected": 0,
+    "got": 0
+   },
+   "passed": true,
+   "scenario": "s1"
+  },
+  {
+   "check": "groups",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "c1": [
+      "a1",
+      "a2",
+      "a3"
+     ],
+     "c2": [
+      "b1",
+      "b2",
+      "b3"
+     ]
+    },
+    "got": {
+     "c1": [
+      "a1",
+      "a2",
+      "a3"
+     ],
+     "c2": [
+      "b1",
+      "b2",
+      "b3"
+     ]
+    }
+   },
+   "passed": true,
+   "scenario": "s2"
+  },
+  {
+   "check": "origin c1",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1"
+    },
+    "got": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1",
+     "reason": null,
+     "views": 1
+    }
+   },
+   "passed": true,
+   "scenario": "s2"
+  },
+  {
+   "check": "origin c2",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i2"
+    },
+    "got": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i2",
+     "reason": null,
+     "views": 1
+    }
+   },
+   "passed": true,
+   "scenario": "s2"
+  },
+  {
+   "check": "parent i1",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "principal": "bob"
+    },
+    "got": {
+     "principal": "bob"
+    }
+   },
+   "passed": true,
+   "scenario": "s2"
+  },
+  {
+   "check": "parent i2",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "principal": "bob"
+    },
+    "got": {
+     "principal": "bob"
+    }
+   },
+   "passed": true,
+   "scenario": "s2"
+  },
+  {
+   "check": "baseline false merge pairs",
+   "condition": "complete",
+   "detail": {
+    "expected": 9,
+    "got": 9
+   },
+   "passed": true,
+   "scenario": "s2"
+  },
+  {
+   "check": "groups",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "c1": [
+      "x1",
+      "x2"
+     ],
+     "c2": [
+      "y1",
+      "y2"
+     ],
+     "c3": [
+      "z1",
+      "z2"
+     ]
+    },
+    "got": {
+     "c1": [
+      "x1",
+      "x2"
+     ],
+     "c2": [
+      "y1",
+      "y2"
+     ],
+     "c3": [
+      "z1",
+      "z2"
+     ]
+    }
+   },
+   "passed": true,
+   "scenario": "s3"
+  },
+  {
+   "check": "origin c1",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1"
+    },
+    "got": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1",
+     "reason": null,
+     "views": 1
+    }
+   },
+   "passed": true,
+   "scenario": "s3"
+  },
+  {
+   "check": "origin c2",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i2"
+    },
+    "got": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i2",
+     "reason": null,
+     "views": 1
+    }
+   },
+   "passed": true,
+   "scenario": "s3"
+  },
+  {
+   "check": "origin c3",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "category": "UNRESOLVED",
+     "reason": "no_observed_issuance"
+    },
+    "got": {
+     "category": "UNRESOLVED",
+     "reason": "no_observed_issuance"
+    }
+   },
+   "passed": true,
+   "scenario": "s3"
+  },
+  {
+   "check": "parent i1",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "principal": "carol"
+    },
+    "got": {
+     "principal": "carol"
+    }
+   },
+   "passed": true,
+   "scenario": "s3"
+  },
+  {
+   "check": "parent i2",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "principal": "carol"
+    },
+    "got": {
+     "principal": "carol"
+    }
+   },
+   "passed": true,
+   "scenario": "s3"
+  },
+  {
+   "check": "baseline false merge pairs",
+   "condition": "complete",
+   "detail": {
+    "expected": 12,
+    "got": 12
+   },
+   "passed": true,
+   "scenario": "s3"
+  },
+  {
+   "check": "groups",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "c1": [
+      "i2",
+      "p1"
+     ],
+     "c2": [
+      "q1",
+      "q2",
+      "q3",
+      "q4"
+     ],
+     "c3": [
+      "r1",
+      "r2"
+     ]
+    },
+    "got": {
+     "c1": [
+      "i2",
+      "p1"
+     ],
+     "c2": [
+      "q1",
+      "q2",
+      "q3",
+      "q4"
+     ],
+     "c3": [
+      "r1",
+      "r2"
+     ]
+    }
+   },
+   "passed": true,
+   "scenario": "s4"
+  },
+  {
+   "check": "origin c1",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1"
+    },
+    "got": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1",
+     "reason": null,
+     "views": 1
+    }
+   },
+   "passed": true,
+   "scenario": "s4"
+  },
+  {
+   "check": "origin c2",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i2"
+    },
+    "got": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i2",
+     "reason": null,
+     "views": 1
+    }
+   },
+   "passed": true,
+   "scenario": "s4"
+  },
+  {
+   "check": "origin c3",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i3"
+    },
+    "got": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i3",
+     "reason": null,
+     "views": 1
+    }
+   },
+   "passed": true,
+   "scenario": "s4"
+  },
+  {
+   "check": "parent i1",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "principal": "dave"
+    },
+    "got": {
+     "principal": "dave"
+    }
+   },
+   "passed": true,
+   "scenario": "s4"
+  },
+  {
+   "check": "parent i2",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "credential": "c1"
+    },
+    "got": {
+     "credential": "c1"
+    }
+   },
+   "passed": true,
+   "scenario": "s4"
+  },
+  {
+   "check": "parent i3",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "principal": "erin"
+    },
+    "got": {
+     "principal": "erin"
+    }
+   },
+   "passed": true,
+   "scenario": "s4"
+  },
+  {
+   "check": "chain c1",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "hops": 1,
+     "nodes": [
+      "dave",
+      "i1",
+      "c1"
+     ],
+     "status": "complete"
+    },
+    "got": {
+     "hops": 1,
+     "nodes": [
+      "dave",
+      "i1",
+      "c1"
+     ],
+     "status": "complete"
+    }
+   },
+   "passed": true,
+   "scenario": "s4"
+  },
+  {
+   "check": "chain c2",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "hops": 2,
+     "nodes": [
+      "dave",
+      "i1",
+      "c1",
+      "i2",
+      "c2"
+     ],
+     "status": "complete"
+    },
+    "got": {
+     "hops": 2,
+     "nodes": [
+      "dave",
+      "i1",
+      "c1",
+      "i2",
+      "c2"
+     ],
+     "status": "complete"
+    }
+   },
+   "passed": true,
+   "scenario": "s4"
+  },
+  {
+   "check": "chain c3",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "hops": 1,
+     "nodes": [
+      "erin",
+      "i3",
+      "c3"
+     ],
+     "status": "complete"
+    },
+    "got": {
+     "hops": 1,
+     "nodes": [
+      "erin",
+      "i3",
+      "c3"
+     ],
+     "status": "complete"
+    }
+   },
+   "passed": true,
+   "scenario": "s4"
+  },
+  {
+   "check": "baseline false merge pairs",
+   "condition": "complete",
+   "detail": {
+    "expected": 8,
+    "got": 8
+   },
+   "passed": true,
+   "scenario": "s4"
+  },
+  {
+   "check": "groups",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "c1": [
+      "k1"
+     ],
+     "c2": [
+      "m1",
+      "m2"
+     ],
+     "cx": [
+      "n1"
+     ]
+    },
+    "got": {
+     "c1": [
+      "k1"
+     ],
+     "c2": [
+      "m1",
+      "m2"
+     ],
+     "cx": [
+      "n1"
+     ]
+    }
+   },
+   "passed": true,
+   "scenario": "s5"
+  },
+  {
+   "check": "ungrouped k2",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "candidates": [
+      "i1"
+     ],
+     "category": "CANDIDATE_ONLY"
+    },
+    "got": {
+     "candidates": [
+      "i1"
+     ],
+     "category": "CANDIDATE_ONLY",
+     "reason": "activity_key_missing"
+    }
+   },
+   "passed": true,
+   "scenario": "s5"
+  },
+  {
+   "check": "ungrouped k3",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "candidates": [
+      "i1"
+     ],
+     "category": "CANDIDATE_ONLY"
+    },
+    "got": {
+     "candidates": [
+      "i1"
+     ],
+     "category": "CANDIDATE_ONLY",
+     "reason": "activity_key_missing"
+    }
+   },
+   "passed": true,
+   "scenario": "s5"
+  },
+  {
+   "check": "ungrouped k4",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "candidates": [
+      "i1"
+     ],
+     "category": "CANDIDATE_ONLY"
+    },
+    "got": {
+     "candidates": [
+      "i1"
+     ],
+     "category": "CANDIDATE_ONLY",
+     "reason": "activity_key_missing"
+    }
+   },
+   "passed": true,
+   "scenario": "s5"
+  },
+  {
+   "check": "origin c1",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1"
+    },
+    "got": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1",
+     "reason": null,
+     "views": 1
+    }
+   },
+   "passed": true,
+   "scenario": "s5"
+  },
+  {
+   "check": "origin c2",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "candidates": [
+      "i2"
+     ],
+     "category": "CANDIDATE_ONLY",
+     "reason": "issued_key_missing"
+    },
+    "got": {
+     "candidates": [
+      "i2"
+     ],
+     "category": "CANDIDATE_ONLY",
+     "reason": "issued_key_missing"
+    }
+   },
+   "passed": true,
+   "scenario": "s5"
+  },
+  {
+   "check": "origin cx",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "category": "UNRESOLVED",
+     "reason": "failed_request"
+    },
+    "got": {
+     "category": "UNRESOLVED",
+     "reason": "failed_request"
+    }
+   },
+   "passed": true,
+   "scenario": "s5"
+  },
+  {
+   "check": "parent i1",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "principal": "frank"
+    },
+    "got": {
+     "principal": "frank"
+    }
+   },
+   "passed": true,
+   "scenario": "s5"
+  },
+  {
+   "check": "parent i2",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "principal": "frank"
+    },
+    "got": {
+     "principal": "frank"
+    }
+   },
+   "passed": true,
+   "scenario": "s5"
+  },
+  {
+   "check": "failed_issuance",
+   "condition": "complete",
+   "detail": {
+    "expected": [
+     "i3",
+     "i4"
+    ],
+    "got": [
+     "i3",
+     "i4"
+    ]
+   },
+   "passed": true,
+   "scenario": "s5"
+  },
+  {
+   "check": "baseline false merge pairs",
+   "condition": "complete",
+   "detail": {
+    "expected": 0,
+    "got": 0
+   },
+   "passed": true,
+   "scenario": "s5"
+  },
+  {
+   "check": "groups",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "c1": [
+      "v1",
+      "v2",
+      "v3"
+     ],
+     "c2": [
+      "w1",
+      "w2"
+     ]
+    },
+    "got": {
+     "c1": [
+      "v1",
+      "v2",
+      "v3"
+     ],
+     "c2": [
+      "w1",
+      "w2"
+     ]
+    }
+   },
+   "passed": true,
+   "scenario": "s6"
+  },
+  {
+   "check": "origin c1",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1",
+     "views": 2
+    },
+    "got": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1",
+     "reason": null,
+     "views": 2
+    }
+   },
+   "passed": true,
+   "scenario": "s6"
+  },
+  {
+   "check": "origin c2",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "category": "CONFLICTED",
+     "reason": "context_conflict"
+    },
+    "got": {
+     "category": "CONFLICTED",
+     "issuance": "i2",
+     "reason": "context_conflict",
+     "views": 1
+    }
+   },
+   "passed": true,
+   "scenario": "s6"
+  },
+  {
+   "check": "parent i1",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "principal": "gina"
+    },
+    "got": {
+     "principal": "gina"
+    }
+   },
+   "passed": true,
+   "scenario": "s6"
+  },
+  {
+   "check": "parent i2",
+   "condition": "complete",
+   "detail": {
+    "expected": {
+     "principal": "gina"
+    },
+    "got": {
+     "principal": "gina"
+    }
+   },
+   "passed": true,
+   "scenario": "s6"
+  },
+  {
+   "check": "conflicted_events",
+   "condition": "complete",
+   "detail": {
+    "expected": [
+     "v4"
+    ],
+    "got": [
+     "v4"
+    ]
+   },
+   "passed": true,
+   "scenario": "s6"
+  },
+  {
+   "check": "duplicate occurrences",
+   "condition": "complete",
+   "detail": {
+    "got": 1
+   },
+   "passed": true,
+   "scenario": "s6"
+  },
+  {
+   "check": "baseline false merge pairs",
+   "condition": "complete",
+   "detail": {
+    "expected": 0,
+    "got": 0
+   },
+   "passed": true,
+   "scenario": "s6"
+  },
+  {
+   "check": "exit code 0",
+   "condition": "shuffled-s101",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "exit code 0",
+   "condition": "shuffled-s202",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "exit code 0",
+   "condition": "shuffled-s303",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "exit code 0",
+   "condition": "duplicated-s101",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "exit code 0",
+   "condition": "duplicated-s202",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "exit code 0",
+   "condition": "duplicated-s303",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "exit code 0",
+   "condition": "loss-10-s101",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "exit code 0",
+   "condition": "loss-10-s202",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "exit code 0",
+   "condition": "loss-10-s303",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "exit code 0",
+   "condition": "loss-30-s101",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "exit code 0",
+   "condition": "loss-30-s202",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "exit code 0",
+   "condition": "loss-30-s303",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "exit code 0",
+   "condition": "loss-50-s101",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "exit code 0",
+   "condition": "loss-50-s202",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "exit code 0",
+   "condition": "loss-50-s303",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "exit code 0",
+   "condition": "drop-issuance",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "groups",
+   "condition": "drop-issuance",
+   "detail": {
+    "expected": {
+     "c1": [
+      "a1",
+      "a2",
+      "a3",
+      "a4",
+      "a5",
+      "a6"
+     ]
+    },
+    "got": {
+     "c1": [
+      "a1",
+      "a2",
+      "a3",
+      "a4",
+      "a5",
+      "a6"
+     ]
+    }
+   },
+   "passed": true,
+   "scenario": "s1"
+  },
+  {
+   "check": "origin c1",
+   "condition": "drop-issuance",
+   "detail": {
+    "expected": {
+     "category": "UNRESOLVED",
+     "reason": "no_observed_issuance"
+    },
+    "got": {
+     "category": "UNRESOLVED",
+     "reason": "no_observed_issuance"
+    }
+   },
+   "passed": true,
+   "scenario": "s1"
+  },
+  {
+   "check": "groups",
+   "condition": "drop-issuance",
+   "detail": {
+    "expected": {
+     "c1": [
+      "p1"
+     ],
+     "c2": [
+      "q1",
+      "q2",
+      "q3",
+      "q4"
+     ],
+     "c3": [
+      "r1",
+      "r2"
+     ]
+    },
+    "got": {
+     "c1": [
+      "p1"
+     ],
+     "c2": [
+      "q1",
+      "q2",
+      "q3",
+      "q4"
+     ],
+     "c3": [
+      "r1",
+      "r2"
+     ]
+    }
+   },
+   "passed": true,
+   "scenario": "s4"
+  },
+  {
+   "check": "origin c1",
+   "condition": "drop-issuance",
+   "detail": {
+    "expected": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1"
+    },
+    "got": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1",
+     "reason": null,
+     "views": 1
+    }
+   },
+   "passed": true,
+   "scenario": "s4"
+  },
+  {
+   "check": "origin c2",
+   "condition": "drop-issuance",
+   "detail": {
+    "expected": {
+     "category": "UNRESOLVED",
+     "reason": "no_observed_issuance"
+    },
+    "got": {
+     "category": "UNRESOLVED",
+     "reason": "no_observed_issuance"
+    }
+   },
+   "passed": true,
+   "scenario": "s4"
+  },
+  {
+   "check": "origin c3",
+   "condition": "drop-issuance",
+   "detail": {
+    "expected": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i3"
+    },
+    "got": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i3",
+     "reason": null,
+     "views": 1
+    }
+   },
+   "passed": true,
+   "scenario": "s4"
+  },
+  {
+   "check": "exit code 0",
+   "condition": "drop-field",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "groups",
+   "condition": "drop-field",
+   "detail": {
+    "expected": {
+     "c1": [
+      "a1",
+      "a2",
+      "a3",
+      "a4",
+      "a5",
+      "a6"
+     ]
+    },
+    "got": {
+     "c1": [
+      "a1",
+      "a2",
+      "a3",
+      "a4",
+      "a5",
+      "a6"
+     ]
+    }
+   },
+   "passed": true,
+   "scenario": "s1"
+  },
+  {
+   "check": "origin c1",
+   "condition": "drop-field",
+   "detail": {
+    "expected": {
+     "candidates": [
+      "i1"
+     ],
+     "category": "CANDIDATE_ONLY",
+     "reason": "issued_key_missing"
+    },
+    "got": {
+     "candidates": [
+      "i1"
+     ],
+     "category": "CANDIDATE_ONLY",
+     "reason": "issued_key_missing"
+    }
+   },
+   "passed": true,
+   "scenario": "s1"
+  },
+  {
+   "check": "groups",
+   "condition": "drop-field",
+   "detail": {
+    "expected": {
+     "c1": [
+      "a1",
+      "a3"
+     ],
+     "c2": [
+      "b1",
+      "b2",
+      "b3"
+     ]
+    },
+    "got": {
+     "c1": [
+      "a1",
+      "a3"
+     ],
+     "c2": [
+      "b1",
+      "b2",
+      "b3"
+     ]
+    }
+   },
+   "passed": true,
+   "scenario": "s2"
+  },
+  {
+   "check": "ungrouped a2",
+   "condition": "drop-field",
+   "detail": {
+    "expected": {
+     "candidates": [
+      "i1",
+      "i2"
+     ],
+     "category": "CANDIDATE_ONLY"
+    },
+    "got": {
+     "candidates": [
+      "i1",
+      "i2"
+     ],
+     "category": "CANDIDATE_ONLY",
+     "reason": "activity_key_missing"
+    }
+   },
+   "passed": true,
+   "scenario": "s2"
+  },
+  {
+   "check": "origin c1",
+   "condition": "drop-field",
+   "detail": {
+    "expected": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1"
+    },
+    "got": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1",
+     "reason": null,
+     "views": 1
+    }
+   },
+   "passed": true,
+   "scenario": "s2"
+  },
+  {
+   "check": "origin c2",
+   "condition": "drop-field",
+   "detail": {
+    "expected": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i2"
+    },
+    "got": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i2",
+     "reason": null,
+     "views": 1
+    }
+   },
+   "passed": true,
+   "scenario": "s2"
+  },
+  {
+   "check": "groups",
+   "condition": "drop-field",
+   "detail": {
+    "expected": {
+     "c1": [
+      "i2",
+      "p1"
+     ],
+     "c2": [
+      "q1",
+      "q3",
+      "q4"
+     ],
+     "c3": [
+      "r1",
+      "r2"
+     ]
+    },
+    "got": {
+     "c1": [
+      "i2",
+      "p1"
+     ],
+     "c2": [
+      "q1",
+      "q3",
+      "q4"
+     ],
+     "c3": [
+      "r1",
+      "r2"
+     ]
+    }
+   },
+   "passed": true,
+   "scenario": "s4"
+  },
+  {
+   "check": "ungrouped q2",
+   "condition": "drop-field",
+   "detail": {
+    "expected": {
+     "candidates": [
+      "i2",
+      "i3"
+     ],
+     "category": "CANDIDATE_ONLY"
+    },
+    "got": {
+     "candidates": [
+      "i2",
+      "i3"
+     ],
+     "category": "CANDIDATE_ONLY",
+     "reason": "activity_key_missing"
+    }
+   },
+   "passed": true,
+   "scenario": "s4"
+  },
+  {
+   "check": "origin c2",
+   "condition": "drop-field",
+   "detail": {
+    "expected": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i2"
+    },
+    "got": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i2",
+     "reason": null,
+     "views": 1
+    }
+   },
+   "passed": true,
+   "scenario": "s4"
+  },
+  {
+   "check": "exit code 0",
+   "condition": "relabel-s202",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "exit code 0",
+   "condition": "relabel-s303",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "exit code 0",
+   "condition": "relabel-s404",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "same relationships as complete",
+   "condition": "shuffled-s101",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "same relationships as complete",
+   "condition": "shuffled-s202",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "same relationships as complete",
+   "condition": "shuffled-s303",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "same relationships as complete",
+   "condition": "duplicated-s101",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "duplicate occurrences increased",
+   "condition": "duplicated-s101",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "unique events unchanged",
+   "condition": "duplicated-s101",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "same relationships as complete",
+   "condition": "duplicated-s202",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "duplicate occurrences increased",
+   "condition": "duplicated-s202",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "unique events unchanged",
+   "condition": "duplicated-s202",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "same relationships as complete",
+   "condition": "duplicated-s303",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "duplicate occurrences increased",
+   "condition": "duplicated-s303",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "unique events unchanged",
+   "condition": "duplicated-s303",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "same logical results as complete",
+   "condition": "relabel-s202",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "same logical results as complete",
+   "condition": "relabel-s303",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "same logical results as complete",
+   "condition": "relabel-s404",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "origin false positives",
+   "condition": "complete",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "parent false positives",
+   "condition": "complete",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "grouping false merges",
+   "condition": "complete",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "expected outcome",
+   "condition": "robustness/D2-malformed-json",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "expected outcome",
+   "condition": "robustness/D2-mixed-lines",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "expected outcome",
+   "condition": "robustness/D2-size-and-depth",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "expected outcome",
+   "condition": "robustness/D3-gzip-truncated",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "expected outcome",
+   "condition": "robustness/D3-gzip-bad-crc",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "expected outcome",
+   "condition": "robustness/D3-gzip-oversized",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "expected outcome",
+   "condition": "robustness/C4-unsupported-carriers",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "expected outcome",
+   "condition": "robustness/C4-out-of-profile",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "expected outcome",
+   "condition": "robustness/D6-time-forms",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "expected outcome",
+   "condition": "robustness/C1-conflicting-copies",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "expected outcome",
+   "condition": "robustness/C1-conflicting-copies-reversed",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  },
+  {
+   "check": "expected outcome",
+   "condition": "robustness/C3-account-contradiction",
+   "detail": null,
+   "passed": true,
+   "scenario": null
+  }
+ ],
+ "total": 114
+}

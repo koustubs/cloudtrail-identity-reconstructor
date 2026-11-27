@@ -1,0 +1,16 @@
+{
+ "command": [
+  "p08-trace",
+  "analyse",
+  "--input",
+  "robustness/C1-conflicting-copies/inputs/first.json",
+  "--input",
+  "robustness/C1-conflicting-copies/inputs/second.json",
+  "--output",
+  "robustness/C1-conflicting-copies/analysis"
+ ],
+ "exit_code": 0,
+ "seconds": 0.069,
+ "stderr": "",
+ "stdout": "complete: 1 events, 1 groups, 0 exact origin links -> /home/user/cloudtrail-identity-attribution/evidence/.2026-11-03-r2._brlji76/robustness/C1-conflicting-copies/analysis"
+}

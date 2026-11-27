@@ -1,0 +1,33 @@
+{
+  "ledger": "s4",
+  "title": "two-hop role chain used in two Regions, plus an unrelated session with the same labels and context",
+  "version": 1,
+  "accounts": ["corp"],
+  "users": {
+    "dave": {"account": "corp", "ip": "198.51.100.7", "agent": "aws-cli/2.15.0"},
+    "erin": {"account": "corp", "ip": "198.51.100.7", "agent": "aws-cli/2.15.0"}
+  },
+  "roles": {
+    "hop-a": {"account": "corp", "path": "/"},
+    "hop-b": {"account": "corp", "path": "/chain/stage-2/"}
+  },
+  "credentials": {
+    "dave-key": {"user": "dave"},
+    "erin-key": {"user": "erin"},
+    "c1": {"role": "hop-a", "session": "dave", "issued_by": "i1", "source_identity": "dave"},
+    "c2": {"role": "hop-b", "session": "dave", "issued_by": "i2", "source_identity": "dave"},
+    "c3": {"role": "hop-b", "session": "dave", "issued_by": "i3", "source_identity": "dave"}
+  },
+  "events": [
+    {"id": "i1", "kind": "assume_role", "caller": "dave-key", "issues": "c1", "t": 0, "region": "us-east-1"},
+    {"id": "p1", "kind": "call", "credential": "c1", "t": 30, "region": "us-east-1", "api": "sts:GetCallerIdentity"},
+    {"id": "i2", "kind": "assume_role", "caller": "c1", "issues": "c2", "t": 60, "region": "us-east-1"},
+    {"id": "q1", "kind": "call", "credential": "c2", "t": 90, "region": "us-east-1", "api": "s3:ListBuckets"},
+    {"id": "i3", "kind": "assume_role", "caller": "erin-key", "issues": "c3", "t": 100, "region": "us-east-1"},
+    {"id": "q2", "kind": "call", "credential": "c2", "t": 120, "region": "us-west-2", "api": "ec2:DescribeVpcs"},
+    {"id": "r1", "kind": "call", "credential": "c3", "t": 130, "region": "us-east-1", "api": "s3:ListBuckets"},
+    {"id": "q3", "kind": "call", "credential": "c2", "t": 150, "region": "us-west-2", "api": "ec2:DescribeSubnets"},
+    {"id": "q4", "kind": "call", "credential": "c2", "t": 180, "region": "us-east-1", "api": "kms:ListKeys"},
+    {"id": "r2", "kind": "call", "credential": "c3", "t": 190, "region": "us-east-1", "api": "kms:ListKeys"}
+  ]
+}

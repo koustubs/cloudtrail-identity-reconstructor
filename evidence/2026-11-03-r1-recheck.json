@@ -1,0 +1,1812 @@
+{
+ "evidence": "2026-11-03-r1",
+ "checks": 361,
+ "failed": 0,
+ "items": [
+  {
+   "check": "manifest present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "manifest paths are safe",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "every listed file exists",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "every file matches its hash",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "no unlisted files",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "contract and suite retained with run",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "contract hash matches run.json",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "contract equals the required contract",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "pinned suite",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "pinned expectations",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "pinned robustness",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "pinned scale",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "pinned ledger:s1-single-session.json",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "pinned ledger:s2-overlap.json",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "pinned ledger:s3-sequential.json",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "pinned ledger:s4-role-chain.json",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "pinned ledger:s5-missing-evidence.json",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "pinned ledger:s6-record-identity.json",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "condition inventory matches contract",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness inventory matches contract",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "complete/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "complete/metrics.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "complete/truth/manifest.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "complete/truth/truth.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "complete/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "complete/analysis/report.md present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s101/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s101/metrics.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s101/truth/manifest.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s101/truth/truth.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s101/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s101/analysis/report.md present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s202/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s202/metrics.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s202/truth/manifest.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s202/truth/truth.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s202/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s202/analysis/report.md present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s303/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s303/metrics.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s303/truth/manifest.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s303/truth/truth.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s303/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s303/analysis/report.md present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s101/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s101/metrics.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s101/truth/manifest.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s101/truth/truth.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s101/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s101/analysis/report.md present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s202/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s202/metrics.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s202/truth/manifest.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s202/truth/truth.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s202/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s202/analysis/report.md present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s303/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s303/metrics.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s303/truth/manifest.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s303/truth/truth.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s303/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s303/analysis/report.md present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s101/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s101/metrics.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s101/truth/manifest.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s101/truth/truth.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s101/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s101/analysis/report.md present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s202/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s202/metrics.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s202/truth/manifest.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s202/truth/truth.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s202/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s202/analysis/report.md present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s303/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s303/metrics.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s303/truth/manifest.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s303/truth/truth.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s303/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s303/analysis/report.md present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s101/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s101/metrics.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s101/truth/manifest.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s101/truth/truth.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s101/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s101/analysis/report.md present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s202/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s202/metrics.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s202/truth/manifest.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s202/truth/truth.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s202/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s202/analysis/report.md present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s303/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s303/metrics.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s303/truth/manifest.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s303/truth/truth.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s303/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s303/analysis/report.md present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s101/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s101/metrics.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s101/truth/manifest.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s101/truth/truth.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s101/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s101/analysis/report.md present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s202/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s202/metrics.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s202/truth/manifest.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s202/truth/truth.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s202/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s202/analysis/report.md present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s303/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s303/metrics.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s303/truth/manifest.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s303/truth/truth.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s303/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s303/analysis/report.md present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-issuance/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-issuance/metrics.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-issuance/truth/manifest.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-issuance/truth/truth.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-issuance/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-issuance/analysis/report.md present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-field/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-field/metrics.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-field/truth/manifest.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-field/truth/truth.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-field/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-field/analysis/report.md present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s202/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s202/metrics.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s202/truth/manifest.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s202/truth/truth.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s202/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s202/analysis/report.md present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s303/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s303/metrics.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s303/truth/manifest.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s303/truth/truth.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s303/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s303/analysis/report.md present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s404/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s404/metrics.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s404/truth/manifest.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s404/truth/truth.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s404/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s404/analysis/report.md present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/D2-malformed-json/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/D2-malformed-json/expected.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/D2-malformed-json/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/D2-mixed-lines/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/D2-mixed-lines/expected.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/D2-mixed-lines/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/D2-size-and-depth/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/D2-size-and-depth/expected.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/D2-size-and-depth/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/D3-gzip-truncated/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/D3-gzip-truncated/expected.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/D3-gzip-truncated/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/D3-gzip-bad-crc/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/D3-gzip-bad-crc/expected.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/D3-gzip-bad-crc/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/D3-gzip-oversized/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/D3-gzip-oversized/expected.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/D3-gzip-oversized/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/C4-unsupported-carriers/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/C4-unsupported-carriers/expected.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/C4-unsupported-carriers/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/C4-out-of-profile/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/C4-out-of-profile/expected.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/C4-out-of-profile/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/D6-time-forms/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/D6-time-forms/expected.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/D6-time-forms/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/C1-conflicting-copies/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/C1-conflicting-copies/expected.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/C1-conflicting-copies/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/C1-conflicting-copies-reversed/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/C1-conflicting-copies-reversed/expected.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/C1-conflicting-copies-reversed/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/C3-account-contradiction/run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/C3-account-contradiction/expected.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness/C3-account-contradiction/analysis/analysis.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "run.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "metrics.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "assertions.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "summary.md present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "MANIFEST.json present",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "complete: inputs match the perturbation manifest",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "complete: analysed inputs are retained",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "complete: every cited field resolves and fits its rule",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "complete: principal nodes match the raw caller records",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "complete: parents, actions and chains agree",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "complete: metrics recompute exactly",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "complete: run summary matches condition metrics",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "complete: hand-written expectations hold",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s101: inputs match the perturbation manifest",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s101: analysed inputs are retained",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s101: every cited field resolves and fits its rule",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s101: principal nodes match the raw caller records",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s101: parents, actions and chains agree",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s101: metrics recompute exactly",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s101: run summary matches condition metrics",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s202: inputs match the perturbation manifest",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s202: analysed inputs are retained",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s202: every cited field resolves and fits its rule",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s202: principal nodes match the raw caller records",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s202: parents, actions and chains agree",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s202: metrics recompute exactly",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s202: run summary matches condition metrics",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s303: inputs match the perturbation manifest",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s303: analysed inputs are retained",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s303: every cited field resolves and fits its rule",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s303: principal nodes match the raw caller records",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s303: parents, actions and chains agree",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s303: metrics recompute exactly",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s303: run summary matches condition metrics",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s101: inputs match the perturbation manifest",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s101: analysed inputs are retained",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s101: every cited field resolves and fits its rule",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s101: principal nodes match the raw caller records",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s101: parents, actions and chains agree",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s101: metrics recompute exactly",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s101: run summary matches condition metrics",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s202: inputs match the perturbation manifest",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s202: analysed inputs are retained",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s202: every cited field resolves and fits its rule",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s202: principal nodes match the raw caller records",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s202: parents, actions and chains agree",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s202: metrics recompute exactly",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s202: run summary matches condition metrics",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s303: inputs match the perturbation manifest",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s303: analysed inputs are retained",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s303: every cited field resolves and fits its rule",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s303: principal nodes match the raw caller records",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s303: parents, actions and chains agree",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s303: metrics recompute exactly",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s303: run summary matches condition metrics",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s101: inputs match the perturbation manifest",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s101: analysed inputs are retained",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s101: every cited field resolves and fits its rule",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s101: principal nodes match the raw caller records",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s101: parents, actions and chains agree",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s101: metrics recompute exactly",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s101: run summary matches condition metrics",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s202: inputs match the perturbation manifest",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s202: analysed inputs are retained",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s202: every cited field resolves and fits its rule",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s202: principal nodes match the raw caller records",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s202: parents, actions and chains agree",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s202: metrics recompute exactly",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s202: run summary matches condition metrics",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s303: inputs match the perturbation manifest",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s303: analysed inputs are retained",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s303: every cited field resolves and fits its rule",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s303: principal nodes match the raw caller records",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s303: parents, actions and chains agree",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s303: metrics recompute exactly",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-10-s303: run summary matches condition metrics",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s101: inputs match the perturbation manifest",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s101: analysed inputs are retained",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s101: every cited field resolves and fits its rule",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s101: principal nodes match the raw caller records",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s101: parents, actions and chains agree",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s101: metrics recompute exactly",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s101: run summary matches condition metrics",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s202: inputs match the perturbation manifest",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s202: analysed inputs are retained",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s202: every cited field resolves and fits its rule",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s202: principal nodes match the raw caller records",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s202: parents, actions and chains agree",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s202: metrics recompute exactly",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s202: run summary matches condition metrics",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s303: inputs match the perturbation manifest",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s303: analysed inputs are retained",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s303: every cited field resolves and fits its rule",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s303: principal nodes match the raw caller records",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s303: parents, actions and chains agree",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s303: metrics recompute exactly",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-30-s303: run summary matches condition metrics",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s101: inputs match the perturbation manifest",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s101: analysed inputs are retained",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s101: every cited field resolves and fits its rule",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s101: principal nodes match the raw caller records",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s101: parents, actions and chains agree",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s101: metrics recompute exactly",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s101: run summary matches condition metrics",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s202: inputs match the perturbation manifest",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s202: analysed inputs are retained",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s202: every cited field resolves and fits its rule",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s202: principal nodes match the raw caller records",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s202: parents, actions and chains agree",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s202: metrics recompute exactly",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s202: run summary matches condition metrics",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s303: inputs match the perturbation manifest",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s303: analysed inputs are retained",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s303: every cited field resolves and fits its rule",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s303: principal nodes match the raw caller records",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s303: parents, actions and chains agree",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s303: metrics recompute exactly",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "loss-50-s303: run summary matches condition metrics",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-issuance: inputs match the perturbation manifest",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-issuance: analysed inputs are retained",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-issuance: every cited field resolves and fits its rule",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-issuance: principal nodes match the raw caller records",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-issuance: parents, actions and chains agree",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-issuance: metrics recompute exactly",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-issuance: run summary matches condition metrics",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-issuance: hand-written expectations hold",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-field: inputs match the perturbation manifest",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-field: analysed inputs are retained",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-field: every cited field resolves and fits its rule",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-field: principal nodes match the raw caller records",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-field: parents, actions and chains agree",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-field: metrics recompute exactly",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-field: run summary matches condition metrics",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "drop-field: hand-written expectations hold",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s202: inputs match the perturbation manifest",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s202: analysed inputs are retained",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s202: every cited field resolves and fits its rule",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s202: principal nodes match the raw caller records",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s202: parents, actions and chains agree",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s202: metrics recompute exactly",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s202: run summary matches condition metrics",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s303: inputs match the perturbation manifest",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s303: analysed inputs are retained",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s303: every cited field resolves and fits its rule",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s303: principal nodes match the raw caller records",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s303: parents, actions and chains agree",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s303: metrics recompute exactly",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s303: run summary matches condition metrics",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s404: inputs match the perturbation manifest",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s404: analysed inputs are retained",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s404: every cited field resolves and fits its rule",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s404: principal nodes match the raw caller records",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s404: parents, actions and chains agree",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s404: metrics recompute exactly",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s404: run summary matches condition metrics",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s101: same relationships as complete",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s202: same relationships as complete",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "shuffled-s303: same relationships as complete",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s101: same relationships as complete",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s202: same relationships as complete",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "duplicated-s303: same relationships as complete",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s202: same logical results as complete",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s303: same logical results as complete",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "relabel-s404: same logical results as complete",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "complete: no incorrect exact links or merges",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness D2-malformed-json: outcome matches expected.json",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness D2-mixed-lines: outcome matches expected.json",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness D2-size-and-depth: outcome matches expected.json",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness D3-gzip-truncated: outcome matches expected.json",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness D3-gzip-bad-crc: outcome matches expected.json",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness D3-gzip-oversized: outcome matches expected.json",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness C4-unsupported-carriers: outcome matches expected.json",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness C4-out-of-profile: outcome matches expected.json",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness D6-time-forms: outcome matches expected.json",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness C1-conflicting-copies: outcome matches expected.json",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness C1-conflicting-copies-reversed: outcome matches expected.json",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "robustness C3-account-contradiction: outcome matches expected.json",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "assertions.json totals are consistent",
+   "passed": true,
+   "reason": null
+  },
+  {
+   "check": "run.json claim agrees with the checker",
+   "passed": true,
+   "reason": null
+  }
+ ]
+}

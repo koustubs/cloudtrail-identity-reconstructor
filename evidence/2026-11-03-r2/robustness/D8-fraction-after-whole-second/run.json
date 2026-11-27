@@ -1,0 +1,14 @@
+{
+ "command": [
+  "p08-trace",
+  "analyse",
+  "--input",
+  "robustness/D8-fraction-after-whole-second/inputs/after.json",
+  "--output",
+  "robustness/D8-fraction-after-whole-second/analysis"
+ ],
+ "exit_code": 0,
+ "seconds": 0.071,
+ "stderr": "",
+ "stdout": "complete: 2 events, 1 groups, 1 exact origin links -> /home/user/cloudtrail-identity-attribution/evidence/.2026-11-03-r2._brlji76/robustness/D8-fraction-after-whole-second/analysis"
+}

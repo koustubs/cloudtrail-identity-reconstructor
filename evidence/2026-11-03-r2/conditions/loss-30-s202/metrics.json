@@ -1,0 +1,816 @@
+{
+ "metrics_version": "metrics-v2",
+ "pooled": {
+  "coverage": {
+   "full_chain_observable": {
+    "correct": 12,
+    "of": 13,
+    "value": 0.923077
+   },
+   "full_chain_visible": {
+    "correct": 12,
+    "of": 43,
+    "value": 0.27907
+   },
+   "observable_recovery": {
+    "correct": 16,
+    "of": 16,
+    "value": 1.0
+   },
+   "visible_activity": {
+    "correct": 16,
+    "of": 43,
+    "value": 0.372093
+   }
+  },
+  "grouping": {
+   "baseline": {
+    "correct_pairs": 28,
+    "coverage": 0.977273,
+    "false_merge_pairs": 21,
+    "false_split_pairs": 2,
+    "grouped_items": 43,
+    "items": 44,
+    "precision": 0.571429,
+    "predicted_pairs": 49,
+    "recall": 0.933333,
+    "true_pairs": 30
+   },
+   "main": {
+    "correct_pairs": 22,
+    "coverage": 0.909091,
+    "false_merge_pairs": 0,
+    "false_split_pairs": 8,
+    "grouped_items": 40,
+    "items": 44,
+    "precision": 1.0,
+    "predicted_pairs": 22,
+    "recall": 0.733333,
+    "true_pairs": 30
+   }
+  },
+  "origin_edges": {
+   "eligible_edges": 16,
+   "fn": 5,
+   "fp": 0,
+   "lost_issuance_record": 9,
+   "lost_no_retained_activity": 7,
+   "precision": 1.0,
+   "predicted": 11,
+   "recall": 0.6875,
+   "tp": 11,
+   "true_edges": 32
+  },
+  "parent_edges": {
+   "eligible_edges": 21,
+   "fn": 5,
+   "fp": 0,
+   "lost_caller_view": 1,
+   "lost_issuance_record": 9,
+   "precision": 1.0,
+   "predicted": 16,
+   "recall": 0.761905,
+   "tp": 16,
+   "true_edges": 31
+  },
+  "removed": {
+   "activity": 15,
+   "assumed_role_events": 15,
+   "events": 28,
+   "issuance": 13,
+   "of_events": 98
+  },
+  "weighting": "pooled values are summed counts across scenarios, not averages of per-scenario rates"
+ },
+ "scenarios": {
+  "s1": {
+   "coverage": {
+    "full_chain_observable": {
+     "correct": 0,
+     "of": 0,
+     "value": "not_applicable"
+    },
+    "full_chain_visible": {
+     "correct": 0,
+     "of": 5,
+     "value": 0.0
+    },
+    "observable_recovery": {
+     "correct": 0,
+     "of": 0,
+     "value": "not_applicable"
+    },
+    "visible_activity": {
+     "correct": 0,
+     "of": 5,
+     "value": 0.0
+    }
+   },
+   "grouping": {
+    "baseline": {
+     "correct_pairs": 10,
+     "coverage": 1.0,
+     "false_merge_pairs": 0,
+     "false_split_pairs": 0,
+     "grouped_items": 5,
+     "items": 5,
+     "precision": 1.0,
+     "predicted_pairs": 10,
+     "recall": 1.0,
+     "true_pairs": 10
+    },
+    "main": {
+     "correct_pairs": 10,
+     "coverage": 1.0,
+     "false_merge_pairs": 0,
+     "false_split_pairs": 0,
+     "grouped_items": 5,
+     "items": 5,
+     "precision": 1.0,
+     "predicted_pairs": 10,
+     "recall": 1.0,
+     "true_pairs": 10
+    }
+   },
+   "origin_edges": {
+    "eligible_edges": 0,
+    "fn": 0,
+    "fp": 0,
+    "lost_issuance_record": 1,
+    "lost_no_retained_activity": 0,
+    "precision": "not_applicable",
+    "predicted": 0,
+    "recall": "not_applicable",
+    "tp": 0,
+    "true_edges": 1
+   },
+   "parent_edges": {
+    "eligible_edges": 0,
+    "fn": 0,
+    "fp": 0,
+    "lost_caller_view": 0,
+    "lost_issuance_record": 1,
+    "precision": "not_applicable",
+    "predicted": 0,
+    "recall": "not_applicable",
+    "tp": 0,
+    "true_edges": 1
+   },
+   "removed": {
+    "activity": 1,
+    "assumed_role_events": 1,
+    "events": 2,
+    "issuance": 1,
+    "of_events": 7
+   }
+  },
+  "s2": {
+   "coverage": {
+    "full_chain_observable": {
+     "correct": 2,
+     "of": 2,
+     "value": 1.0
+    },
+    "full_chain_visible": {
+     "correct": 2,
+     "of": 5,
+     "value": 0.4
+    },
+    "observable_recovery": {
+     "correct": 2,
+     "of": 2,
+     "value": 1.0
+    },
+    "visible_activity": {
+     "correct": 2,
+     "of": 5,
+     "value": 0.4
+    }
+   },
+   "grouping": {
+    "baseline": {
+     "correct_pairs": 4,
+     "coverage": 1.0,
+     "false_merge_pairs": 6,
+     "false_split_pairs": 0,
+     "grouped_items": 5,
+     "items": 5,
+     "precision": 0.4,
+     "predicted_pairs": 10,
+     "recall": 1.0,
+     "true_pairs": 4
+    },
+    "main": {
+     "correct_pairs": 4,
+     "coverage": 1.0,
+     "false_merge_pairs": 0,
+     "false_split_pairs": 0,
+     "grouped_items": 5,
+     "items": 5,
+     "precision": 1.0,
+     "predicted_pairs": 4,
+     "recall": 1.0,
+     "true_pairs": 4
+    }
+   },
+   "origin_edges": {
+    "eligible_edges": 1,
+    "fn": 0,
+    "fp": 0,
+    "lost_issuance_record": 1,
+    "lost_no_retained_activity": 0,
+    "precision": 1.0,
+    "predicted": 1,
+    "recall": 1.0,
+    "tp": 1,
+    "true_edges": 2
+   },
+   "parent_edges": {
+    "eligible_edges": 1,
+    "fn": 0,
+    "fp": 0,
+    "lost_caller_view": 0,
+    "lost_issuance_record": 1,
+    "precision": 1.0,
+    "predicted": 1,
+    "recall": 1.0,
+    "tp": 1,
+    "true_edges": 2
+   },
+   "removed": {
+    "activity": 1,
+    "assumed_role_events": 1,
+    "events": 2,
+    "issuance": 1,
+    "of_events": 8
+   }
+  },
+  "s3": {
+   "coverage": {
+    "full_chain_observable": {
+     "correct": 2,
+     "of": 2,
+     "value": 1.0
+    },
+    "full_chain_visible": {
+     "correct": 2,
+     "of": 5,
+     "value": 0.4
+    },
+    "observable_recovery": {
+     "correct": 2,
+     "of": 2,
+     "value": 1.0
+    },
+    "visible_activity": {
+     "correct": 2,
+     "of": 5,
+     "value": 0.4
+    }
+   },
+   "grouping": {
+    "baseline": {
+     "correct_pairs": 2,
+     "coverage": 1.0,
+     "false_merge_pairs": 8,
+     "false_split_pairs": 0,
+     "grouped_items": 5,
+     "items": 5,
+     "precision": 0.2,
+     "predicted_pairs": 10,
+     "recall": 1.0,
+     "true_pairs": 2
+    },
+    "main": {
+     "correct_pairs": 2,
+     "coverage": 1.0,
+     "false_merge_pairs": 0,
+     "false_split_pairs": 0,
+     "grouped_items": 5,
+     "items": 5,
+     "precision": 1.0,
+     "predicted_pairs": 2,
+     "recall": 1.0,
+     "true_pairs": 2
+    }
+   },
+   "origin_edges": {
+    "eligible_edges": 1,
+    "fn": 0,
+    "fp": 0,
+    "lost_issuance_record": 2,
+    "lost_no_retained_activity": 0,
+    "precision": 1.0,
+    "predicted": 1,
+    "recall": 1.0,
+    "tp": 1,
+    "true_edges": 3
+   },
+   "parent_edges": {
+    "eligible_edges": 1,
+    "fn": 0,
+    "fp": 0,
+    "lost_caller_view": 0,
+    "lost_issuance_record": 1,
+    "precision": 1.0,
+    "predicted": 1,
+    "recall": 1.0,
+    "tp": 1,
+    "true_edges": 2
+   },
+   "removed": {
+    "activity": 1,
+    "assumed_role_events": 1,
+    "events": 2,
+    "issuance": 1,
+    "of_events": 8
+   }
+  },
+  "s4": {
+   "coverage": {
+    "full_chain_observable": {
+     "correct": 0,
+     "of": 0,
+     "value": "not_applicable"
+    },
+    "full_chain_visible": {
+     "correct": 0,
+     "of": 7,
+     "value": 0.0
+    },
+    "observable_recovery": {
+     "correct": 3,
+     "of": 3,
+     "value": 1.0
+    },
+    "visible_activity": {
+     "correct": 3,
+     "of": 7,
+     "value": 0.428571
+    }
+   },
+   "grouping": {
+    "baseline": {
+     "correct_pairs": 5,
+     "coverage": 1.0,
+     "false_merge_pairs": 6,
+     "false_split_pairs": 0,
+     "grouped_items": 7,
+     "items": 7,
+     "precision": 0.454545,
+     "predicted_pairs": 11,
+     "recall": 1.0,
+     "true_pairs": 5
+    },
+    "main": {
+     "correct_pairs": 5,
+     "coverage": 1.0,
+     "false_merge_pairs": 0,
+     "false_split_pairs": 0,
+     "grouped_items": 7,
+     "items": 7,
+     "precision": 1.0,
+     "predicted_pairs": 5,
+     "recall": 1.0,
+     "true_pairs": 5
+    }
+   },
+   "origin_edges": {
+    "eligible_edges": 1,
+    "fn": 0,
+    "fp": 0,
+    "lost_issuance_record": 2,
+    "lost_no_retained_activity": 0,
+    "precision": 1.0,
+    "predicted": 1,
+    "recall": 1.0,
+    "tp": 1,
+    "true_edges": 3
+   },
+   "parent_edges": {
+    "eligible_edges": 1,
+    "fn": 0,
+    "fp": 0,
+    "lost_caller_view": 0,
+    "lost_issuance_record": 2,
+    "precision": 1.0,
+    "predicted": 1,
+    "recall": 1.0,
+    "tp": 1,
+    "true_edges": 3
+   },
+   "removed": {
+    "activity": 1,
+    "assumed_role_events": 1,
+    "events": 3,
+    "issuance": 2,
+    "of_events": 10
+   }
+  },
+  "s5": {
+   "coverage": {
+    "full_chain_observable": {
+     "correct": 1,
+     "of": 1,
+     "value": 1.0
+    },
+    "full_chain_visible": {
+     "correct": 1,
+     "of": 5,
+     "value": 0.2
+    },
+    "observable_recovery": {
+     "correct": 1,
+     "of": 1,
+     "value": 1.0
+    },
+    "visible_activity": {
+     "correct": 1,
+     "of": 5,
+     "value": 0.2
+    }
+   },
+   "grouping": {
+    "baseline": {
+     "correct_pairs": 6,
+     "coverage": 1.0,
+     "false_merge_pairs": 0,
+     "false_split_pairs": 0,
+     "grouped_items": 6,
+     "items": 6,
+     "precision": 1.0,
+     "predicted_pairs": 6,
+     "recall": 1.0,
+     "true_pairs": 6
+    },
+    "main": {
+     "correct_pairs": 0,
+     "coverage": 0.5,
+     "false_merge_pairs": 0,
+     "false_split_pairs": 6,
+     "grouped_items": 3,
+     "items": 6,
+     "precision": "not_applicable",
+     "predicted_pairs": 0,
+     "recall": 0.0,
+     "true_pairs": 6
+    }
+   },
+   "origin_edges": {
+    "eligible_edges": 2,
+    "fn": 1,
+    "fp": 0,
+    "lost_issuance_record": 0,
+    "lost_no_retained_activity": 0,
+    "precision": 1.0,
+    "predicted": 1,
+    "recall": 0.5,
+    "tp": 1,
+    "true_edges": 2
+   },
+   "parent_edges": {
+    "eligible_edges": 2,
+    "fn": 0,
+    "fp": 0,
+    "lost_caller_view": 0,
+    "lost_issuance_record": 0,
+    "precision": 1.0,
+    "predicted": 2,
+    "recall": 1.0,
+    "tp": 2,
+    "true_edges": 2
+   },
+   "removed": {
+    "activity": 1,
+    "assumed_role_events": 1,
+    "events": 3,
+    "issuance": 2,
+    "of_events": 11
+   }
+  },
+  "s6": {
+   "coverage": {
+    "full_chain_observable": {
+     "correct": 2,
+     "of": 2,
+     "value": 1.0
+    },
+    "full_chain_visible": {
+     "correct": 2,
+     "of": 4,
+     "value": 0.5
+    },
+    "observable_recovery": {
+     "correct": 2,
+     "of": 2,
+     "value": 1.0
+    },
+    "visible_activity": {
+     "correct": 2,
+     "of": 4,
+     "value": 0.5
+    }
+   },
+   "grouping": {
+    "baseline": {
+     "correct_pairs": 1,
+     "coverage": 0.75,
+     "false_merge_pairs": 0,
+     "false_split_pairs": 2,
+     "grouped_items": 3,
+     "items": 4,
+     "precision": 1.0,
+     "predicted_pairs": 1,
+     "recall": 0.333333,
+     "true_pairs": 3
+    },
+    "main": {
+     "correct_pairs": 1,
+     "coverage": 0.75,
+     "false_merge_pairs": 0,
+     "false_split_pairs": 2,
+     "grouped_items": 3,
+     "items": 4,
+     "precision": 1.0,
+     "predicted_pairs": 1,
+     "recall": 0.333333,
+     "true_pairs": 3
+    }
+   },
+   "origin_edges": {
+    "eligible_edges": 1,
+    "fn": 0,
+    "fp": 0,
+    "lost_issuance_record": 1,
+    "lost_no_retained_activity": 0,
+    "precision": 1.0,
+    "predicted": 1,
+    "recall": 1.0,
+    "tp": 1,
+    "true_edges": 2
+   },
+   "parent_edges": {
+    "eligible_edges": 1,
+    "fn": 0,
+    "fp": 0,
+    "lost_caller_view": 0,
+    "lost_issuance_record": 1,
+    "precision": 1.0,
+    "predicted": 1,
+    "recall": 1.0,
+    "tp": 1,
+    "true_edges": 2
+   },
+   "removed": {
+    "activity": 2,
+    "assumed_role_events": 2,
+    "events": 3,
+    "issuance": 1,
+    "of_events": 9
+   }
+  },
+  "s7": {
+   "coverage": {
+    "full_chain_observable": {
+     "correct": 3,
+     "of": 4,
+     "value": 0.75
+    },
+    "full_chain_visible": {
+     "correct": 3,
+     "of": 4,
+     "value": 0.75
+    },
+    "observable_recovery": {
+     "correct": 4,
+     "of": 4,
+     "value": 1.0
+    },
+    "visible_activity": {
+     "correct": 4,
+     "of": 4,
+     "value": 1.0
+    }
+   },
+   "grouping": {
+    "baseline": {
+     "correct_pairs": 0,
+     "coverage": 1.0,
+     "false_merge_pairs": 0,
+     "false_split_pairs": 0,
+     "grouped_items": 4,
+     "items": 4,
+     "precision": "not_applicable",
+     "predicted_pairs": 0,
+     "recall": "not_applicable",
+     "true_pairs": 0
+    },
+    "main": {
+     "correct_pairs": 0,
+     "coverage": 1.0,
+     "false_merge_pairs": 0,
+     "false_split_pairs": 0,
+     "grouped_items": 4,
+     "items": 4,
+     "precision": "not_applicable",
+     "predicted_pairs": 0,
+     "recall": "not_applicable",
+     "true_pairs": 0
+    }
+   },
+   "origin_edges": {
+    "eligible_edges": 4,
+    "fn": 0,
+    "fp": 0,
+    "lost_issuance_record": 0,
+    "lost_no_retained_activity": 4,
+    "precision": 1.0,
+    "predicted": 4,
+    "recall": 1.0,
+    "tp": 4,
+    "true_edges": 8
+   },
+   "parent_edges": {
+    "eligible_edges": 7,
+    "fn": 2,
+    "fp": 0,
+    "lost_caller_view": 0,
+    "lost_issuance_record": 1,
+    "precision": 1.0,
+    "predicted": 5,
+    "recall": 0.714286,
+    "tp": 5,
+    "true_edges": 8
+   },
+   "removed": {
+    "activity": 4,
+    "assumed_role_events": 4,
+    "events": 5,
+    "issuance": 1,
+    "of_events": 16
+   }
+  },
+  "s8": {
+   "coverage": {
+    "full_chain_observable": {
+     "correct": 1,
+     "of": 1,
+     "value": 1.0
+    },
+    "full_chain_visible": {
+     "correct": 1,
+     "of": 3,
+     "value": 0.333333
+    },
+    "observable_recovery": {
+     "correct": 1,
+     "of": 1,
+     "value": 1.0
+    },
+    "visible_activity": {
+     "correct": 1,
+     "of": 3,
+     "value": 0.333333
+    }
+   },
+   "grouping": {
+    "baseline": {
+     "correct_pairs": 0,
+     "coverage": 1.0,
+     "false_merge_pairs": 0,
+     "false_split_pairs": 0,
+     "grouped_items": 3,
+     "items": 3,
+     "precision": "not_applicable",
+     "predicted_pairs": 0,
+     "recall": "not_applicable",
+     "true_pairs": 0
+    },
+    "main": {
+     "correct_pairs": 0,
+     "coverage": 1.0,
+     "false_merge_pairs": 0,
+     "false_split_pairs": 0,
+     "grouped_items": 3,
+     "items": 3,
+     "precision": "not_applicable",
+     "predicted_pairs": 0,
+     "recall": "not_applicable",
+     "true_pairs": 0
+    }
+   },
+   "origin_edges": {
+    "eligible_edges": 3,
+    "fn": 2,
+    "fp": 0,
+    "lost_issuance_record": 0,
+    "lost_no_retained_activity": 3,
+    "precision": 1.0,
+    "predicted": 1,
+    "recall": 0.333333,
+    "tp": 1,
+    "true_edges": 6
+   },
+   "parent_edges": {
+    "eligible_edges": 5,
+    "fn": 3,
+    "fp": 0,
+    "lost_caller_view": 1,
+    "lost_issuance_record": 0,
+    "precision": 1.0,
+    "predicted": 2,
+    "recall": 0.4,
+    "tp": 2,
+    "true_edges": 6
+   },
+   "removed": {
+    "activity": 3,
+    "assumed_role_events": 3,
+    "events": 5,
+    "issuance": 2,
+    "of_events": 18
+   }
+  },
+  "s9": {
+   "coverage": {
+    "full_chain_observable": {
+     "correct": 1,
+     "of": 1,
+     "value": 1.0
+    },
+    "full_chain_visible": {
+     "correct": 1,
+     "of": 5,
+     "value": 0.2
+    },
+    "observable_recovery": {
+     "correct": 1,
+     "of": 1,
+     "value": 1.0
+    },
+    "visible_activity": {
+     "correct": 1,
+     "of": 5,
+     "value": 0.2
+    }
+   },
+   "grouping": {
+    "baseline": {
+     "correct_pairs": 0,
+     "coverage": 1.0,
+     "false_merge_pairs": 1,
+     "false_split_pairs": 0,
+     "grouped_items": 5,
+     "items": 5,
+     "precision": 0.0,
+     "predicted_pairs": 1,
+     "recall": "not_applicable",
+     "true_pairs": 0
+    },
+    "main": {
+     "correct_pairs": 0,
+     "coverage": 1.0,
+     "false_merge_pairs": 0,
+     "false_split_pairs": 0,
+     "grouped_items": 5,
+     "items": 5,
+     "precision": "not_applicable",
+     "predicted_pairs": 0,
+     "recall": "not_applicable",
+     "true_pairs": 0
+    }
+   },
+   "origin_edges": {
+    "eligible_edges": 3,
+    "fn": 2,
+    "fp": 0,
+    "lost_issuance_record": 2,
+    "lost_no_retained_activity": 0,
+    "precision": 1.0,
+    "predicted": 1,
+    "recall": 0.333333,
+    "tp": 1,
+    "true_edges": 5
+   },
+   "parent_edges": {
+    "eligible_edges": 3,
+    "fn": 0,
+    "fp": 0,
+    "lost_caller_view": 0,
+    "lost_issuance_record": 2,
+    "precision": 1.0,
+    "predicted": 3,
+    "recall": 1.0,
+    "tp": 3,
+    "true_edges": 5
+   },
+   "removed": {
+    "activity": 1,
+    "assumed_role_events": 1,
+    "events": 3,
+    "issuance": 2,
+    "of_events": 11
+   }
+  }
+ }
+}

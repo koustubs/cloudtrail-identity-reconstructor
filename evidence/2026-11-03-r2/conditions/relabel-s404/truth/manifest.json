@@ -1,0 +1,66 @@
+{
+ "condition": "relabel-s404",
+ "duplicates": [],
+ "field_changes": [],
+ "files": {
+  "events-s1.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 7,
+   "sha256": "988fff19dd60956713c3166684f32afef345ff2647bef38efd63ada9b783a637"
+  },
+  "events-s2.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 8,
+   "sha256": "eca4d1bf43fe738a35b10355c7efa72eb937bd64cab546d3c1204d77da78a010"
+  },
+  "events-s3.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 8,
+   "sha256": "09d8da9000342b87c0fd44469024c1e77354e1a2a6aa0f8b3293a295b2e14d0f"
+  },
+  "events-s4.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 10,
+   "sha256": "515e0b8f36c6fd17690e766468fc7bd5ac12a9e9caf13cee1ce8ac7025a2d5ed"
+  },
+  "events-s5.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 11,
+   "sha256": "0fb2b4226edbeb847c9cc6dc612b963aa995cdf1da868a24e945b20763513fcc"
+  },
+  "events-s6.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 11,
+   "sha256": "333dc2b493612ce4b7f8ca7f7ea1365dc09b07f2a19cb4ffdc1c2974524fb84c"
+  },
+  "events-s7.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 16,
+   "sha256": "57c5634498a9053593f2327dfe32eec5a41f6fd7531a0722099a4627213f4928"
+  },
+  "events-s8.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 18,
+   "sha256": "fb8aabe176fa8971c27a373a7f1c1150c79fcbac1f2d89381933be3b5675bc18"
+  },
+  "events-s9.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 11,
+   "sha256": "9536c61e3a9eb65bb67f3ed1a835bb2015786d9f81a74da1ddb9b1fd2cca80b7"
+  }
+ },
+ "removed": [],
+ "render_seed": 404,
+ "seed": 404,
+ "style": "alternate",
+ "type": "relabel"
+}

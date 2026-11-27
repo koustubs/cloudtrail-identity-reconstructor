@@ -1,0 +1,17 @@
+{
+ "conflicted": [
+  "rc-act",
+  "rc-iss"
+ ],
+ "counts": {
+  "conflicted_event_ids": 2
+ },
+ "exit": 0,
+ "origins": {
+  "RBKEY000000000000001": {
+   "category": "CONFLICTED",
+   "reason": "record_conflict"
+  }
+ },
+ "state": "complete"
+}

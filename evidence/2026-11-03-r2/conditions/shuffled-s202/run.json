@@ -1,0 +1,18 @@
+{
+ "command": [
+  "p08-trace",
+  "analyse",
+  "--input",
+  "conditions/shuffled-s202/inputs/part-1.json.gz",
+  "--input",
+  "conditions/shuffled-s202/inputs/part-2.jsonl",
+  "--input",
+  "conditions/shuffled-s202/inputs/part-3.json",
+  "--output",
+  "conditions/shuffled-s202/analysis"
+ ],
+ "exit_code": 0,
+ "seconds": 0.104,
+ "stderr": "",
+ "stdout": "complete: 97 events, 33 groups, 23 exact origin links -> /home/user/cloudtrail-identity-attribution/evidence/.2026-11-03-r2._brlji76/conditions/shuffled-s202/analysis"
+}

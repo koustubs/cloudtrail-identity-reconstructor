@@ -1,0 +1,12 @@
+{
+ "event_times": {
+  "f-act": "2026-04-01T09:00:00.25Z"
+ },
+ "exit": 0,
+ "origins": {
+  "RBKEY000000000000001": {
+   "category": "EXACT_KEY_JOIN"
+  }
+ },
+ "state": "complete"
+}

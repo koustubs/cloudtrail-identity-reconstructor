@@ -1,0 +1,117 @@
+{
+ "tool": {
+  "source_commit": "972efec3a71a6800f6dcbf8f783fc730250f5550",
+  "dirty": false
+ },
+ "F1": {
+  "recreated_same_arn": {
+   "principal_nodes": 2,
+   "same_parent_for_both": false,
+   "expected_principal_nodes": 2
+  },
+  "renamed_same_id": {
+   "principal_nodes": 1,
+   "same_parent_for_both": true,
+   "expected_principal_nodes": 1
+  }
+ },
+ "F2": {
+  "assumed_role_id_differs_matching_view_sorts_first": {
+   "category": "CONFLICTED",
+   "reason": "view_conflict",
+   "expected": "CONFLICTED"
+  },
+  "assumed_role_id_differs_contradicting_view_sorts_first": {
+   "category": "CONFLICTED",
+   "reason": "view_conflict",
+   "expected": "CONFLICTED"
+  },
+  "expiration_differs": {
+   "category": "CONFLICTED",
+   "reason": "view_conflict",
+   "expected": "CONFLICTED"
+  },
+  "issued_key_differs": {
+   "category": "CONFLICTED",
+   "reason": "view_conflict",
+   "expected": "CONFLICTED"
+  }
+ },
+ "F3": {
+  "activity_half_second_after": {
+   "category": "EXACT_KEY_JOIN",
+   "reason": null,
+   "expected": "EXACT_KEY_JOIN"
+  },
+  "activity_half_second_before": {
+   "category": "CONFLICTED",
+   "reason": "context_conflict",
+   "expected": "CONFLICTED"
+  },
+  "same_instant_with_offset": {
+   "category": "EXACT_KEY_JOIN",
+   "reason": null,
+   "expected": "EXACT_KEY_JOIN"
+  },
+  "keyless_issuance_after_activity": {
+   "category": "UNRESOLVED",
+   "reason": "no_observed_issuance",
+   "expected": "UNRESOLVED"
+  },
+  "window": {
+   "first": "2026-03-01T12:00:00Z",
+   "last": "2026-03-01T12:00:01.1234567Z",
+   "expected_first": "the early record",
+   "early": "2026-03-01T12:00:00Z"
+  },
+  "nanosecond_input": {
+   "input": "2026-03-01T12:00:01.1234567Z",
+   "normalised": "2026-03-01T12:00:01.1234567Z"
+  }
+ },
+ "F5": {
+  "lower_bound": {
+   "event_time": "0001-01-01T00:00:00+01:00",
+   "exit_code": 0,
+   "analysis_written": true,
+   "traceback": false,
+   "state": "partial",
+   "rejected_by_code": {
+    "time_out_of_range": 1
+   },
+   "valid_record_kept": true
+  },
+  "upper_bound": {
+   "event_time": "9999-12-31T23:59:59-01:00",
+   "exit_code": 0,
+   "analysis_written": true,
+   "traceback": false,
+   "state": "partial",
+   "rejected_by_code": {
+    "time_out_of_range": 1
+   },
+   "valid_record_kept": true
+  }
+ },
+ "F4": {
+  "evaluate_exit": 0,
+  "account-and-principal-id": {
+   "exit_code": 1,
+   "passed": 352,
+   "checks": 361,
+   "expected": "a failed check and exit 1"
+  },
+  "arn": {
+   "exit_code": 1,
+   "passed": 358,
+   "checks": 361,
+   "expected": "a failed check and exit 1"
+  },
+  "parent-endpoint": {
+   "exit_code": 1,
+   "passed": 356,
+   "checks": 361,
+   "expected": "a failed check and exit 1"
+  }
+ }
+}

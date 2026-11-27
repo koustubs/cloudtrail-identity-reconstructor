@@ -1,0 +1,14 @@
+{
+ "command": [
+  "p08-trace",
+  "analyse",
+  "--input",
+  "robustness/D3-gzip-bad-crc/inputs/crc.json.gz",
+  "--output",
+  "robustness/D3-gzip-bad-crc/analysis"
+ ],
+ "exit_code": 2,
+ "seconds": 0.1,
+ "stderr": "",
+ "stdout": "incomplete: 0 events, 0 groups, 0 exact origin links -> /home/user/cloudtrail-identity-attribution/evidence/.2026-11-03-r2._brlji76/robustness/D3-gzip-bad-crc/analysis"
+}

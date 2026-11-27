@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=84"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "p08-trace"
+version = "0.2.0"
+description = "Offline CloudTrail assumed-role credential and issuance attribution"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+p08-trace = "p08_trace.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+p08_trace = ["_build_info.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -p no:cacheprovider"

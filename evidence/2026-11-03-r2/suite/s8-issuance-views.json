@@ -1,0 +1,36 @@
+{
+  "ledger": "s8",
+  "title": "cross-account issuances seen from both accounts where the owner view agrees, leaves a value out, or disagrees",
+  "version": 2,
+  "accounts": ["hub", "spoke"],
+  "users": {"gina": {"account": "hub", "ip": "192.0.2.31", "agent": "aws-cli/2.17.1"}},
+  "roles": {"spoke-reader": {"account": "spoke", "path": "/x-acct/"}},
+  "credentials": {
+    "gina-key": {"user": "gina"},
+    "c1": {"role": "spoke-reader", "session": "g-1", "issued_by": "i1"},
+    "c2": {"role": "spoke-reader", "session": "g-2", "issued_by": "i2", "contradicted": true},
+    "c3": {"role": "spoke-reader", "session": "g-3", "issued_by": "i3", "contradicted": true},
+    "c4": {"role": "spoke-reader", "session": "g-4", "issued_by": "i4"},
+    "c5": {"role": "spoke-reader", "session": "g-5", "issued_by": "i5", "contradicted": true},
+    "c6": {"role": "spoke-reader", "session": "g-6", "issued_by": "i6"}
+  },
+  "events": [
+    {"id": "i1", "kind": "assume_role", "caller": "gina-key", "issues": "c1", "t": 0, "views": "both_accounts"},
+    {"id": "v1", "kind": "call", "credential": "c1", "t": 30, "api": "s3:ListBuckets"},
+    {"id": "i2", "kind": "assume_role", "caller": "gina-key", "issues": "c2", "t": 100, "views": "both_accounts",
+     "owner_view": {"assumed_role_id": "different"}},
+    {"id": "v2", "kind": "call", "credential": "c2", "t": 130, "api": "s3:ListBuckets"},
+    {"id": "i3", "kind": "assume_role", "caller": "gina-key", "issues": "c3", "t": 200, "views": "both_accounts",
+     "owner_view": {"expiration": "different"}},
+    {"id": "v3", "kind": "call", "credential": "c3", "t": 230, "api": "s3:ListBuckets"},
+    {"id": "i4", "kind": "assume_role", "caller": "gina-key", "issues": "c4", "t": 300, "views": "both_accounts",
+     "owner_view": {"issued_key": "absent"}},
+    {"id": "v4", "kind": "call", "credential": "c4", "t": 330, "api": "s3:ListBuckets"},
+    {"id": "i5", "kind": "assume_role", "caller": "gina-key", "issues": "c5", "t": 400, "views": "both_accounts",
+     "owner_view": {"issued_key": "different"}},
+    {"id": "v5", "kind": "call", "credential": "c5", "t": 430, "api": "s3:ListBuckets"},
+    {"id": "i6", "kind": "assume_role", "caller": "gina-key", "issues": "c6", "t": 500, "views": "both_accounts",
+     "owner_view": {"expiration": "absent"}},
+    {"id": "v6", "kind": "call", "credential": "c6", "t": 530, "api": "s3:ListBuckets"}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+ "command": [
+  "p08-trace",
+  "analyse",
+  "--input",
+  "conditions/loss-30-s202/inputs/events-s1.json",
+  "--input",
+  "conditions/loss-30-s202/inputs/events-s2.json",
+  "--input",
+  "conditions/loss-30-s202/inputs/events-s3.json",
+  "--input",
+  "conditions/loss-30-s202/inputs/events-s4.json",
+  "--input",
+  "conditions/loss-30-s202/inputs/events-s5.json",
+  "--input",
+  "conditions/loss-30-s202/inputs/events-s6.json",
+  "--output",
+  "conditions/loss-30-s202/analysis"
+ ],
+ "exit_code": 0,
+ "seconds": 0.089,
+ "stderr": "",
+ "stdout": "complete: 37 events, 14 groups, 5 exact origin links -> /home/user/cloudtrail-identity-attribution/evidence/.2026-11-03-r1.9es8wfo2/conditions/loss-30-s202/analysis"
+}

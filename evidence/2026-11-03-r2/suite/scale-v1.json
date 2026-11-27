@@ -1,0 +1,2 @@
+{"scale": "scale-v1", "seed": 7, "accounts": 3, "users": 20, "roles": 12, "labels": 7, "sessions": 450,
+ "calls_per_session": 40, "chain_every": 5, "spacing": 120, "files": 4}

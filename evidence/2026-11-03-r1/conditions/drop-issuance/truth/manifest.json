@@ -1,0 +1,70 @@
+{
+ "condition": "drop-issuance",
+ "duplicates": [],
+ "field_changes": [],
+ "files": {
+  "events-s1.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 6,
+   "sha256": "37610d1de01d4f34f72ac4a42e306518fd29f3c5ef57b113ef9b42db72134447"
+  },
+  "events-s2.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 8,
+   "sha256": "05f5a664ccb91f44ceee847a5cef74287a76318b39657a14376618fce0a476d3"
+  },
+  "events-s3.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 8,
+   "sha256": "9e230ecb7fec04c27278de58699ae238c5d1317e2209460a79b4d7724d0ed3c8"
+  },
+  "events-s4.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 9,
+   "sha256": "f35189264edf8544b10bb6791374ceeeb756e91e98ab6913fcf5b82bf3166aee"
+  },
+  "events-s5.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 11,
+   "sha256": "9dbece5d59243599a6a953a70125afd3657dd7e66f0db062882e72e5637c8d6f"
+  },
+  "events-s6.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 11,
+   "sha256": "24b212ea8c17bdfef77cea0f3ae81187ebd44ea8dc562375187fb03dcfb2033c"
+  }
+ },
+ "removed": [
+  {
+   "event_id": "c602b2cc-e09d-4523-5c95-2c3869718653",
+   "identity_type": "IAMUser",
+   "kind": "issuance",
+   "logical": "i1",
+   "scenario": "s1"
+  },
+  {
+   "event_id": "8937568a-2337-d3e2-9bdc-7e2fa4a208b0",
+   "identity_type": "AssumedRole",
+   "kind": "issuance",
+   "logical": "i2",
+   "scenario": "s4"
+  }
+ ],
+ "render_seed": 101,
+ "seed": null,
+ "targets": {
+  "s1": [
+   "i1"
+  ],
+  "s4": [
+   "i2"
+  ]
+ },
+ "type": "drop-issuance"
+}

@@ -1,0 +1,29 @@
+{
+ "condition": "shuffled-s303",
+ "duplicates": [],
+ "field_changes": [],
+ "files": {
+  "part-1.json.gz": {
+   "carrier": "records",
+   "gzip": true,
+   "records": 34,
+   "sha256": "f5f0b38070fac16b8304d6338fef6f14bdf73fba76f94999224b918ea79e5e1b"
+  },
+  "part-2.jsonl": {
+   "carrier": "jsonl",
+   "gzip": false,
+   "records": 33,
+   "sha256": "cb622994d9c610fc0d3aacfcefff6703df64f9f187062c892f441bf6b4963261"
+  },
+  "part-3.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 33,
+   "sha256": "cb3adf660f066edfeab52a1108d6ac30b34f6f30d8dfe7793cac367deae26098"
+  }
+ },
+ "removed": [],
+ "render_seed": 101,
+ "seed": 303,
+ "type": "shuffled"
+}

@@ -1,0 +1,17 @@
+{
+ "counts": {
+  "exact_origin_links": 1,
+  "unique_events": 2
+ },
+ "exit": 0,
+ "notes": {
+  "o-act": "creation_date_out_of_range",
+  "o-issue": "expiration_out_of_range"
+ },
+ "origins": {
+  "RBKEY000000000000001": {
+   "category": "EXACT_KEY_JOIN"
+  }
+ },
+ "state": "complete"
+}

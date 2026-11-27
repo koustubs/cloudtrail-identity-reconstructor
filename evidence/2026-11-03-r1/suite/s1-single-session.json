@@ -1,0 +1,22 @@
+{
+  "ledger": "s1",
+  "title": "one IAM user assumes a role with a path and uses it in three Regions",
+  "version": 1,
+  "accounts": ["main"],
+  "users": {"alice": {"account": "main", "ip": "203.0.113.10", "agent": "aws-cli/2.17.1"}},
+  "roles": {"deploy": {"account": "main", "path": "/ops/build/"}},
+  "credentials": {
+    "alice-key": {"user": "alice"},
+    "c1": {"role": "deploy", "session": "build-run", "issued_by": "i1", "source_identity": "alice",
+           "creation_date_style": "basic"}
+  },
+  "events": [
+    {"id": "i1", "kind": "assume_role", "caller": "alice-key", "issues": "c1", "t": 0, "region": "us-east-1"},
+    {"id": "a1", "kind": "call", "credential": "c1", "t": 60, "region": "us-east-1", "api": "s3:ListBuckets"},
+    {"id": "a2", "kind": "call", "credential": "c1", "t": 120, "region": "us-east-1", "api": "ec2:DescribeInstances"},
+    {"id": "a3", "kind": "call", "credential": "c1", "t": 180, "region": "eu-west-1", "api": "ec2:DescribeInstances"},
+    {"id": "a4", "kind": "call", "credential": "c1", "t": 240, "region": "eu-west-1", "api": "s3:ListBuckets"},
+    {"id": "a5", "kind": "call", "credential": "c1", "t": 300, "region": "ap-south-1", "api": "lambda:ListFunctions"},
+    {"id": "a6", "kind": "call", "credential": "c1", "t": 360, "region": "ap-south-1", "api": "iam:GetRole"}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+ "command": [
+  "p08-trace",
+  "analyse",
+  "--input",
+  "robustness/C3-account-contradiction/inputs/c3.json",
+  "--output",
+  "robustness/C3-account-contradiction/analysis"
+ ],
+ "exit_code": 0,
+ "seconds": 0.072,
+ "stderr": "",
+ "stdout": "complete: 2 events, 1 groups, 0 exact origin links -> /home/user/cloudtrail-identity-attribution/evidence/.2026-11-03-r1.9es8wfo2/robustness/C3-account-contradiction/analysis"
+}

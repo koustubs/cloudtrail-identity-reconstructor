@@ -1,0 +1,7 @@
+{
+ "exit": 2,
+ "input_errors": {
+  "bomb.json.gz": "decompressed_too_large"
+ },
+ "state": "incomplete"
+}

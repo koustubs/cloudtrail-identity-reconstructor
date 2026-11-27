@@ -1,0 +1,22 @@
+{
+  "suite": "suite-v1",
+  "contract": "../contracts/contract-v1.json",
+  "expectations": "expectations-v1.json",
+  "robustness": "../robustness/cases-v1.json",
+  "scale": {"spec": "scale-v1.json"},
+  "render_seed": 101,
+  "scenarios": ["s1-single-session.json", "s2-overlap.json", "s3-sequential.json", "s4-role-chain.json",
+                "s5-missing-evidence.json", "s6-record-identity.json"],
+  "conditions": [
+    {"type": "complete"},
+    {"type": "shuffled", "seeds": [101, 202, 303], "files": 3},
+    {"type": "duplicated", "seeds": [101, 202, 303], "fraction": 0.25},
+    {"type": "loss", "rates": [0.1, 0.3, 0.5], "seeds": [101, 202, 303]},
+    {"type": "drop-issuance", "targets": {"s1": ["i1"], "s4": ["i2"]}},
+    {"type": "drop-field", "targets": [
+      {"scenario": "s1", "event": "i1", "field": "issued_key", "state": "absent"},
+      {"scenario": "s4", "event": "q2", "field": "access_key", "state": "empty"},
+      {"scenario": "s2", "event": "a2", "field": "access_key", "state": "null"}]},
+    {"type": "relabel", "seeds": [202, 303, 404]}
+  ]
+}

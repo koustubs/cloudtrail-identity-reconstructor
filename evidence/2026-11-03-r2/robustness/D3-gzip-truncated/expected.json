@@ -1,0 +1,10 @@
+{
+ "counts": {
+  "unique_events": 1
+ },
+ "exit": 2,
+ "input_errors": {
+  "cut.json.gz": "gzip_truncated"
+ },
+ "state": "incomplete"
+}

@@ -1,0 +1,10 @@
+{
+ "counts": {
+  "unique_events": 0
+ },
+ "exit": 2,
+ "input_errors": {
+  "crc.json.gz": "gzip_bad_crc"
+ },
+ "state": "incomplete"
+}

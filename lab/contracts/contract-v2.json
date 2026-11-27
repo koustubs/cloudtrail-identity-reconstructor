@@ -1,0 +1,83 @@
+{
+  "contract": "contract-v2",
+  "suite": "suite-v2",
+  "pinned_sha256": {
+    "suite": "a2671a3cb79444fa01d910cb06771588d9f17a2582f5b9819898349c0fccbd7d",
+    "expectations": "e9365226b77609a226b0273f8c12b5c96768b28c5fd7b886f9d55f0955918109",
+    "robustness": "e622d5874e79a58b3da5371b2133dc8154496a4f818324ef432d5c5a605c0cca",
+    "scale": "a39a5aed22525674e4aa38c93d40a605afeedb1fc85b2e8db66ebf50c69bc80e",
+    "ledger:s1-single-session.json": "25af0c0d841e604716e906b64559ceb51e0ffa0a57a36240a7b84713fc7226db",
+    "ledger:s2-overlap.json": "ab2a4078c0d497bd68afbad9725ce86ea13f6d9bf0f158c2c0beeb0aacb06aa5",
+    "ledger:s3-sequential.json": "c4978bfdbecc660dff1679f7df0b90e2cca6963f4b1f7a60a245a162f721d015",
+    "ledger:s4-role-chain.json": "5c2348a5048100798ca3567e35a36a5ffc72fcef0c10a79e4a4950121ba9d59a",
+    "ledger:s5-missing-evidence.json": "e8266ec49c85da2d8e640c1ce3a508854f1d71fdcf985ddc21b8ecfaef670689",
+    "ledger:s6-record-identity.json": "27ce0a06439b0a7c7d064e4879d5b911250e2cbb8680348ea0943cc2324a9fc6",
+    "ledger:s7-user-lifecycle.json": "a308eff9b8afe9020c1b1964e33b528755f78f2601860340af33152c07de448d",
+    "ledger:s8-issuance-views.json": "40009cdb4afaa724cc75f870c623deef5adf58ff9320f96f3e96a5e763bf669b",
+    "ledger:s9-time-precision.json": "440f40524384dcb12747dd1712d6d07e58ced4db2cf1e4c5e346e0fe6129fb12"
+  },
+  "conditions": [
+    "complete",
+    "shuffled-s101",
+    "shuffled-s202",
+    "shuffled-s303",
+    "duplicated-s101",
+    "duplicated-s202",
+    "duplicated-s303",
+    "loss-10-s101",
+    "loss-10-s202",
+    "loss-10-s303",
+    "loss-30-s101",
+    "loss-30-s202",
+    "loss-30-s303",
+    "loss-50-s101",
+    "loss-50-s202",
+    "loss-50-s303",
+    "drop-issuance",
+    "drop-field",
+    "relabel-s202",
+    "relabel-s303",
+    "relabel-s404"
+  ],
+  "robustness_cases": [
+    "D2-malformed-json",
+    "D2-mixed-lines",
+    "D2-size-and-depth",
+    "D3-gzip-truncated",
+    "D3-gzip-bad-crc",
+    "D3-gzip-oversized",
+    "C4-unsupported-carriers",
+    "C4-out-of-profile",
+    "D6-time-forms",
+    "C1-conflicting-copies",
+    "C1-conflicting-copies-reversed",
+    "C3-account-contradiction",
+    "D7-time-out-of-range",
+    "D7-optional-time-out-of-range",
+    "D8-fraction-after-whole-second",
+    "D8-whole-second-before-fraction",
+    "D8-nanoseconds-kept"
+  ],
+  "condition_files": [
+    "run.json",
+    "metrics.json",
+    "truth/manifest.json",
+    "truth/truth.json",
+    "analysis/analysis.json",
+    "analysis/report.md"
+  ],
+  "robustness_files": [
+    "run.json",
+    "expected.json",
+    "analysis/analysis.json"
+  ],
+  "run_files": [
+    "run.json",
+    "metrics.json",
+    "assertions.json",
+    "summary.md",
+    "MANIFEST.json"
+  ],
+  "metrics_version": "metrics-v2",
+  "expected_assertions_min": 1
+}

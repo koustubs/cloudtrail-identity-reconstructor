@@ -1,0 +1,887 @@
+{
+ "expectations": "expectations-v2",
+ "written": "2026-11-03, s1-s6 copied unchanged from expectations-v1; s7-s9 and the s7 drop-field target written by hand from the ledgers and rules R1-R6 (R2, R3 and R6 at v2), before the corrected analyser was run on them; changed after the first development run: s9 baseline_false_merge_pairs from 0 to 1, because c4 and c5 share the session label night on purpose and the label baseline merges d1 and e1",
+ "notes": "Names are ledger ids. groups maps a credential to the events expected in its group. Candidates are issuance ids. parents gives the expected parent of an issuance: a ledger user, a credential, or the category, reason and candidate users when there is no parent link. principals counts the principal nodes each ledger user maps to and the ARNs listed on them.",
+ "complete": {
+  "s1": {
+   "groups": {
+    "c1": [
+     "a1",
+     "a2",
+     "a3",
+     "a4",
+     "a5",
+     "a6"
+    ]
+   },
+   "origins": {
+    "c1": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1"
+    }
+   },
+   "parents": {
+    "i1": {
+     "principal": "alice"
+    }
+   },
+   "chains": {
+    "c1": {
+     "status": "complete",
+     "hops": 1,
+     "nodes": [
+      "alice",
+      "i1",
+      "c1"
+     ]
+    }
+   },
+   "baseline_false_merge_pairs": 0
+  },
+  "s2": {
+   "groups": {
+    "c1": [
+     "a1",
+     "a2",
+     "a3"
+    ],
+    "c2": [
+     "b1",
+     "b2",
+     "b3"
+    ]
+   },
+   "origins": {
+    "c1": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1"
+    },
+    "c2": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i2"
+    }
+   },
+   "parents": {
+    "i1": {
+     "principal": "bob"
+    },
+    "i2": {
+     "principal": "bob"
+    }
+   },
+   "baseline_false_merge_pairs": 9
+  },
+  "s3": {
+   "groups": {
+    "c1": [
+     "x1",
+     "x2"
+    ],
+    "c2": [
+     "y1",
+     "y2"
+    ],
+    "c3": [
+     "z1",
+     "z2"
+    ]
+   },
+   "origins": {
+    "c1": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1"
+    },
+    "c2": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i2"
+    },
+    "c3": {
+     "category": "UNRESOLVED",
+     "reason": "no_observed_issuance"
+    }
+   },
+   "parents": {
+    "i1": {
+     "principal": "carol"
+    },
+    "i2": {
+     "principal": "carol"
+    }
+   },
+   "baseline_false_merge_pairs": 12
+  },
+  "s4": {
+   "groups": {
+    "c1": [
+     "p1",
+     "i2"
+    ],
+    "c2": [
+     "q1",
+     "q2",
+     "q3",
+     "q4"
+    ],
+    "c3": [
+     "r1",
+     "r2"
+    ]
+   },
+   "origins": {
+    "c1": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1"
+    },
+    "c2": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i2"
+    },
+    "c3": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i3"
+    }
+   },
+   "parents": {
+    "i1": {
+     "principal": "dave"
+    },
+    "i2": {
+     "credential": "c1"
+    },
+    "i3": {
+     "principal": "erin"
+    }
+   },
+   "chains": {
+    "c1": {
+     "status": "complete",
+     "hops": 1,
+     "nodes": [
+      "dave",
+      "i1",
+      "c1"
+     ]
+    },
+    "c2": {
+     "status": "complete",
+     "hops": 2,
+     "nodes": [
+      "dave",
+      "i1",
+      "c1",
+      "i2",
+      "c2"
+     ]
+    },
+    "c3": {
+     "status": "complete",
+     "hops": 1,
+     "nodes": [
+      "erin",
+      "i3",
+      "c3"
+     ]
+    }
+   },
+   "baseline_false_merge_pairs": 8
+  },
+  "s5": {
+   "groups": {
+    "c1": [
+     "k1"
+    ],
+    "c2": [
+     "m1",
+     "m2"
+    ],
+    "cx": [
+     "n1"
+    ]
+   },
+   "ungrouped": {
+    "k2": {
+     "category": "CANDIDATE_ONLY",
+     "candidates": [
+      "i1"
+     ]
+    },
+    "k3": {
+     "category": "CANDIDATE_ONLY",
+     "candidates": [
+      "i1"
+     ]
+    },
+    "k4": {
+     "category": "CANDIDATE_ONLY",
+     "candidates": [
+      "i1"
+     ]
+    }
+   },
+   "origins": {
+    "c1": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1"
+    },
+    "c2": {
+     "category": "CANDIDATE_ONLY",
+     "reason": "issued_key_missing",
+     "candidates": [
+      "i2"
+     ]
+    },
+    "cx": {
+     "category": "UNRESOLVED",
+     "reason": "failed_request"
+    }
+   },
+   "parents": {
+    "i1": {
+     "principal": "frank"
+    },
+    "i2": {
+     "principal": "frank"
+    }
+   },
+   "failed_issuance": [
+    "i3",
+    "i4"
+   ],
+   "baseline_false_merge_pairs": 0
+  },
+  "s6": {
+   "groups": {
+    "c1": [
+     "v1",
+     "v2",
+     "v3"
+    ],
+    "c2": [
+     "w1",
+     "w2"
+    ]
+   },
+   "conflicted_events": [
+    "v4"
+   ],
+   "origins": {
+    "c1": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1",
+     "views": 2
+    },
+    "c2": {
+     "category": "CONFLICTED",
+     "reason": "context_conflict"
+    }
+   },
+   "parents": {
+    "i1": {
+     "principal": "gina"
+    },
+    "i2": {
+     "principal": "gina"
+    }
+   },
+   "duplicate_occurrences_at_least": 1,
+   "baseline_false_merge_pairs": 0
+  },
+  "s7": {
+   "groups": {
+    "c1": [
+     "e1"
+    ],
+    "c2": [
+     "e2"
+    ],
+    "c3": [
+     "e3"
+    ],
+    "c4": [
+     "e4"
+    ],
+    "c5": [
+     "e5"
+    ],
+    "c6": [
+     "e6"
+    ],
+    "c7": [
+     "e7"
+    ],
+    "c8": [
+     "e8"
+    ]
+   },
+   "origins": {
+    "c1": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1"
+    },
+    "c2": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i2"
+    },
+    "c3": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i3"
+    },
+    "c4": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i4"
+    },
+    "c5": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i5"
+    },
+    "c6": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i6"
+    },
+    "c7": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i7"
+    },
+    "c8": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i8"
+    }
+   },
+   "parents": {
+    "i1": {
+     "principal": "bob-old"
+    },
+    "i2": {
+     "principal": "bob-new"
+    },
+    "i3": {
+     "principal": "rob"
+    },
+    "i4": {
+     "principal": "rob"
+    },
+    "i5": {
+     "principal": "ann"
+    },
+    "i6": {
+     "category": "CANDIDATE_ONLY",
+     "reason": "principal_id_missing",
+     "candidates": [
+      "ann"
+     ]
+    },
+    "i7": {
+     "category": "CANDIDATE_ONLY",
+     "reason": "principal_id_missing",
+     "candidates": [
+      "bob-new",
+      "bob-old"
+     ]
+    },
+    "i8": {
+     "category": "CONFLICTED",
+     "reason": "caller_identity_conflict"
+    }
+   },
+   "principals": {
+    "bob-old": {
+     "nodes": 1,
+     "arns": 1
+    },
+    "bob-new": {
+     "nodes": 1,
+     "arns": 1
+    },
+    "rob": {
+     "nodes": 1,
+     "arns": 2
+    },
+    "ann": {
+     "nodes": 1,
+     "arns": 1
+    }
+   },
+   "chains": {
+    "c1": {
+     "status": "complete",
+     "hops": 1,
+     "nodes": [
+      "bob-old",
+      "i1",
+      "c1"
+     ]
+    },
+    "c2": {
+     "status": "complete",
+     "hops": 1,
+     "nodes": [
+      "bob-new",
+      "i2",
+      "c2"
+     ]
+    },
+    "c3": {
+     "status": "complete",
+     "hops": 1,
+     "nodes": [
+      "rob",
+      "i3",
+      "c3"
+     ]
+    },
+    "c4": {
+     "status": "complete",
+     "hops": 1,
+     "nodes": [
+      "rob",
+      "i4",
+      "c4"
+     ]
+    },
+    "c5": {
+     "status": "complete",
+     "hops": 1,
+     "nodes": [
+      "ann",
+      "i5",
+      "c5"
+     ]
+    },
+    "c6": {
+     "status": "incomplete",
+     "hops": 1
+    },
+    "c7": {
+     "status": "incomplete",
+     "hops": 1
+    },
+    "c8": {
+     "status": "incomplete",
+     "hops": 1
+    }
+   },
+   "baseline_false_merge_pairs": 0
+  },
+  "s8": {
+   "groups": {
+    "c1": [
+     "v1"
+    ],
+    "c2": [
+     "v2"
+    ],
+    "c3": [
+     "v3"
+    ],
+    "c4": [
+     "v4"
+    ],
+    "c5": [
+     "v5"
+    ],
+    "c6": [
+     "v6"
+    ]
+   },
+   "origins": {
+    "c1": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1",
+     "views": 2
+    },
+    "c2": {
+     "category": "CONFLICTED",
+     "reason": "view_conflict"
+    },
+    "c3": {
+     "category": "CONFLICTED",
+     "reason": "view_conflict"
+    },
+    "c4": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i4",
+     "views": 2
+    },
+    "c5": {
+     "category": "CONFLICTED",
+     "reason": "view_conflict"
+    },
+    "c6": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i6",
+     "views": 2
+    }
+   },
+   "parents": {
+    "i1": {
+     "principal": "gina"
+    },
+    "i4": {
+     "principal": "gina"
+    },
+    "i6": {
+     "principal": "gina"
+    }
+   },
+   "principals": {
+    "gina": {
+     "nodes": 1,
+     "arns": 1
+    }
+   },
+   "chains": {
+    "c1": {
+     "status": "complete",
+     "hops": 1,
+     "nodes": [
+      "gina",
+      "i1",
+      "c1"
+     ]
+    },
+    "c2": {
+     "status": "incomplete",
+     "hops": 0
+    },
+    "c4": {
+     "status": "complete",
+     "hops": 1,
+     "nodes": [
+      "gina",
+      "i4",
+      "c4"
+     ]
+    },
+    "c6": {
+     "status": "complete",
+     "hops": 1,
+     "nodes": [
+      "gina",
+      "i6",
+      "c6"
+     ]
+    }
+   },
+   "baseline_false_merge_pairs": 0
+  },
+  "s9": {
+   "groups": {
+    "c1": [
+     "a1"
+    ],
+    "c2": [
+     "b1"
+    ],
+    "c3": [
+     "x1",
+     "x2"
+    ],
+    "c4": [
+     "d1"
+    ],
+    "c5": [
+     "e1"
+    ]
+   },
+   "origins": {
+    "c1": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1"
+    },
+    "c2": {
+     "category": "CONFLICTED",
+     "reason": "context_conflict"
+    },
+    "c3": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i3"
+    },
+    "c4": {
+     "category": "CANDIDATE_ONLY",
+     "reason": "issued_key_missing",
+     "candidates": [
+      "i5"
+     ]
+    },
+    "c5": {
+     "category": "CANDIDATE_ONLY",
+     "reason": "issued_key_missing",
+     "candidates": [
+      "i4",
+      "i5"
+     ]
+    }
+   },
+   "parents": {
+    "i1": {
+     "principal": "hal"
+    },
+    "i2": {
+     "principal": "hal"
+    },
+    "i3": {
+     "principal": "hal"
+    },
+    "i4": {
+     "principal": "hal"
+    },
+    "i5": {
+     "principal": "hal"
+    }
+   },
+   "principals": {
+    "hal": {
+     "nodes": 1,
+     "arns": 1
+    }
+   },
+   "chains": {
+    "c1": {
+     "status": "complete",
+     "hops": 1,
+     "nodes": [
+      "hal",
+      "i1",
+      "c1"
+     ]
+    },
+    "c2": {
+     "status": "incomplete",
+     "hops": 0
+    },
+    "c3": {
+     "status": "complete",
+     "hops": 1,
+     "nodes": [
+      "hal",
+      "i3",
+      "c3"
+     ]
+    }
+   },
+   "baseline_false_merge_pairs": 1
+  }
+ },
+ "drop-issuance": {
+  "removed": {
+   "s1": [
+    "i1"
+   ],
+   "s4": [
+    "i2"
+   ]
+  },
+  "s1": {
+   "groups": {
+    "c1": [
+     "a1",
+     "a2",
+     "a3",
+     "a4",
+     "a5",
+     "a6"
+    ]
+   },
+   "origins": {
+    "c1": {
+     "category": "UNRESOLVED",
+     "reason": "no_observed_issuance"
+    }
+   }
+  },
+  "s4": {
+   "groups": {
+    "c1": [
+     "p1"
+    ],
+    "c2": [
+     "q1",
+     "q2",
+     "q3",
+     "q4"
+    ],
+    "c3": [
+     "r1",
+     "r2"
+    ]
+   },
+   "origins": {
+    "c1": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1"
+    },
+    "c2": {
+     "category": "UNRESOLVED",
+     "reason": "no_observed_issuance"
+    },
+    "c3": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i3"
+    }
+   }
+  }
+ },
+ "drop-field": {
+  "removed": {
+   "s1": {
+    "i1": "issued_key:absent"
+   },
+   "s4": {
+    "q2": "access_key:empty"
+   },
+   "s2": {
+    "a2": "access_key:null"
+   },
+   "s7": {
+    "i1": "principal_id:absent"
+   }
+  },
+  "s1": {
+   "groups": {
+    "c1": [
+     "a1",
+     "a2",
+     "a3",
+     "a4",
+     "a5",
+     "a6"
+    ]
+   },
+   "origins": {
+    "c1": {
+     "category": "CANDIDATE_ONLY",
+     "reason": "issued_key_missing",
+     "candidates": [
+      "i1"
+     ]
+    }
+   }
+  },
+  "s2": {
+   "groups": {
+    "c1": [
+     "a1",
+     "a3"
+    ],
+    "c2": [
+     "b1",
+     "b2",
+     "b3"
+    ]
+   },
+   "ungrouped": {
+    "a2": {
+     "category": "CANDIDATE_ONLY",
+     "candidates": [
+      "i1",
+      "i2"
+     ]
+    }
+   },
+   "origins": {
+    "c1": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i1"
+    },
+    "c2": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i2"
+    }
+   }
+  },
+  "s4": {
+   "groups": {
+    "c1": [
+     "p1",
+     "i2"
+    ],
+    "c2": [
+     "q1",
+     "q3",
+     "q4"
+    ],
+    "c3": [
+     "r1",
+     "r2"
+    ]
+   },
+   "ungrouped": {
+    "q2": {
+     "category": "CANDIDATE_ONLY",
+     "candidates": [
+      "i2",
+      "i3"
+     ]
+    }
+   },
+   "origins": {
+    "c2": {
+     "category": "EXACT_KEY_JOIN",
+     "issuance": "i2"
+    }
+   }
+  },
+  "s7": {
+   "parents": {
+    "i1": {
+     "category": "CANDIDATE_ONLY",
+     "reason": "principal_id_missing",
+     "candidates": [
+      "bob-new"
+     ]
+    },
+    "i2": {
+     "principal": "bob-new"
+    },
+    "i7": {
+     "category": "CANDIDATE_ONLY",
+     "reason": "principal_id_missing",
+     "candidates": [
+      "bob-new"
+     ]
+    }
+   },
+   "principals": {
+    "bob-new": {
+     "nodes": 1,
+     "arns": 1
+    },
+    "rob": {
+     "nodes": 1,
+     "arns": 2
+    },
+    "ann": {
+     "nodes": 1,
+     "arns": 1
+    }
+   },
+   "chains": {
+    "c1": {
+     "status": "incomplete",
+     "hops": 1
+    },
+    "c2": {
+     "status": "complete",
+     "hops": 1
+    }
+   }
+  }
+ },
+ "invariance": {
+  "same_relationships_as_complete": [
+   "shuffled",
+   "duplicated"
+  ],
+  "same_logical_results_as_complete": [
+   "relabel"
+  ],
+  "duplicated_has_more_duplicate_occurrences": true
+ },
+ "precision": {
+  "complete": {
+   "origin_false_positives": 0,
+   "parent_false_positives": 0,
+   "grouping_false_merge_pairs": 0
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "counts": {
+  "exact_origin_links": 0
+ },
+ "exit": 0,
+ "origins": {
+  "RBKEY000000000000001": {
+   "category": "CONFLICTED",
+   "reason": "context_conflict"
+  }
+ },
+ "state": "complete"
+}

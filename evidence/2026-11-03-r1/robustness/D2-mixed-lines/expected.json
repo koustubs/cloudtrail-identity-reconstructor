@@ -1,0 +1,16 @@
+{
+ "counts": {
+  "credential_groups": 1,
+  "unique_events": 2
+ },
+ "exit": 0,
+ "rejected_by_code": {
+  "duplicate_key": 1,
+  "invalid_utf8": 1,
+  "missing_field": 1,
+  "non_finite_number": 1,
+  "number_overflow": 1,
+  "wrong_type": 1
+ },
+ "state": "partial"
+}

@@ -1,0 +1,14 @@
+{
+ "command": [
+  "p08-trace",
+  "analyse",
+  "--input",
+  "robustness/D2-mixed-lines/inputs/mixed.jsonl",
+  "--output",
+  "robustness/D2-mixed-lines/analysis"
+ ],
+ "exit_code": 0,
+ "seconds": 0.084,
+ "stderr": "",
+ "stdout": "partial: 2 events, 1 groups, 0 exact origin links -> /home/user/cloudtrail-identity-attribution/evidence/.2026-11-03-r1.9es8wfo2/robustness/D2-mixed-lines/analysis"
+}

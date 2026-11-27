@@ -1,0 +1,92 @@
+{
+ "condition": "drop-field",
+ "duplicates": [],
+ "field_changes": [
+  {
+   "event_id": "c602b2cc-e09d-4523-5c95-2c3869718653",
+   "field": "issued_key",
+   "logical": "i1",
+   "pointer": "/responseElements/credentials/accessKeyId",
+   "scenario": "s1",
+   "state": "absent"
+  },
+  {
+   "event_id": "300ad395-1bc8-94d1-6db0-13c8e4563a57",
+   "field": "access_key",
+   "logical": "a2",
+   "pointer": "/userIdentity/accessKeyId",
+   "scenario": "s2",
+   "state": "null"
+  },
+  {
+   "event_id": "8f7cf286-3a26-7e6a-7cff-675d095fe153",
+   "field": "access_key",
+   "logical": "q2",
+   "pointer": "/userIdentity/accessKeyId",
+   "scenario": "s4",
+   "state": "empty"
+  }
+ ],
+ "files": {
+  "events-s1.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 7,
+   "sha256": "391e5921e6b2f28e38f89eea2e82fe2a92b3aca1023d36ae90fa817bd24899cd"
+  },
+  "events-s2.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 8,
+   "sha256": "6de0bed728617688442357c3b883b018701a9473de6445f7a7b595753df3ca0b"
+  },
+  "events-s3.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 8,
+   "sha256": "9e230ecb7fec04c27278de58699ae238c5d1317e2209460a79b4d7724d0ed3c8"
+  },
+  "events-s4.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 10,
+   "sha256": "6dba21667aa09c8a6ffa5ad960ef734f8478cd83feb55139f8a7c17632b63eab"
+  },
+  "events-s5.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 11,
+   "sha256": "9dbece5d59243599a6a953a70125afd3657dd7e66f0db062882e72e5637c8d6f"
+  },
+  "events-s6.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 11,
+   "sha256": "24b212ea8c17bdfef77cea0f3ae81187ebd44ea8dc562375187fb03dcfb2033c"
+  }
+ },
+ "removed": [],
+ "render_seed": 101,
+ "seed": null,
+ "targets": [
+  {
+   "event": "i1",
+   "field": "issued_key",
+   "scenario": "s1",
+   "state": "absent"
+  },
+  {
+   "event": "q2",
+   "field": "access_key",
+   "scenario": "s4",
+   "state": "empty"
+  },
+  {
+   "event": "a2",
+   "field": "access_key",
+   "scenario": "s2",
+   "state": "null"
+  }
+ ],
+ "type": "drop-field"
+}

@@ -1,0 +1,264 @@
+{
+ "condition": "loss-30-s202",
+ "duplicates": [],
+ "field_changes": [],
+ "files": {
+  "events-s1.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 5,
+   "sha256": "5a7c64af3aa59e15a9e4e14bcc7cef9e2fcae25d88907c15155826d2055c7a45"
+  },
+  "events-s2.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 6,
+   "sha256": "f14cbeaa3ae41b69d93ee69605eec54a57b6372191cd2fc8d38b8111d9a9ac8e"
+  },
+  "events-s3.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 6,
+   "sha256": "0dfd85755259ceaeef84bd0fd37b510857a7d704ff9c72561ae7147763ccaac7"
+  },
+  "events-s4.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 7,
+   "sha256": "0aa617c3ecfd365c540c99ec39f3c03144b14843609c47e7b941d1c9b205dcd9"
+  },
+  "events-s5.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 8,
+   "sha256": "89fc62dfd4fa6df7866f202db27df2b6c73fb086b63c5a8fc5e4a29045f9b3c3"
+  },
+  "events-s6.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 7,
+   "sha256": "b94ee642589f07392ccd9c607ca51a54968f26fb78a15acd8ed5a703709e2c0a"
+  },
+  "events-s7.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 11,
+   "sha256": "9ef49e17bcb8e6d62f5a3b8c4f37ddb8b78189e36eb9a61c84f508c2e524c021"
+  },
+  "events-s8.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 13,
+   "sha256": "a6d326ff5a6903aa689be7f24822a1fe1c3543aab2989631985234c405d35fcd"
+  },
+  "events-s9.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 8,
+   "sha256": "52f6fb175741d8266388b11b533e993b02a8b65b2eee280a40e84a2e2d77cd5d"
+  }
+ },
+ "rate": 0.3,
+ "removed": [
+  {
+   "event_id": "c602b2cc-e09d-4523-5c95-2c3869718653",
+   "identity_type": "IAMUser",
+   "kind": "issuance",
+   "logical": "i1",
+   "scenario": "s1"
+  },
+  {
+   "event_id": "c9afc2eb-db98-9721-240e-ea1f8f8c39d6",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "a2",
+   "scenario": "s1"
+  },
+  {
+   "event_id": "9aa4a004-e376-01c1-7d03-a91f64a7dc99",
+   "identity_type": "IAMUser",
+   "kind": "issuance",
+   "logical": "i1",
+   "scenario": "s2"
+  },
+  {
+   "event_id": "0f7c5891-5c87-0f64-6bbf-30b18b774553",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "b3",
+   "scenario": "s2"
+  },
+  {
+   "event_id": "8b0a4072-1559-3a1f-4124-89b2edaf96a0",
+   "identity_type": "IAMUser",
+   "kind": "issuance",
+   "logical": "i1",
+   "scenario": "s3"
+  },
+  {
+   "event_id": "cfd30761-9cf2-fe54-bc96-0592a8bf5abc",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "x2",
+   "scenario": "s3"
+  },
+  {
+   "event_id": "fe9f4a65-d6b9-e1ba-7142-8ac25c2ac9a1",
+   "identity_type": "IAMUser",
+   "kind": "issuance",
+   "logical": "i1",
+   "scenario": "s4"
+  },
+  {
+   "event_id": "5c1f4286-85fb-f7d0-0234-6eb31593add3",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "q1",
+   "scenario": "s4"
+  },
+  {
+   "event_id": "7471dc77-e7ae-a8a6-4f03-b936d890ce4b",
+   "identity_type": "IAMUser",
+   "kind": "issuance",
+   "logical": "i3",
+   "scenario": "s4"
+  },
+  {
+   "event_id": "c8737a70-f9a3-d60b-381b-48b81729dbc4",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "m1",
+   "scenario": "s5"
+  },
+  {
+   "event_id": "f755fe3b-270d-defb-71ed-da071fd5bb91",
+   "identity_type": "IAMUser",
+   "kind": "issuance",
+   "logical": "i3",
+   "scenario": "s5"
+  },
+  {
+   "event_id": "4184ba53-9285-a91e-7566-f10dcadc7d6c",
+   "identity_type": "IAMUser",
+   "kind": "issuance",
+   "logical": "i4",
+   "scenario": "s5"
+  },
+  {
+   "event_id": "a85068cc-b8b5-9a0b-71e6-cfdb1944b9d0",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "v1",
+   "scenario": "s6"
+  },
+  {
+   "event_id": "da7f08a5-c56b-9d4c-1cf5-62820a91cee1",
+   "identity_type": "IAMUser",
+   "kind": "issuance",
+   "logical": "i2",
+   "scenario": "s6"
+  },
+  {
+   "event_id": "9ecfda60-6295-7b6c-10d2-4e2885ef96da",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "w2",
+   "scenario": "s6"
+  },
+  {
+   "event_id": "c6942374-73e5-5531-268b-5547bd92b86f",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "e1",
+   "scenario": "s7"
+  },
+  {
+   "event_id": "f53e8442-ea74-25fe-2c8c-2ca75024d3ed",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "e2",
+   "scenario": "s7"
+  },
+  {
+   "event_id": "1a95a81e-1d3f-5fad-3a81-0a6f77b10c72",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "e7",
+   "scenario": "s7"
+  },
+  {
+   "event_id": "c5acd60c-cad8-1878-63d5-050cfd4ce2b6",
+   "identity_type": "IAMUser",
+   "kind": "issuance",
+   "logical": "i8",
+   "scenario": "s7"
+  },
+  {
+   "event_id": "5510d408-7c58-a3fc-3e96-6030ee4b6b1c",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "e8",
+   "scenario": "s7"
+  },
+  {
+   "event_id": "277f509b-dd5b-a2d7-71de-99d3fc30d93e",
+   "identity_type": "IAMUser",
+   "kind": "issuance",
+   "logical": "i1",
+   "scenario": "s8"
+  },
+  {
+   "event_id": "549553c8-7f72-14ec-ac18-3ad88f9400cb",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "v1",
+   "scenario": "s8"
+  },
+  {
+   "event_id": "6e7b0dcc-8157-2b87-fda2-084fbd43cd3b",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "v2",
+   "scenario": "s8"
+  },
+  {
+   "event_id": "ed639d7e-9540-b81f-1c4c-03f0c6df6e14",
+   "identity_type": "AWSAccount",
+   "kind": "issuance",
+   "logical": "i4",
+   "scenario": "s8"
+  },
+  {
+   "event_id": "ccac637f-0052-8fd7-067e-790c4b053751",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "v6",
+   "scenario": "s8"
+  },
+  {
+   "event_id": "ee43c678-650f-f53d-975e-ece9280cc43d",
+   "identity_type": "IAMUser",
+   "kind": "issuance",
+   "logical": "i2",
+   "scenario": "s9"
+  },
+  {
+   "event_id": "b34f5ee0-8783-0155-5354-92458f950517",
+   "identity_type": "IAMUser",
+   "kind": "issuance",
+   "logical": "i3",
+   "scenario": "s9"
+  },
+  {
+   "event_id": "930e253d-0900-67c1-10f4-af32c89cbb58",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "x2",
+   "scenario": "s9"
+  }
+ ],
+ "render_seed": 101,
+ "sampling": "per scenario, round(rate * n) distinct eventIDs are drawn without replacement with random.Random(f'loss:{rate}:{seed}:{scenario}') from the eventIDs in ledger order; every copy of a drawn eventID is removed",
+ "seed": 202,
+ "type": "loss"
+}

@@ -1,0 +1,25 @@
+{
+  "ledger": "s3",
+  "title": "three sequential sessions reusing label, source identity, address and agent; the third issuance was not collected",
+  "version": 1,
+  "accounts": ["main"],
+  "users": {"carol": {"account": "main", "ip": "192.0.2.44", "agent": "aws-cli/2.15.30"}},
+  "roles": {"ops-admin": {"account": "main", "path": "/team/ops/"}},
+  "credentials": {
+    "carol-key": {"user": "carol"},
+    "c1": {"role": "ops-admin", "session": "carol-shell", "issued_by": "i1", "source_identity": "carol"},
+    "c2": {"role": "ops-admin", "session": "carol-shell", "issued_by": "i2", "source_identity": "carol"},
+    "c3": {"role": "ops-admin", "session": "carol-shell", "issued_by": "i3", "source_identity": "carol"}
+  },
+  "events": [
+    {"id": "i1", "kind": "assume_role", "caller": "carol-key", "issues": "c1", "t": 0, "region": "us-east-2"},
+    {"id": "x1", "kind": "call", "credential": "c1", "t": 60, "region": "us-east-2", "api": "iam:ListRoles"},
+    {"id": "x2", "kind": "call", "credential": "c1", "t": 120, "region": "us-east-2", "api": "iam:GetRole"},
+    {"id": "i2", "kind": "assume_role", "caller": "carol-key", "issues": "c2", "t": 4000, "region": "us-east-2"},
+    {"id": "y1", "kind": "call", "credential": "c2", "t": 4060, "region": "us-east-2", "api": "iam:ListRoles"},
+    {"id": "y2", "kind": "call", "credential": "c2", "t": 4120, "region": "us-east-2", "api": "iam:GetRole"},
+    {"id": "i3", "kind": "assume_role", "caller": "carol-key", "issues": "c3", "t": 8000, "region": "us-east-2", "logged": false},
+    {"id": "z1", "kind": "call", "credential": "c3", "t": 8060, "region": "us-east-2", "api": "iam:ListRoles"},
+    {"id": "z2", "kind": "call", "credential": "c3", "t": 8120, "region": "us-east-2", "api": "iam:GetRole"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+ "event_times": {
+  "n-1": "2026-04-01T09:00:00.123456789Z"
+ },
+ "exit": 0,
+ "rejected_by_code": {
+  "invalid_time": 1
+ },
+ "state": "partial"
+}

@@ -1,0 +1,92 @@
+{
+ "condition": "loss-10-s303",
+ "duplicates": [],
+ "field_changes": [],
+ "files": {
+  "events-s1.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 6,
+   "sha256": "f3fb14ee9479d2ddde90e1152aa4a10c87e9aa9262a09a80525e0a4270c6aa23"
+  },
+  "events-s2.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 7,
+   "sha256": "8ae22e5b9130d334a17dc34962239ae9c5675a764bc16e08cc7478541a234ac1"
+  },
+  "events-s3.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 7,
+   "sha256": "9abf6c3d4ccf4153ead3839ac35cff22f72102826bc3356999fed984ef6839f2"
+  },
+  "events-s4.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 9,
+   "sha256": "3f621142790475027d03268fb133f041f10e0694ee56f01b2f0b4ca21645fb4a"
+  },
+  "events-s5.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 10,
+   "sha256": "aa35954396a771434662f6c9a4d71aa6d3026f8cccdd09a4cadd1df45b3eed4a"
+  },
+  "events-s6.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 10,
+   "sha256": "df1e47a93d10796878b3ae6a46619203f4ec937b2cbfa7bf525f16b45c283c04"
+  }
+ },
+ "rate": 0.1,
+ "removed": [
+  {
+   "event_id": "79c7ab79-3195-97e9-6163-7249a79239b0",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "a5",
+   "scenario": "s1"
+  },
+  {
+   "event_id": "e6ddd892-abaf-8a3e-b292-a8d022bf9928",
+   "identity_type": "IAMUser",
+   "kind": "issuance",
+   "logical": "i2",
+   "scenario": "s2"
+  },
+  {
+   "event_id": "baa0a6a7-c941-7864-6d03-d30bec4663bc",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "z1",
+   "scenario": "s3"
+  },
+  {
+   "event_id": "63774111-7f12-89f3-f519-1a616d191aab",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "q4",
+   "scenario": "s4"
+  },
+  {
+   "event_id": "b3a7acc6-171e-51eb-1f65-9b4125f788ae",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "n1",
+   "scenario": "s5"
+  },
+  {
+   "event_id": "45682253-1b4b-b1fb-4e58-cbe49e5e25a8",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "v3",
+   "scenario": "s6"
+  }
+ ],
+ "render_seed": 101,
+ "sampling": "per scenario, round(rate * n) distinct eventIDs are drawn without replacement with random.Random(f'loss:{rate}:{seed}:{scenario}') from the eventIDs in ledger order; every copy of a drawn eventID is removed",
+ "seed": 303,
+ "type": "loss"
+}

@@ -1,0 +1,2271 @@
+{
+ "render_seed": 404,
+ "scenarios": {
+  "s1": {
+   "accounts": {
+    "main": "002114728263"
+   },
+   "credentials": {
+    "alice-key": {
+     "account": "002114728263",
+     "key": "ZQNMSI3CVXJZ9A1KP1",
+     "kind": "user",
+     "user": "alice"
+    },
+    "c1": {
+     "account": "002114728263",
+     "contradicted": false,
+     "issued_by": "i1",
+     "key": "AKIA8MRA8NVKV2JJWNAF",
+     "kind": "session",
+     "role": "deploy"
+    }
+   },
+   "events": {
+    "a1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "93d20d19-9600-66a0-17e1-6158c711dcb0"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 60,
+     "uses": "c1"
+    },
+    "a2": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "be388149-baa3-aefb-1c78-0ebcff68fa15"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 120,
+     "uses": "c1"
+    },
+    "a3": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "c51459a0-d765-ea6a-8916-fa5b660cd777"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 180,
+     "uses": "c1"
+    },
+    "a4": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "4a839fec-f084-c2e8-fdfa-00b8b59caefa"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 240,
+     "uses": "c1"
+    },
+    "a5": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "7ab66c85-f44b-b88a-6382-a6cd24ff2150"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 300,
+     "uses": "c1"
+    },
+    "a6": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "ba9fb3e1-2726-604a-dea5-90c95bac8220"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 360,
+     "uses": "c1"
+    },
+    "i1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "5d43b5c1-c6d2-64bd-bd4e-25665ab3ac06"
+     ],
+     "issues": "c1",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 0,
+     "uses": "alice-key"
+    }
+   },
+   "records": {
+    "4a839fec-f084-c2e8-fdfa-00b8b59caefa": {
+     "identity_type": "AssumedRole",
+     "logical": "a4",
+     "uses": "c1",
+     "view": null
+    },
+    "5d43b5c1-c6d2-64bd-bd4e-25665ab3ac06": {
+     "identity_type": "IAMUser",
+     "logical": "i1",
+     "uses": "alice-key",
+     "view": "caller"
+    },
+    "7ab66c85-f44b-b88a-6382-a6cd24ff2150": {
+     "identity_type": "AssumedRole",
+     "logical": "a5",
+     "uses": "c1",
+     "view": null
+    },
+    "93d20d19-9600-66a0-17e1-6158c711dcb0": {
+     "identity_type": "AssumedRole",
+     "logical": "a1",
+     "uses": "c1",
+     "view": null
+    },
+    "ba9fb3e1-2726-604a-dea5-90c95bac8220": {
+     "identity_type": "AssumedRole",
+     "logical": "a6",
+     "uses": "c1",
+     "view": null
+    },
+    "be388149-baa3-aefb-1c78-0ebcff68fa15": {
+     "identity_type": "AssumedRole",
+     "logical": "a2",
+     "uses": "c1",
+     "view": null
+    },
+    "c51459a0-d765-ea6a-8916-fa5b660cd777": {
+     "identity_type": "AssumedRole",
+     "logical": "a3",
+     "uses": "c1",
+     "view": null
+    }
+   },
+   "scenario": "s1",
+   "users": {
+    "alice": {
+     "account": "002114728263",
+     "arn": "arn:aws:iam::002114728263:user/alice.xuks",
+     "arns": [
+      "arn:aws:iam::002114728263:user/alice.xuks"
+     ],
+     "principal_id": "AIDAMCXZEAUTC916PG8JR"
+    }
+   }
+  },
+  "s2": {
+   "accounts": {
+    "main": "009897050032"
+   },
+   "credentials": {
+    "bob-key": {
+     "account": "009897050032",
+     "key": "ZQ24ZLM1U3AMMLHYO5",
+     "kind": "user",
+     "user": "bob"
+    },
+    "c1": {
+     "account": "009897050032",
+     "contradicted": false,
+     "issued_by": "i1",
+     "key": "AKIA02BZWQ19ZT3YX6S4",
+     "kind": "session",
+     "role": "reader"
+    },
+    "c2": {
+     "account": "009897050032",
+     "contradicted": false,
+     "issued_by": "i2",
+     "key": "AKIAXRMKC4N8MELD7W8N",
+     "kind": "session",
+     "role": "reader"
+    }
+   },
+   "events": {
+    "a1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "816e4b05-dbb9-a586-68e7-f73e68e3fc29"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 10,
+     "uses": "c1"
+    },
+    "a2": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "b3c48fa8-99d2-7768-3b75-ddd57888a25c"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 20,
+     "uses": "c1"
+    },
+    "a3": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "6925ef8f-8257-1d28-3db8-ef1cebaaffeb"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 30,
+     "uses": "c1"
+    },
+    "b1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "14dd04d4-b338-3b5f-6854-1ffb80496238"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 12,
+     "uses": "c2"
+    },
+    "b2": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "17c898fc-c010-bc85-e7b3-333bd07ad1be"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 22,
+     "uses": "c2"
+    },
+    "b3": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "5e5861f1-8fea-24d6-46ea-cf595b0130f1"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 32,
+     "uses": "c2"
+    },
+    "i1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "0d35a2b6-e127-64c8-7e73-f95023b3de09"
+     ],
+     "issues": "c1",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 0,
+     "uses": "bob-key"
+    },
+    "i2": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "f07471ae-e0ff-88b2-0198-a0effe0f90cc"
+     ],
+     "issues": "c2",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 5,
+     "uses": "bob-key"
+    }
+   },
+   "records": {
+    "0d35a2b6-e127-64c8-7e73-f95023b3de09": {
+     "identity_type": "IAMUser",
+     "logical": "i1",
+     "uses": "bob-key",
+     "view": "caller"
+    },
+    "14dd04d4-b338-3b5f-6854-1ffb80496238": {
+     "identity_type": "AssumedRole",
+     "logical": "b1",
+     "uses": "c2",
+     "view": null
+    },
+    "17c898fc-c010-bc85-e7b3-333bd07ad1be": {
+     "identity_type": "AssumedRole",
+     "logical": "b2",
+     "uses": "c2",
+     "view": null
+    },
+    "5e5861f1-8fea-24d6-46ea-cf595b0130f1": {
+     "identity_type": "AssumedRole",
+     "logical": "b3",
+     "uses": "c2",
+     "view": null
+    },
+    "6925ef8f-8257-1d28-3db8-ef1cebaaffeb": {
+     "identity_type": "AssumedRole",
+     "logical": "a3",
+     "uses": "c1",
+     "view": null
+    },
+    "816e4b05-dbb9-a586-68e7-f73e68e3fc29": {
+     "identity_type": "AssumedRole",
+     "logical": "a1",
+     "uses": "c1",
+     "view": null
+    },
+    "b3c48fa8-99d2-7768-3b75-ddd57888a25c": {
+     "identity_type": "AssumedRole",
+     "logical": "a2",
+     "uses": "c1",
+     "view": null
+    },
+    "f07471ae-e0ff-88b2-0198-a0effe0f90cc": {
+     "identity_type": "IAMUser",
+     "logical": "i2",
+     "uses": "bob-key",
+     "view": "caller"
+    }
+   },
+   "scenario": "s2",
+   "users": {
+    "bob": {
+     "account": "009897050032",
+     "arn": "arn:aws:iam::009897050032:user/bob.a5mb",
+     "arns": [
+      "arn:aws:iam::009897050032:user/bob.a5mb"
+     ],
+     "principal_id": "AIDASS600MQ5P7KIRIU15"
+    }
+   }
+  },
+  "s3": {
+   "accounts": {
+    "main": "001502283410"
+   },
+   "credentials": {
+    "c1": {
+     "account": "001502283410",
+     "contradicted": false,
+     "issued_by": "i1",
+     "key": "AKIA4RGP1N6RUZEIPQL0",
+     "kind": "session",
+     "role": "ops-admin"
+    },
+    "c2": {
+     "account": "001502283410",
+     "contradicted": false,
+     "issued_by": "i2",
+     "key": "AKIATQEHJM0BTOCL9K40",
+     "kind": "session",
+     "role": "ops-admin"
+    },
+    "c3": {
+     "account": "001502283410",
+     "contradicted": false,
+     "issued_by": "i3",
+     "key": "AKIA69GHKSFBJTDIS5RL",
+     "kind": "session",
+     "role": "ops-admin"
+    },
+    "carol-key": {
+     "account": "001502283410",
+     "key": "ZQE36CXLIIZ5Q2HBGB",
+     "kind": "user",
+     "user": "carol"
+    }
+   },
+   "events": {
+    "i1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "b206c1ac-60d4-37a3-61ae-5d719ff19bf7"
+     ],
+     "issues": "c1",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 0,
+     "uses": "carol-key"
+    },
+    "i2": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "45d486e4-e605-310a-9c71-8c57b9ed99b7"
+     ],
+     "issues": "c2",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 4000,
+     "uses": "carol-key"
+    },
+    "i3": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [],
+     "issues": "c3",
+     "kind": "assume_role",
+     "logged": false,
+     "outcome": "success",
+     "t": 8000,
+     "uses": "carol-key"
+    },
+    "x1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "81aa37f7-b422-0977-2ccf-6bd0edab2f64"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 60,
+     "uses": "c1"
+    },
+    "x2": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "81174a0f-7567-047f-cc9f-43df82eda79f"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 120,
+     "uses": "c1"
+    },
+    "y1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "0696a852-b1a2-b25b-3d3d-cc56c86e7529"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 4060,
+     "uses": "c2"
+    },
+    "y2": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "04de59ed-1715-5865-9bbe-d53bd8346923"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 4120,
+     "uses": "c2"
+    },
+    "z1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "e4b3beb2-a372-624a-5097-8e9e3c5010fb"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 8060,
+     "uses": "c3"
+    },
+    "z2": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "0b77964f-e7b3-dcaa-b0ec-b91b7d1f6e5b"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 8120,
+     "uses": "c3"
+    }
+   },
+   "records": {
+    "04de59ed-1715-5865-9bbe-d53bd8346923": {
+     "identity_type": "AssumedRole",
+     "logical": "y2",
+     "uses": "c2",
+     "view": null
+    },
+    "0696a852-b1a2-b25b-3d3d-cc56c86e7529": {
+     "identity_type": "AssumedRole",
+     "logical": "y1",
+     "uses": "c2",
+     "view": null
+    },
+    "0b77964f-e7b3-dcaa-b0ec-b91b7d1f6e5b": {
+     "identity_type": "AssumedRole",
+     "logical": "z2",
+     "uses": "c3",
+     "view": null
+    },
+    "45d486e4-e605-310a-9c71-8c57b9ed99b7": {
+     "identity_type": "IAMUser",
+     "logical": "i2",
+     "uses": "carol-key",
+     "view": "caller"
+    },
+    "81174a0f-7567-047f-cc9f-43df82eda79f": {
+     "identity_type": "AssumedRole",
+     "logical": "x2",
+     "uses": "c1",
+     "view": null
+    },
+    "81aa37f7-b422-0977-2ccf-6bd0edab2f64": {
+     "identity_type": "AssumedRole",
+     "logical": "x1",
+     "uses": "c1",
+     "view": null
+    },
+    "b206c1ac-60d4-37a3-61ae-5d719ff19bf7": {
+     "identity_type": "IAMUser",
+     "logical": "i1",
+     "uses": "carol-key",
+     "view": "caller"
+    },
+    "e4b3beb2-a372-624a-5097-8e9e3c5010fb": {
+     "identity_type": "AssumedRole",
+     "logical": "z1",
+     "uses": "c3",
+     "view": null
+    }
+   },
+   "scenario": "s3",
+   "users": {
+    "carol": {
+     "account": "001502283410",
+     "arn": "arn:aws:iam::001502283410:user/carol.chk8",
+     "arns": [
+      "arn:aws:iam::001502283410:user/carol.chk8"
+     ],
+     "principal_id": "AIDAH2RL21CNO3LVDQUM0"
+    }
+   }
+  },
+  "s4": {
+   "accounts": {
+    "corp": "006707923149"
+   },
+   "credentials": {
+    "c1": {
+     "account": "006707923149",
+     "contradicted": false,
+     "issued_by": "i1",
+     "key": "AKIA834UOC88CEGRU4W8",
+     "kind": "session",
+     "role": "hop-a"
+    },
+    "c2": {
+     "account": "006707923149",
+     "contradicted": false,
+     "issued_by": "i2",
+     "key": "AKIAGSMEOJVR6X14ZBCG",
+     "kind": "session",
+     "role": "hop-b"
+    },
+    "c3": {
+     "account": "006707923149",
+     "contradicted": false,
+     "issued_by": "i3",
+     "key": "AKIA2K4G8D227LBGKYXR",
+     "kind": "session",
+     "role": "hop-b"
+    },
+    "dave-key": {
+     "account": "006707923149",
+     "key": "ZQIWHV48ARLH7ZGQ83",
+     "kind": "user",
+     "user": "dave"
+    },
+    "erin-key": {
+     "account": "006707923149",
+     "key": "ZQGWJL9C9XFK1LWWQS",
+     "kind": "user",
+     "user": "erin"
+    }
+   },
+   "events": {
+    "i1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "4500b820-793b-e76c-fb5d-aff360adb290"
+     ],
+     "issues": "c1",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 0,
+     "uses": "dave-key"
+    },
+    "i2": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "fee2c2d0-f4c6-12e2-c146-b5faf11890ba"
+     ],
+     "issues": "c2",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 60,
+     "uses": "c1"
+    },
+    "i3": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "14994e2d-b96f-471a-faae-f909bd273236"
+     ],
+     "issues": "c3",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 100,
+     "uses": "erin-key"
+    },
+    "p1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "9ff61256-d08e-b645-b81c-eb1d843e0cfd"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 30,
+     "uses": "c1"
+    },
+    "q1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "8f3effe9-e624-76ae-f111-3bf0f375a3fd"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 90,
+     "uses": "c2"
+    },
+    "q2": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "8f25022c-581d-6006-f37a-f22c1461e47d"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 120,
+     "uses": "c2"
+    },
+    "q3": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "1fbef344-3249-3225-8cf2-0d61d133c5a7"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 150,
+     "uses": "c2"
+    },
+    "q4": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "47b9f808-3a4b-1b88-edfb-f5bb3f385bdf"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 180,
+     "uses": "c2"
+    },
+    "r1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "56ff8d67-c436-2409-bcbd-cb4bef1e41c5"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 130,
+     "uses": "c3"
+    },
+    "r2": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "bbd2803f-8db3-81ca-d08b-57f30f2d8215"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 190,
+     "uses": "c3"
+    }
+   },
+   "records": {
+    "14994e2d-b96f-471a-faae-f909bd273236": {
+     "identity_type": "IAMUser",
+     "logical": "i3",
+     "uses": "erin-key",
+     "view": "caller"
+    },
+    "1fbef344-3249-3225-8cf2-0d61d133c5a7": {
+     "identity_type": "AssumedRole",
+     "logical": "q3",
+     "uses": "c2",
+     "view": null
+    },
+    "4500b820-793b-e76c-fb5d-aff360adb290": {
+     "identity_type": "IAMUser",
+     "logical": "i1",
+     "uses": "dave-key",
+     "view": "caller"
+    },
+    "47b9f808-3a4b-1b88-edfb-f5bb3f385bdf": {
+     "identity_type": "AssumedRole",
+     "logical": "q4",
+     "uses": "c2",
+     "view": null
+    },
+    "56ff8d67-c436-2409-bcbd-cb4bef1e41c5": {
+     "identity_type": "AssumedRole",
+     "logical": "r1",
+     "uses": "c3",
+     "view": null
+    },
+    "8f25022c-581d-6006-f37a-f22c1461e47d": {
+     "identity_type": "AssumedRole",
+     "logical": "q2",
+     "uses": "c2",
+     "view": null
+    },
+    "8f3effe9-e624-76ae-f111-3bf0f375a3fd": {
+     "identity_type": "AssumedRole",
+     "logical": "q1",
+     "uses": "c2",
+     "view": null
+    },
+    "9ff61256-d08e-b645-b81c-eb1d843e0cfd": {
+     "identity_type": "AssumedRole",
+     "logical": "p1",
+     "uses": "c1",
+     "view": null
+    },
+    "bbd2803f-8db3-81ca-d08b-57f30f2d8215": {
+     "identity_type": "AssumedRole",
+     "logical": "r2",
+     "uses": "c3",
+     "view": null
+    },
+    "fee2c2d0-f4c6-12e2-c146-b5faf11890ba": {
+     "identity_type": "AssumedRole",
+     "logical": "i2",
+     "uses": "c1",
+     "view": "caller"
+    }
+   },
+   "scenario": "s4",
+   "users": {
+    "dave": {
+     "account": "006707923149",
+     "arn": "arn:aws:iam::006707923149:user/dave.hssw",
+     "arns": [
+      "arn:aws:iam::006707923149:user/dave.hssw"
+     ],
+     "principal_id": "AIDASN5I1URKK6GAFU425"
+    },
+    "erin": {
+     "account": "006707923149",
+     "arn": "arn:aws:iam::006707923149:user/erin.8q4u",
+     "arns": [
+      "arn:aws:iam::006707923149:user/erin.8q4u"
+     ],
+     "principal_id": "AIDAPSFXF6QRF3OI8L3VD"
+    }
+   }
+  },
+  "s5": {
+   "accounts": {
+    "main": "004585303612"
+   },
+   "credentials": {
+    "c1": {
+     "account": "004585303612",
+     "contradicted": false,
+     "issued_by": "i1",
+     "key": "AKIAVT4Z0NT5UIRZM7JY",
+     "kind": "session",
+     "role": "audit"
+    },
+    "c2": {
+     "account": "004585303612",
+     "contradicted": false,
+     "issued_by": "i2",
+     "key": "AKIA5MSVFUVDZAGF99E1",
+     "kind": "session",
+     "role": "audit"
+    },
+    "cx": {
+     "account": "004585303612",
+     "contradicted": false,
+     "issued_by": null,
+     "key": "AKIAI4CK5RIC0BIPO99S",
+     "kind": "session",
+     "role": "audit"
+    },
+    "frank-key": {
+     "account": "004585303612",
+     "key": "ZQKPDEEDSUAINDMS4E",
+     "kind": "user",
+     "user": "frank"
+    }
+   },
+   "events": {
+    "i1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "319bc740-2804-2c2d-3702-b258cf90be6b"
+     ],
+     "issues": "c1",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 0,
+     "uses": "frank-key"
+    },
+    "i2": {
+     "conflict_copy": false,
+     "declared": {
+      "issued_key": "absent"
+     },
+     "event_ids": [
+      "43ccb01f-01ab-6935-4594-abb4405f24ea"
+     ],
+     "issues": "c2",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 100,
+     "uses": "frank-key"
+    },
+    "i3": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "066cb4e3-9932-1e7b-ca6f-8c0d8230bf02"
+     ],
+     "issues": null,
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "failed",
+     "t": 200,
+     "uses": "frank-key"
+    },
+    "i4": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "a36cdb9f-9be3-31c5-7733-033882f3262a"
+     ],
+     "issues": null,
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "failed",
+     "t": 250,
+     "uses": "frank-key"
+    },
+    "k1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "46908356-d5dc-f149-6ab1-a77a326822c5"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 30,
+     "uses": "c1"
+    },
+    "k2": {
+     "conflict_copy": false,
+     "declared": {
+      "access_key": "absent"
+     },
+     "event_ids": [
+      "4977c171-7bad-0135-c5d3-b0ab1e7f0152"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 40,
+     "uses": "c1"
+    },
+    "k3": {
+     "conflict_copy": false,
+     "declared": {
+      "access_key": "empty"
+     },
+     "event_ids": [
+      "22b50d08-3118-f859-2c5d-7748620a3263"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 50,
+     "uses": "c1"
+    },
+    "k4": {
+     "conflict_copy": false,
+     "declared": {
+      "access_key": "null"
+     },
+     "event_ids": [
+      "5887234b-2d0a-3ebb-614f-9374f206f22e"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 60,
+     "uses": "c1"
+    },
+    "m1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "71a95cd6-4d65-b463-ade8-e3f41e3d2654"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 130,
+     "uses": "c2"
+    },
+    "m2": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "107fe886-16eb-e9f9-eb8e-f076b3ad9fb1"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 160,
+     "uses": "c2"
+    },
+    "n1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "0e6d0be0-582f-1d48-3cdd-15d5912f2ae5"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 300,
+     "uses": "cx"
+    }
+   },
+   "records": {
+    "066cb4e3-9932-1e7b-ca6f-8c0d8230bf02": {
+     "identity_type": "IAMUser",
+     "logical": "i3",
+     "uses": "frank-key",
+     "view": "caller"
+    },
+    "0e6d0be0-582f-1d48-3cdd-15d5912f2ae5": {
+     "identity_type": "AssumedRole",
+     "logical": "n1",
+     "uses": "cx",
+     "view": null
+    },
+    "107fe886-16eb-e9f9-eb8e-f076b3ad9fb1": {
+     "identity_type": "AssumedRole",
+     "logical": "m2",
+     "uses": "c2",
+     "view": null
+    },
+    "22b50d08-3118-f859-2c5d-7748620a3263": {
+     "identity_type": "AssumedRole",
+     "logical": "k3",
+     "uses": "c1",
+     "view": null
+    },
+    "319bc740-2804-2c2d-3702-b258cf90be6b": {
+     "identity_type": "IAMUser",
+     "logical": "i1",
+     "uses": "frank-key",
+     "view": "caller"
+    },
+    "43ccb01f-01ab-6935-4594-abb4405f24ea": {
+     "identity_type": "IAMUser",
+     "logical": "i2",
+     "uses": "frank-key",
+     "view": "caller"
+    },
+    "46908356-d5dc-f149-6ab1-a77a326822c5": {
+     "identity_type": "AssumedRole",
+     "logical": "k1",
+     "uses": "c1",
+     "view": null
+    },
+    "4977c171-7bad-0135-c5d3-b0ab1e7f0152": {
+     "identity_type": "AssumedRole",
+     "logical": "k2",
+     "uses": "c1",
+     "view": null
+    },
+    "5887234b-2d0a-3ebb-614f-9374f206f22e": {
+     "identity_type": "AssumedRole",
+     "logical": "k4",
+     "uses": "c1",
+     "view": null
+    },
+    "71a95cd6-4d65-b463-ade8-e3f41e3d2654": {
+     "identity_type": "AssumedRole",
+     "logical": "m1",
+     "uses": "c2",
+     "view": null
+    },
+    "a36cdb9f-9be3-31c5-7733-033882f3262a": {
+     "identity_type": "IAMUser",
+     "logical": "i4",
+     "uses": "frank-key",
+     "view": "caller"
+    }
+   },
+   "scenario": "s5",
+   "users": {
+    "frank": {
+     "account": "004585303612",
+     "arn": "arn:aws:iam::004585303612:user/frank.2pzo",
+     "arns": [
+      "arn:aws:iam::004585303612:user/frank.2pzo"
+     ],
+     "principal_id": "AIDAWRXDZM3YBQ7Y1PLLV"
+    }
+   }
+  },
+  "s6": {
+   "accounts": {
+    "hub": "006888774347",
+    "spoke": "874863108279"
+   },
+   "credentials": {
+    "c1": {
+     "account": "874863108279",
+     "contradicted": false,
+     "issued_by": "i1",
+     "key": "AKIA53HH0F0GEJQ5X3FC",
+     "kind": "session",
+     "role": "spoke-reader"
+    },
+    "c2": {
+     "account": "006888774347",
+     "contradicted": true,
+     "issued_by": "i2",
+     "key": "AKIA737WJAVD7QJ52S7S",
+     "kind": "session",
+     "role": "hub-ops"
+    },
+    "gina-key": {
+     "account": "006888774347",
+     "key": "ZQ5AQY7IC35YEP8LHU",
+     "kind": "user",
+     "user": "gina"
+    }
+   },
+   "events": {
+    "i1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "1d014970-c105-ab31-7e70-fe6c6356cbb8",
+      "0414728f-946b-6838-f4f7-8657832c5170"
+     ],
+     "issues": "c1",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 0,
+     "uses": "gina-key"
+    },
+    "i2": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "ca1acbbc-155f-7c98-b159-113de98c2286"
+     ],
+     "issues": "c2",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 200,
+     "uses": "gina-key"
+    },
+    "v1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "9841c405-0987-8a98-7aef-0e2e4ca184b2"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 30,
+     "uses": "c1"
+    },
+    "v2": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "b6553aa7-f1c6-b978-8832-9afdf1f53bb2"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 60,
+     "uses": "c1"
+    },
+    "v3": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "b6196ed4-3339-01e7-ad3e-ae78ce84c621"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 90,
+     "uses": "c1"
+    },
+    "v4": {
+     "conflict_copy": true,
+     "declared": {},
+     "event_ids": [
+      "7ef262b1-3c1e-c5df-7b2b-4024d26772a5"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 120,
+     "uses": "c1"
+    },
+    "w1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "c946a056-545c-fa20-97c0-26025b69081d"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 230,
+     "uses": "c2"
+    },
+    "w2": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "179b45ac-3637-f419-9570-be851a5fd26f"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 260,
+     "uses": "c2"
+    }
+   },
+   "records": {
+    "0414728f-946b-6838-f4f7-8657832c5170": {
+     "identity_type": "AWSAccount",
+     "logical": "i1",
+     "uses": "gina-key",
+     "view": "owner"
+    },
+    "179b45ac-3637-f419-9570-be851a5fd26f": {
+     "identity_type": "AssumedRole",
+     "logical": "w2",
+     "uses": "c2",
+     "view": null
+    },
+    "1d014970-c105-ab31-7e70-fe6c6356cbb8": {
+     "identity_type": "IAMUser",
+     "logical": "i1",
+     "uses": "gina-key",
+     "view": "caller"
+    },
+    "7ef262b1-3c1e-c5df-7b2b-4024d26772a5": {
+     "identity_type": "AssumedRole",
+     "logical": "v4",
+     "uses": "c1",
+     "view": null
+    },
+    "9841c405-0987-8a98-7aef-0e2e4ca184b2": {
+     "identity_type": "AssumedRole",
+     "logical": "v1",
+     "uses": "c1",
+     "view": null
+    },
+    "b6196ed4-3339-01e7-ad3e-ae78ce84c621": {
+     "identity_type": "AssumedRole",
+     "logical": "v3",
+     "uses": "c1",
+     "view": null
+    },
+    "b6553aa7-f1c6-b978-8832-9afdf1f53bb2": {
+     "identity_type": "AssumedRole",
+     "logical": "v2",
+     "uses": "c1",
+     "view": null
+    },
+    "c946a056-545c-fa20-97c0-26025b69081d": {
+     "identity_type": "AssumedRole",
+     "logical": "w1",
+     "uses": "c2",
+     "view": null
+    },
+    "ca1acbbc-155f-7c98-b159-113de98c2286": {
+     "identity_type": "IAMUser",
+     "logical": "i2",
+     "uses": "gina-key",
+     "view": "caller"
+    }
+   },
+   "scenario": "s6",
+   "users": {
+    "gina": {
+     "account": "006888774347",
+     "arn": "arn:aws:iam::006888774347:user/gina.00du",
+     "arns": [
+      "arn:aws:iam::006888774347:user/gina.00du"
+     ],
+     "principal_id": "AIDAXQ8LPPVG0SKGLGAD2"
+    }
+   }
+  },
+  "s7": {
+   "accounts": {
+    "elsewhere": "398738075057",
+    "main": "003916054396"
+   },
+   "credentials": {
+    "ann-key": {
+     "account": "003916054396",
+     "key": "ZQNMB80OV4494EN2VU",
+     "kind": "user",
+     "user": "ann"
+    },
+    "bob-new-key": {
+     "account": "003916054396",
+     "key": "ZQ0BK5J029QU0T2YDZ",
+     "kind": "user",
+     "user": "bob-new"
+    },
+    "bob-old-key": {
+     "account": "003916054396",
+     "key": "ZQGUPFHT771CPIRAOM",
+     "kind": "user",
+     "user": "bob-old"
+    },
+    "c1": {
+     "account": "003916054396",
+     "contradicted": false,
+     "issued_by": "i1",
+     "key": "AKIAUGO14V1VLW940U5G",
+     "kind": "session",
+     "role": "reader"
+    },
+    "c2": {
+     "account": "003916054396",
+     "contradicted": false,
+     "issued_by": "i2",
+     "key": "AKIA9RMJMALZQLK98PP9",
+     "kind": "session",
+     "role": "reader"
+    },
+    "c3": {
+     "account": "003916054396",
+     "contradicted": false,
+     "issued_by": "i3",
+     "key": "AKIAHN0GEARNH4CL7DTV",
+     "kind": "session",
+     "role": "reader"
+    },
+    "c4": {
+     "account": "003916054396",
+     "contradicted": false,
+     "issued_by": "i4",
+     "key": "AKIA2UAZG6FDWLM7N375",
+     "kind": "session",
+     "role": "reader"
+    },
+    "c5": {
+     "account": "003916054396",
+     "contradicted": false,
+     "issued_by": "i5",
+     "key": "AKIA8B59ELHWGB5MZPR3",
+     "kind": "session",
+     "role": "reader"
+    },
+    "c6": {
+     "account": "003916054396",
+     "contradicted": false,
+     "issued_by": "i6",
+     "key": "AKIACW3HWN9TM6KXP070",
+     "kind": "session",
+     "role": "reader"
+    },
+    "c7": {
+     "account": "003916054396",
+     "contradicted": false,
+     "issued_by": "i7",
+     "key": "AKIAZE7G25W0NTXVZAL3",
+     "kind": "session",
+     "role": "reader"
+    },
+    "c8": {
+     "account": "003916054396",
+     "contradicted": false,
+     "issued_by": "i8",
+     "key": "AKIAZ2S8ZG4E587VW3UE",
+     "kind": "session",
+     "role": "reader"
+    },
+    "rob-key": {
+     "account": "003916054396",
+     "key": "ZQQWKP4D9T820NTFY9",
+     "kind": "user",
+     "user": "rob"
+    }
+   },
+   "events": {
+    "e1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "e6b57e02-6062-980d-f042-e6e85f47a94e"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 30,
+     "uses": "c1"
+    },
+    "e2": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "25062fde-e60e-eae3-3fa3-51480ea5b4a8"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 230,
+     "uses": "c2"
+    },
+    "e3": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "2c252369-03d0-557e-672a-f9e80bb78fc2"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 330,
+     "uses": "c3"
+    },
+    "e4": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "0512cb6b-3877-53f1-9db6-97fab73b86a3"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 530,
+     "uses": "c4"
+    },
+    "e5": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "9c9c5221-5386-835d-65b4-ffb16ef9fbfe"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 630,
+     "uses": "c5"
+    },
+    "e6": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "b0867fcf-32f5-adc0-6b22-2837d8aaa5a2"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 730,
+     "uses": "c6"
+    },
+    "e7": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "29c517ab-8e9e-19d2-39d8-1b6f553fe894"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 830,
+     "uses": "c7"
+    },
+    "e8": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "f6c1e1aa-5f22-2274-6401-cdc9c2d50e46"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 930,
+     "uses": "c8"
+    },
+    "i1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "d20bcadf-f5ef-0c40-27b2-a14b5af1bb9f"
+     ],
+     "issues": "c1",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 0,
+     "uses": "bob-old-key"
+    },
+    "i2": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "6f11cd13-a9d4-df11-8c45-355ed2c5c482"
+     ],
+     "issues": "c2",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 200,
+     "uses": "bob-new-key"
+    },
+    "i3": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "f59b8a23-1a0d-4ad7-e98a-fb3ea13da21f"
+     ],
+     "issues": "c3",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 300,
+     "uses": "rob-key"
+    },
+    "i4": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "7254d96c-3379-59d5-113c-b22afea98731"
+     ],
+     "issues": "c4",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 500,
+     "uses": "rob-key"
+    },
+    "i5": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "7f657991-ff69-ddaf-15b8-cc9819ae0f65"
+     ],
+     "issues": "c5",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 600,
+     "uses": "ann-key"
+    },
+    "i6": {
+     "conflict_copy": false,
+     "declared": {
+      "principal_id": "absent"
+     },
+     "event_ids": [
+      "d2fc6766-7bc3-2515-a491-d7118cc5c2eb"
+     ],
+     "issues": "c6",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 700,
+     "uses": "ann-key"
+    },
+    "i7": {
+     "conflict_copy": false,
+     "declared": {
+      "principal_id": "absent"
+     },
+     "event_ids": [
+      "b000aac8-d9f5-6b96-a0de-8be830ceeb5e"
+     ],
+     "issues": "c7",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 800,
+     "uses": "bob-new-key"
+    },
+    "i8": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "a164ea61-cd6b-8518-f546-f199ecf793bd"
+     ],
+     "issues": "c8",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 900,
+     "uses": "ann-key"
+    }
+   },
+   "records": {
+    "0512cb6b-3877-53f1-9db6-97fab73b86a3": {
+     "identity_type": "AssumedRole",
+     "logical": "e4",
+     "uses": "c4",
+     "view": null
+    },
+    "25062fde-e60e-eae3-3fa3-51480ea5b4a8": {
+     "identity_type": "AssumedRole",
+     "logical": "e2",
+     "uses": "c2",
+     "view": null
+    },
+    "29c517ab-8e9e-19d2-39d8-1b6f553fe894": {
+     "identity_type": "AssumedRole",
+     "logical": "e7",
+     "uses": "c7",
+     "view": null
+    },
+    "2c252369-03d0-557e-672a-f9e80bb78fc2": {
+     "identity_type": "AssumedRole",
+     "logical": "e3",
+     "uses": "c3",
+     "view": null
+    },
+    "6f11cd13-a9d4-df11-8c45-355ed2c5c482": {
+     "identity_type": "IAMUser",
+     "logical": "i2",
+     "uses": "bob-new-key",
+     "view": "caller"
+    },
+    "7254d96c-3379-59d5-113c-b22afea98731": {
+     "identity_type": "IAMUser",
+     "logical": "i4",
+     "uses": "rob-key",
+     "view": "caller"
+    },
+    "7f657991-ff69-ddaf-15b8-cc9819ae0f65": {
+     "identity_type": "IAMUser",
+     "logical": "i5",
+     "uses": "ann-key",
+     "view": "caller"
+    },
+    "9c9c5221-5386-835d-65b4-ffb16ef9fbfe": {
+     "identity_type": "AssumedRole",
+     "logical": "e5",
+     "uses": "c5",
+     "view": null
+    },
+    "a164ea61-cd6b-8518-f546-f199ecf793bd": {
+     "identity_type": "IAMUser",
+     "logical": "i8",
+     "uses": "ann-key",
+     "view": "caller"
+    },
+    "b000aac8-d9f5-6b96-a0de-8be830ceeb5e": {
+     "identity_type": "IAMUser",
+     "logical": "i7",
+     "uses": "bob-new-key",
+     "view": "caller"
+    },
+    "b0867fcf-32f5-adc0-6b22-2837d8aaa5a2": {
+     "identity_type": "AssumedRole",
+     "logical": "e6",
+     "uses": "c6",
+     "view": null
+    },
+    "d20bcadf-f5ef-0c40-27b2-a14b5af1bb9f": {
+     "identity_type": "IAMUser",
+     "logical": "i1",
+     "uses": "bob-old-key",
+     "view": "caller"
+    },
+    "d2fc6766-7bc3-2515-a491-d7118cc5c2eb": {
+     "identity_type": "IAMUser",
+     "logical": "i6",
+     "uses": "ann-key",
+     "view": "caller"
+    },
+    "e6b57e02-6062-980d-f042-e6e85f47a94e": {
+     "identity_type": "AssumedRole",
+     "logical": "e1",
+     "uses": "c1",
+     "view": null
+    },
+    "f59b8a23-1a0d-4ad7-e98a-fb3ea13da21f": {
+     "identity_type": "IAMUser",
+     "logical": "i3",
+     "uses": "rob-key",
+     "view": "caller"
+    },
+    "f6c1e1aa-5f22-2274-6401-cdc9c2d50e46": {
+     "identity_type": "AssumedRole",
+     "logical": "e8",
+     "uses": "c8",
+     "view": null
+    }
+   },
+   "scenario": "s7",
+   "users": {
+    "ann": {
+     "account": "003916054396",
+     "arn": "arn:aws:iam::003916054396:user/ann.3xuh",
+     "arns": [
+      "arn:aws:iam::003916054396:user/ann.3xuh"
+     ],
+     "principal_id": "AIDAFT7F00K2GRSJ81DQC"
+    },
+    "bob-new": {
+     "account": "003916054396",
+     "arn": "arn:aws:iam::003916054396:user/bob-old.p6v2",
+     "arns": [
+      "arn:aws:iam::003916054396:user/bob-old.p6v2"
+     ],
+     "principal_id": "AIDAIVU2ZKFEH3FQRDX6J"
+    },
+    "bob-old": {
+     "account": "003916054396",
+     "arn": "arn:aws:iam::003916054396:user/bob-old.p6v2",
+     "arns": [
+      "arn:aws:iam::003916054396:user/bob-old.p6v2"
+     ],
+     "principal_id": "AIDAXDHB8KNRW3DC11TL3"
+    },
+    "rob": {
+     "account": "003916054396",
+     "arn": "arn:aws:iam::003916054396:user/rob.wz4n",
+     "arns": [
+      "arn:aws:iam::003916054396:user/rob.wz4n",
+      "arn:aws:iam::003916054396:user/robert.m21f"
+     ],
+     "principal_id": "AIDAF10UTFL787BWEO3WI"
+    }
+   }
+  },
+  "s8": {
+   "accounts": {
+    "hub": "007449608484",
+    "spoke": "167945632808"
+   },
+   "credentials": {
+    "c1": {
+     "account": "167945632808",
+     "contradicted": false,
+     "issued_by": "i1",
+     "key": "AKIAGFWP4I1Q1HA1CEEX",
+     "kind": "session",
+     "role": "spoke-reader"
+    },
+    "c2": {
+     "account": "167945632808",
+     "contradicted": true,
+     "issued_by": "i2",
+     "key": "AKIAQCDUU49XCJXF0F6J",
+     "kind": "session",
+     "role": "spoke-reader"
+    },
+    "c3": {
+     "account": "167945632808",
+     "contradicted": true,
+     "issued_by": "i3",
+     "key": "AKIACAOJGH6ZCV3NPH6N",
+     "kind": "session",
+     "role": "spoke-reader"
+    },
+    "c4": {
+     "account": "167945632808",
+     "contradicted": false,
+     "issued_by": "i4",
+     "key": "AKIA3JURCLD60BGSFGQT",
+     "kind": "session",
+     "role": "spoke-reader"
+    },
+    "c5": {
+     "account": "167945632808",
+     "contradicted": true,
+     "issued_by": "i5",
+     "key": "AKIA4NSWNKZPWZ44W63U",
+     "kind": "session",
+     "role": "spoke-reader"
+    },
+    "c6": {
+     "account": "167945632808",
+     "contradicted": false,
+     "issued_by": "i6",
+     "key": "AKIATF9PJWFB297DNHPI",
+     "kind": "session",
+     "role": "spoke-reader"
+    },
+    "gina-key": {
+     "account": "007449608484",
+     "key": "ZQ4X9I0NYGJGZY6P5W",
+     "kind": "user",
+     "user": "gina"
+    }
+   },
+   "events": {
+    "i1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "61750cf6-678c-dfb6-7e3f-b7c350e56792",
+      "b9ea2758-c9fd-fdea-38ad-6994c5c691d8"
+     ],
+     "issues": "c1",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 0,
+     "uses": "gina-key"
+    },
+    "i2": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "13572989-98d0-cb70-6060-07f5c717051d",
+      "0044a418-9f30-7fee-7145-af7ab2a3d461"
+     ],
+     "issues": "c2",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 100,
+     "uses": "gina-key"
+    },
+    "i3": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "9e28e031-df53-4173-fbe7-87097cccaf55",
+      "75df0612-5d95-1c77-63c5-73afec4c0957"
+     ],
+     "issues": "c3",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 200,
+     "uses": "gina-key"
+    },
+    "i4": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "1ac44694-cfca-a6d4-f00d-08b4e8e927c8",
+      "14e35880-b25f-c7bb-6142-3c6e5a0eff28"
+     ],
+     "issues": "c4",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 300,
+     "uses": "gina-key"
+    },
+    "i5": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "2dc8b7e1-6bdc-c652-ed72-03373f15f28e",
+      "352f5a71-877d-0adf-0068-b125261f52ec"
+     ],
+     "issues": "c5",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 400,
+     "uses": "gina-key"
+    },
+    "i6": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "b11247a1-0f25-d14f-60ae-751a75e89f6d",
+      "c451454a-78ea-fba5-392b-318aac801146"
+     ],
+     "issues": "c6",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 500,
+     "uses": "gina-key"
+    },
+    "v1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "ddb3008f-8fac-990b-82dc-8017b2938f54"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 30,
+     "uses": "c1"
+    },
+    "v2": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "a3cffde7-1fa4-9814-3a1b-d6ae722e228f"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 130,
+     "uses": "c2"
+    },
+    "v3": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "58d2b977-480c-9f11-1d3e-7b1a174dbbaa"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 230,
+     "uses": "c3"
+    },
+    "v4": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "f6ae2a0f-e66e-e3cd-a40a-6fbf0aa5579b"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 330,
+     "uses": "c4"
+    },
+    "v5": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "c100e3dd-eae2-7bdd-b9f6-48a56223b69f"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 430,
+     "uses": "c5"
+    },
+    "v6": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "61e233a0-d41c-6d04-e335-d29fcf8bc224"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 530,
+     "uses": "c6"
+    }
+   },
+   "records": {
+    "0044a418-9f30-7fee-7145-af7ab2a3d461": {
+     "identity_type": "AWSAccount",
+     "logical": "i2",
+     "uses": "gina-key",
+     "view": "owner"
+    },
+    "13572989-98d0-cb70-6060-07f5c717051d": {
+     "identity_type": "IAMUser",
+     "logical": "i2",
+     "uses": "gina-key",
+     "view": "caller"
+    },
+    "14e35880-b25f-c7bb-6142-3c6e5a0eff28": {
+     "identity_type": "AWSAccount",
+     "logical": "i4",
+     "uses": "gina-key",
+     "view": "owner"
+    },
+    "1ac44694-cfca-a6d4-f00d-08b4e8e927c8": {
+     "identity_type": "IAMUser",
+     "logical": "i4",
+     "uses": "gina-key",
+     "view": "caller"
+    },
+    "2dc8b7e1-6bdc-c652-ed72-03373f15f28e": {
+     "identity_type": "IAMUser",
+     "logical": "i5",
+     "uses": "gina-key",
+     "view": "caller"
+    },
+    "352f5a71-877d-0adf-0068-b125261f52ec": {
+     "identity_type": "AWSAccount",
+     "logical": "i5",
+     "uses": "gina-key",
+     "view": "owner"
+    },
+    "58d2b977-480c-9f11-1d3e-7b1a174dbbaa": {
+     "identity_type": "AssumedRole",
+     "logical": "v3",
+     "uses": "c3",
+     "view": null
+    },
+    "61750cf6-678c-dfb6-7e3f-b7c350e56792": {
+     "identity_type": "IAMUser",
+     "logical": "i1",
+     "uses": "gina-key",
+     "view": "caller"
+    },
+    "61e233a0-d41c-6d04-e335-d29fcf8bc224": {
+     "identity_type": "AssumedRole",
+     "logical": "v6",
+     "uses": "c6",
+     "view": null
+    },
+    "75df0612-5d95-1c77-63c5-73afec4c0957": {
+     "identity_type": "AWSAccount",
+     "logical": "i3",
+     "uses": "gina-key",
+     "view": "owner"
+    },
+    "9e28e031-df53-4173-fbe7-87097cccaf55": {
+     "identity_type": "IAMUser",
+     "logical": "i3",
+     "uses": "gina-key",
+     "view": "caller"
+    },
+    "a3cffde7-1fa4-9814-3a1b-d6ae722e228f": {
+     "identity_type": "AssumedRole",
+     "logical": "v2",
+     "uses": "c2",
+     "view": null
+    },
+    "b11247a1-0f25-d14f-60ae-751a75e89f6d": {
+     "identity_type": "IAMUser",
+     "logical": "i6",
+     "uses": "gina-key",
+     "view": "caller"
+    },
+    "b9ea2758-c9fd-fdea-38ad-6994c5c691d8": {
+     "identity_type": "AWSAccount",
+     "logical": "i1",
+     "uses": "gina-key",
+     "view": "owner"
+    },
+    "c100e3dd-eae2-7bdd-b9f6-48a56223b69f": {
+     "identity_type": "AssumedRole",
+     "logical": "v5",
+     "uses": "c5",
+     "view": null
+    },
+    "c451454a-78ea-fba5-392b-318aac801146": {
+     "identity_type": "AWSAccount",
+     "logical": "i6",
+     "uses": "gina-key",
+     "view": "owner"
+    },
+    "ddb3008f-8fac-990b-82dc-8017b2938f54": {
+     "identity_type": "AssumedRole",
+     "logical": "v1",
+     "uses": "c1",
+     "view": null
+    },
+    "f6ae2a0f-e66e-e3cd-a40a-6fbf0aa5579b": {
+     "identity_type": "AssumedRole",
+     "logical": "v4",
+     "uses": "c4",
+     "view": null
+    }
+   },
+   "scenario": "s8",
+   "users": {
+    "gina": {
+     "account": "007449608484",
+     "arn": "arn:aws:iam::007449608484:user/gina.aa6z",
+     "arns": [
+      "arn:aws:iam::007449608484:user/gina.aa6z"
+     ],
+     "principal_id": "AIDA7GST0OZNZNORBBGWS"
+    }
+   }
+  },
+  "s9": {
+   "accounts": {
+    "main": "000341922850"
+   },
+   "credentials": {
+    "c1": {
+     "account": "000341922850",
+     "contradicted": false,
+     "issued_by": "i1",
+     "key": "AKIAWS394K4NHFDUR70A",
+     "kind": "session",
+     "role": "ops"
+    },
+    "c2": {
+     "account": "000341922850",
+     "contradicted": true,
+     "issued_by": "i2",
+     "key": "AKIAM8S4TR7IGF669LV5",
+     "kind": "session",
+     "role": "ops"
+    },
+    "c3": {
+     "account": "000341922850",
+     "contradicted": false,
+     "issued_by": "i3",
+     "key": "AKIA2U9T9B0VWE75435O",
+     "kind": "session",
+     "role": "ops"
+    },
+    "c4": {
+     "account": "000341922850",
+     "contradicted": true,
+     "issued_by": "i4",
+     "key": "AKIARPSPKKYLTPJFV91L",
+     "kind": "session",
+     "role": "ops"
+    },
+    "c5": {
+     "account": "000341922850",
+     "contradicted": false,
+     "issued_by": "i5",
+     "key": "AKIADLZ45U4EQ3SVY8SQ",
+     "kind": "session",
+     "role": "ops"
+    },
+    "hal-key": {
+     "account": "000341922850",
+     "key": "ZQQUVZKF30PJAT3QE8",
+     "kind": "user",
+     "user": "hal"
+    }
+   },
+   "events": {
+    "a1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "45898176-9c63-5111-a459-a1db827c03aa"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 0.5,
+     "uses": "c1"
+    },
+    "b1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "1d1da1cf-20e6-589c-ccb2-c2c41da8bc87"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 100,
+     "uses": "c2"
+    },
+    "d1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "828d08d6-77d8-793e-65f0-21097ed3ee81"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 300,
+     "uses": "c4"
+    },
+    "e1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "4a83de03-a92c-6596-1761-459e85465297"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 330,
+     "uses": "c5"
+    },
+    "i1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "bd88d7b3-ea13-edfe-3c94-37646b1d0a21"
+     ],
+     "issues": "c1",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 0,
+     "uses": "hal-key"
+    },
+    "i2": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "6e77147c-d454-a3ad-4e73-34a488c143f4"
+     ],
+     "issues": "c2",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 100.5,
+     "uses": "hal-key"
+    },
+    "i3": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "0d2e9f90-9c74-c05a-ccd2-e20c357d8f68"
+     ],
+     "issues": "c3",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 200,
+     "uses": "hal-key"
+    },
+    "i4": {
+     "conflict_copy": false,
+     "declared": {
+      "issued_key": "absent"
+     },
+     "event_ids": [
+      "45025ca6-79ea-90a8-c4a9-5a691330328a"
+     ],
+     "issues": "c4",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 300.5,
+     "uses": "hal-key"
+    },
+    "i5": {
+     "conflict_copy": false,
+     "declared": {
+      "issued_key": "absent"
+     },
+     "event_ids": [
+      "605398cb-a085-6954-6651-1afed171875d"
+     ],
+     "issues": "c5",
+     "kind": "assume_role",
+     "logged": true,
+     "outcome": "success",
+     "t": 299.75,
+     "uses": "hal-key"
+    },
+    "x1": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "a3c2b1e0-ec2c-41b0-51b0-2e96f53a1995"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 200,
+     "uses": "c3"
+    },
+    "x2": {
+     "conflict_copy": false,
+     "declared": {},
+     "event_ids": [
+      "01c2f978-6e09-8365-c5f4-9d9058c53997"
+     ],
+     "kind": "call",
+     "logged": true,
+     "t": 260.25,
+     "uses": "c3"
+    }
+   },
+   "records": {
+    "01c2f978-6e09-8365-c5f4-9d9058c53997": {
+     "identity_type": "AssumedRole",
+     "logical": "x2",
+     "uses": "c3",
+     "view": null
+    },
+    "0d2e9f90-9c74-c05a-ccd2-e20c357d8f68": {
+     "identity_type": "IAMUser",
+     "logical": "i3",
+     "uses": "hal-key",
+     "view": "caller"
+    },
+    "1d1da1cf-20e6-589c-ccb2-c2c41da8bc87": {
+     "identity_type": "AssumedRole",
+     "logical": "b1",
+     "uses": "c2",
+     "view": null
+    },
+    "45025ca6-79ea-90a8-c4a9-5a691330328a": {
+     "identity_type": "IAMUser",
+     "logical": "i4",
+     "uses": "hal-key",
+     "view": "caller"
+    },
+    "45898176-9c63-5111-a459-a1db827c03aa": {
+     "identity_type": "AssumedRole",
+     "logical": "a1",
+     "uses": "c1",
+     "view": null
+    },
+    "4a83de03-a92c-6596-1761-459e85465297": {
+     "identity_type": "AssumedRole",
+     "logical": "e1",
+     "uses": "c5",
+     "view": null
+    },
+    "605398cb-a085-6954-6651-1afed171875d": {
+     "identity_type": "IAMUser",
+     "logical": "i5",
+     "uses": "hal-key",
+     "view": "caller"
+    },
+    "6e77147c-d454-a3ad-4e73-34a488c143f4": {
+     "identity_type": "IAMUser",
+     "logical": "i2",
+     "uses": "hal-key",
+     "view": "caller"
+    },
+    "828d08d6-77d8-793e-65f0-21097ed3ee81": {
+     "identity_type": "AssumedRole",
+     "logical": "d1",
+     "uses": "c4",
+     "view": null
+    },
+    "a3c2b1e0-ec2c-41b0-51b0-2e96f53a1995": {
+     "identity_type": "AssumedRole",
+     "logical": "x1",
+     "uses": "c3",
+     "view": null
+    },
+    "bd88d7b3-ea13-edfe-3c94-37646b1d0a21": {
+     "identity_type": "IAMUser",
+     "logical": "i1",
+     "uses": "hal-key",
+     "view": "caller"
+    }
+   },
+   "scenario": "s9",
+   "users": {
+    "hal": {
+     "account": "000341922850",
+     "arn": "arn:aws:iam::000341922850:user/hal.2472",
+     "arns": [
+      "arn:aws:iam::000341922850:user/hal.2472"
+     ],
+     "principal_id": "AIDA4WOXWF9CNKQKOUQYH"
+    }
+   }
+  }
+ },
+ "style": "alternate"
+}

@@ -1,0 +1,124 @@
+{
+ "condition": "drop-field",
+ "duplicates": [],
+ "field_changes": [
+  {
+   "event_id": "c602b2cc-e09d-4523-5c95-2c3869718653",
+   "field": "issued_key",
+   "logical": "i1",
+   "pointer": "/responseElements/credentials/accessKeyId",
+   "scenario": "s1",
+   "state": "absent"
+  },
+  {
+   "event_id": "300ad395-1bc8-94d1-6db0-13c8e4563a57",
+   "field": "access_key",
+   "logical": "a2",
+   "pointer": "/userIdentity/accessKeyId",
+   "scenario": "s2",
+   "state": "null"
+  },
+  {
+   "event_id": "8f7cf286-3a26-7e6a-7cff-675d095fe153",
+   "field": "access_key",
+   "logical": "q2",
+   "pointer": "/userIdentity/accessKeyId",
+   "scenario": "s4",
+   "state": "empty"
+  },
+  {
+   "event_id": "ca4c95b1-0b05-ac59-70ad-b20403a46096",
+   "field": "principal_id",
+   "logical": "i1",
+   "pointer": "/userIdentity/principalId",
+   "scenario": "s7",
+   "state": "absent"
+  }
+ ],
+ "files": {
+  "events-s1.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 7,
+   "sha256": "391e5921e6b2f28e38f89eea2e82fe2a92b3aca1023d36ae90fa817bd24899cd"
+  },
+  "events-s2.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 8,
+   "sha256": "6de0bed728617688442357c3b883b018701a9473de6445f7a7b595753df3ca0b"
+  },
+  "events-s3.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 8,
+   "sha256": "9e230ecb7fec04c27278de58699ae238c5d1317e2209460a79b4d7724d0ed3c8"
+  },
+  "events-s4.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 10,
+   "sha256": "6dba21667aa09c8a6ffa5ad960ef734f8478cd83feb55139f8a7c17632b63eab"
+  },
+  "events-s5.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 11,
+   "sha256": "9dbece5d59243599a6a953a70125afd3657dd7e66f0db062882e72e5637c8d6f"
+  },
+  "events-s6.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 11,
+   "sha256": "a0958691b9d2c160540fd8dd833a02632257eff621c68529e949804c13dfb145"
+  },
+  "events-s7.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 16,
+   "sha256": "f15c004d3d4481cf6f0aee597d3e4c33420dec122922439d83fce8494ae2d09c"
+  },
+  "events-s8.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 18,
+   "sha256": "93b68a060eeb45336e21c5bade88ae04eabdf6ddbf23238300bc09fb952fe001"
+  },
+  "events-s9.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 11,
+   "sha256": "ef2b6af9133229e6bdfd58a76cc5044ef2d453854a606087edaf019d4b7018c5"
+  }
+ },
+ "removed": [],
+ "render_seed": 101,
+ "seed": null,
+ "targets": [
+  {
+   "event": "i1",
+   "field": "issued_key",
+   "scenario": "s1",
+   "state": "absent"
+  },
+  {
+   "event": "q2",
+   "field": "access_key",
+   "scenario": "s4",
+   "state": "empty"
+  },
+  {
+   "event": "a2",
+   "field": "access_key",
+   "scenario": "s2",
+   "state": "null"
+  },
+  {
+   "event": "i1",
+   "field": "principal_id",
+   "scenario": "s7",
+   "state": "absent"
+  }
+ ],
+ "type": "drop-field"
+}

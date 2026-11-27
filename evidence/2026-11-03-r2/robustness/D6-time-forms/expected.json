@@ -1,0 +1,22 @@
+{
+ "counts": {
+  "events_sharing_a_timestamp": 2,
+  "exact_origin_links": 1
+ },
+ "creation_dates": {
+  "t1": "2026-04-01T10:00:00Z"
+ },
+ "event_times": {
+  "t1": "2026-04-01T10:01:00Z"
+ },
+ "exit": 0,
+ "notes": {
+  "t-issue": "expiration_unparsed_no_timezone"
+ },
+ "origins": {
+  "TIMEKEY0000000000001": {
+   "category": "EXACT_KEY_JOIN"
+  }
+ },
+ "state": "complete"
+}

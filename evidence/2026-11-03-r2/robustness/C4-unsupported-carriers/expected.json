@@ -1,0 +1,9 @@
+{
+ "exit": 2,
+ "input_errors": {
+  "array.json": "unsupported_carrier",
+  "lake.json": "unsupported_carrier",
+  "lookup.json": "unsupported_carrier"
+ },
+ "state": "incomplete"
+}

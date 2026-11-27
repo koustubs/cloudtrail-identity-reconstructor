@@ -1,0 +1,67 @@
+name: ci
+
+on:
+  push:
+    branches: [main, update, fix]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  unit:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python scripts/bootstrap.py --venv .venv
+      - run: .venv/bin/python -m pytest tests/unit -rs
+
+  experiment:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.13"
+      - run: python scripts/bootstrap.py --venv .venv
+      - run: .venv/bin/python -m pytest tests/integration -rs
+      - name: full suite v2 and independent check
+        run: |
+          mkdir -p out
+          .venv/bin/p08-trace evaluate --suite lab/scenarios/suite-v2.json --output out/evaluation-ci
+          .venv/bin/p08-trace check-evidence --evidence out/evaluation-ci --output out/check-ci.json --contract lab/contracts/contract-v2.json
+      - name: frozen suite v1 still passes
+        run: |
+          P08_SKIP_SCALE=1 .venv/bin/p08-trace evaluate --suite lab/scenarios/suite-v1.json --output out/evaluation-ci-v1
+          .venv/bin/p08-trace check-evidence --evidence out/evaluation-ci-v1 --output out/check-ci-v1.json --contract lab/contracts/contract-v1.json
+      - name: recheck retained evidence under its own contract
+        run: |
+          for run in evidence/*/run.json; do
+            dir=$(dirname "$run")
+            contract=$(.venv/bin/python -c "import json, sys; print(json.load(open(sys.argv[1]))['contract_file'])" "$run")
+            .venv/bin/p08-trace check-evidence --evidence "$dir" --output "out/check-$(basename "$dir").json" --contract "lab/contracts/$contract"
+          done
+
+  windows-smoke:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.13"
+      - run: python scripts/bootstrap.py --venv .venv
+      - run: .venv\Scripts\python -m pytest tests/unit -rs
+      - run: .venv\Scripts\p08-trace analyse --input tests/fixtures/handwritten/activity.jsonl --input tests/fixtures/handwritten/more-records.json --output out-win

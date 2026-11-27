@@ -1,0 +1,45 @@
+{
+  "ledger": "s7",
+  "title": "an IAM user deleted and recreated under the same name, a renamed user, callers with no principalId, and a caller ARN that contradicts its account",
+  "version": 2,
+  "accounts": ["main", "elsewhere"],
+  "users": {
+    "bob-old": {"account": "main", "ip": "192.0.2.21", "agent": "aws-cli/2.17.1"},
+    "bob-new": {"account": "main", "same_name_as": "bob-old", "ip": "192.0.2.22", "agent": "aws-cli/2.17.1"},
+    "rob": {"account": "main", "renamed": {"t": 400, "to": "robert"}, "ip": "192.0.2.23", "agent": "aws-cli/2.17.1"},
+    "ann": {"account": "main", "ip": "192.0.2.24", "agent": "aws-cli/2.17.1"}
+  },
+  "roles": {"reader": {"account": "main", "path": "/"}},
+  "credentials": {
+    "bob-old-key": {"user": "bob-old"},
+    "bob-new-key": {"user": "bob-new"},
+    "rob-key": {"user": "rob"},
+    "ann-key": {"user": "ann"},
+    "c1": {"role": "reader", "session": "bob-1", "issued_by": "i1"},
+    "c2": {"role": "reader", "session": "bob-2", "issued_by": "i2"},
+    "c3": {"role": "reader", "session": "rob-1", "issued_by": "i3"},
+    "c4": {"role": "reader", "session": "rob-2", "issued_by": "i4"},
+    "c5": {"role": "reader", "session": "ann-1", "issued_by": "i5"},
+    "c6": {"role": "reader", "session": "ann-2", "issued_by": "i6"},
+    "c7": {"role": "reader", "session": "bob-3", "issued_by": "i7"},
+    "c8": {"role": "reader", "session": "ann-3", "issued_by": "i8"}
+  },
+  "events": [
+    {"id": "i1", "kind": "assume_role", "caller": "bob-old-key", "issues": "c1", "t": 0},
+    {"id": "e1", "kind": "call", "credential": "c1", "t": 30, "api": "s3:ListBuckets"},
+    {"id": "i2", "kind": "assume_role", "caller": "bob-new-key", "issues": "c2", "t": 200},
+    {"id": "e2", "kind": "call", "credential": "c2", "t": 230, "api": "s3:ListBuckets"},
+    {"id": "i3", "kind": "assume_role", "caller": "rob-key", "issues": "c3", "t": 300},
+    {"id": "e3", "kind": "call", "credential": "c3", "t": 330, "api": "s3:GetObject"},
+    {"id": "i4", "kind": "assume_role", "caller": "rob-key", "issues": "c4", "t": 500},
+    {"id": "e4", "kind": "call", "credential": "c4", "t": 530, "api": "s3:GetObject"},
+    {"id": "i5", "kind": "assume_role", "caller": "ann-key", "issues": "c5", "t": 600},
+    {"id": "e5", "kind": "call", "credential": "c5", "t": 630, "api": "ec2:DescribeInstances"},
+    {"id": "i6", "kind": "assume_role", "caller": "ann-key", "issues": "c6", "t": 700, "render": {"principal_id": "absent"}},
+    {"id": "e6", "kind": "call", "credential": "c6", "t": 730, "api": "ec2:DescribeInstances"},
+    {"id": "i7", "kind": "assume_role", "caller": "bob-new-key", "issues": "c7", "t": 800, "render": {"principal_id": "absent"}},
+    {"id": "e7", "kind": "call", "credential": "c7", "t": 830, "api": "s3:ListBuckets"},
+    {"id": "i8", "kind": "assume_role", "caller": "ann-key", "issues": "c8", "t": 900, "caller_arn_account": "elsewhere"},
+    {"id": "e8", "kind": "call", "credential": "c8", "t": 930, "api": "ec2:DescribeInstances"}
+  ]
+}

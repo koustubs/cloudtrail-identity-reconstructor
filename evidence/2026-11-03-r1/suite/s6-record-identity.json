@@ -1,0 +1,27 @@
+{
+  "ledger": "s6",
+  "title": "repeated delivery, a cross-account issuance seen from both accounts, a conflicting copy, and activity that contradicts its issuance",
+  "version": 1,
+  "accounts": ["hub", "spoke"],
+  "users": {"gina": {"account": "hub", "ip": "192.0.2.9", "agent": "aws-cli/2.17.1"}},
+  "roles": {
+    "spoke-reader": {"account": "spoke", "path": "/x-acct/"},
+    "hub-ops": {"account": "hub", "path": "/"},
+    "decoy-role": {"account": "hub", "path": "/"}
+  },
+  "credentials": {
+    "gina-key": {"user": "gina"},
+    "c1": {"role": "spoke-reader", "session": "gina-x", "issued_by": "i1"},
+    "c2": {"role": "hub-ops", "session": "gina-ops", "issued_by": "i2", "contradicted": true}
+  },
+  "events": [
+    {"id": "i1", "kind": "assume_role", "caller": "gina-key", "issues": "c1", "t": 0, "region": "us-east-1", "views": "both_accounts"},
+    {"id": "v1", "kind": "call", "credential": "c1", "t": 30, "region": "us-east-1", "api": "s3:ListBuckets", "deliveries": 2},
+    {"id": "v2", "kind": "call", "credential": "c1", "t": 60, "region": "us-east-1", "api": "s3:GetObject"},
+    {"id": "v3", "kind": "call", "credential": "c1", "t": 90, "region": "eu-central-1", "api": "s3:GetObject"},
+    {"id": "v4", "kind": "call", "credential": "c1", "t": 120, "region": "us-east-1", "api": "s3:PutObject", "conflict_copy": true},
+    {"id": "i2", "kind": "assume_role", "caller": "gina-key", "issues": "c2", "t": 200, "region": "us-east-1"},
+    {"id": "w1", "kind": "call", "credential": "c2", "t": 230, "region": "us-east-1", "api": "ssm:GetParameter", "assert_role": "decoy-role"},
+    {"id": "w2", "kind": "call", "credential": "c2", "t": 260, "region": "us-east-1", "api": "ssm:GetParameter", "assert_role": "decoy-role"}
+  ]
+}

@@ -1,0 +1,48 @@
+{
+ "condition": "relabel-s303",
+ "duplicates": [],
+ "field_changes": [],
+ "files": {
+  "events-s1.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 7,
+   "sha256": "d8de458b5f09d0fe95f316d5f7773eb360fbda9bb69336c6a8a38ffb9122d98d"
+  },
+  "events-s2.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 8,
+   "sha256": "dd6d1a759967a7f360562de56a85b9336b9deabac90ccdf756ff0e3584222f93"
+  },
+  "events-s3.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 8,
+   "sha256": "566c6a67bcfd9f08cbcfc6f068b158136b8443b1894cf7cefa7d4050a43e3d36"
+  },
+  "events-s4.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 10,
+   "sha256": "42225b091dc517351cced3f5b1bdd0d6e856163302212172cad43a9966936a25"
+  },
+  "events-s5.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 11,
+   "sha256": "c23f7cf4912af9866a6c30062ceaf88fd313e3e01adb23a6173380e54d9e8d28"
+  },
+  "events-s6.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 11,
+   "sha256": "54f4d9ba86f6fa0c314b3cd4f426545393248636c33529503d7e9d4b7eb8a601"
+  }
+ },
+ "removed": [],
+ "render_seed": 303,
+ "seed": 303,
+ "style": "alternate",
+ "type": "relabel"
+}

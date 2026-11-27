@@ -1,0 +1,23 @@
+{
+  "ledger": "s2",
+  "title": "two overlapping sessions with the same role and session name but different keys",
+  "version": 1,
+  "accounts": ["main"],
+  "users": {"bob": {"account": "main", "ip": "198.51.100.20", "agent": "Boto3/1.34.0"}},
+  "roles": {"reader": {"account": "main", "path": "/"}},
+  "credentials": {
+    "bob-key": {"user": "bob"},
+    "c1": {"role": "reader", "session": "nightly", "issued_by": "i1"},
+    "c2": {"role": "reader", "session": "nightly", "issued_by": "i2"}
+  },
+  "events": [
+    {"id": "i1", "kind": "assume_role", "caller": "bob-key", "issues": "c1", "t": 0, "region": "us-east-1"},
+    {"id": "i2", "kind": "assume_role", "caller": "bob-key", "issues": "c2", "t": 5, "region": "us-east-1"},
+    {"id": "a1", "kind": "call", "credential": "c1", "t": 10, "region": "us-east-1", "api": "s3:GetObject"},
+    {"id": "b1", "kind": "call", "credential": "c2", "t": 12, "region": "us-east-1", "api": "s3:GetObject"},
+    {"id": "a2", "kind": "call", "credential": "c1", "t": 20, "region": "us-east-1", "api": "s3:ListBuckets"},
+    {"id": "b2", "kind": "call", "credential": "c2", "t": 22, "region": "us-east-1", "api": "s3:ListBuckets"},
+    {"id": "a3", "kind": "call", "credential": "c1", "t": 30, "region": "us-east-1", "api": "dynamodb:Scan"},
+    {"id": "b3", "kind": "call", "credential": "c2", "t": 32, "region": "us-east-1", "api": "dynamodb:Scan"}
+  ]
+}

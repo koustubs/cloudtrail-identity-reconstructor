@@ -1,0 +1,29 @@
+{
+  "ledger": "s5",
+  "title": "activity keys absent, empty and null; an issuance without its response key; two failed AssumeRole calls",
+  "version": 1,
+  "accounts": ["main"],
+  "users": {"frank": {"account": "main", "ip": "203.0.113.77", "agent": "aws-sdk-go-v2/1.30.0"}},
+  "roles": {"audit": {"account": "main", "path": "/"}},
+  "credentials": {
+    "frank-key": {"user": "frank"},
+    "c1": {"role": "audit", "session": "audit-a", "issued_by": "i1"},
+    "c2": {"role": "audit", "session": "audit-b", "issued_by": "i2"},
+    "cx": {"role": "audit", "session": "audit-c", "issued_by": null}
+  },
+  "events": [
+    {"id": "i1", "kind": "assume_role", "caller": "frank-key", "issues": "c1", "t": 0, "region": "us-east-1"},
+    {"id": "k1", "kind": "call", "credential": "c1", "t": 30, "region": "us-east-1", "api": "cloudtrail:LookupEvents"},
+    {"id": "k2", "kind": "call", "credential": "c1", "t": 40, "region": "us-east-1", "api": "s3:ListBuckets", "render": {"access_key": "absent"}},
+    {"id": "k3", "kind": "call", "credential": "c1", "t": 50, "region": "us-east-1", "api": "s3:ListBuckets", "render": {"access_key": "empty"}},
+    {"id": "k4", "kind": "call", "credential": "c1", "t": 60, "region": "us-east-1", "api": "s3:ListBuckets", "render": {"access_key": "null"}},
+    {"id": "i2", "kind": "assume_role", "caller": "frank-key", "issues": "c2", "t": 100, "region": "us-east-1", "render": {"issued_key": "absent"}},
+    {"id": "m1", "kind": "call", "credential": "c2", "t": 130, "region": "us-east-1", "api": "iam:ListUsers"},
+    {"id": "m2", "kind": "call", "credential": "c2", "t": 160, "region": "us-east-1", "api": "iam:ListUsers"},
+    {"id": "i3", "kind": "assume_role", "caller": "frank-key", "role": "audit", "session": "audit-d", "t": 200, "region": "us-east-1",
+     "outcome": "failed", "error_code": "AccessDenied"},
+    {"id": "i4", "kind": "assume_role", "caller": "frank-key", "role": "audit", "session": "audit-c", "t": 250, "region": "us-east-1",
+     "outcome": "failed", "error_code": "AccessDenied", "response_key_of": "cx"},
+    {"id": "n1", "kind": "call", "credential": "cx", "t": 300, "region": "us-east-1", "api": "iam:ListUsers"}
+  ]
+}

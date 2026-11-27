@@ -1,0 +1,24 @@
+{
+ "command": [
+  "p08-trace",
+  "analyse",
+  "--input",
+  "conditions/drop-issuance/inputs/events-s1.json",
+  "--input",
+  "conditions/drop-issuance/inputs/events-s2.json",
+  "--input",
+  "conditions/drop-issuance/inputs/events-s3.json",
+  "--input",
+  "conditions/drop-issuance/inputs/events-s4.json",
+  "--input",
+  "conditions/drop-issuance/inputs/events-s5.json",
+  "--input",
+  "conditions/drop-issuance/inputs/events-s6.json",
+  "--output",
+  "conditions/drop-issuance/analysis"
+ ],
+ "exit_code": 0,
+ "seconds": 0.104,
+ "stderr": "",
+ "stdout": "complete: 50 events, 14 groups, 8 exact origin links -> /home/user/cloudtrail-identity-attribution/evidence/.2026-11-03-r1.9es8wfo2/conditions/drop-issuance/analysis"
+}

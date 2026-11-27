@@ -1,0 +1,78 @@
+{
+  "cases": "cases-v2",
+  "written": "2026-11-03, the cases-v1 list unchanged plus the D7 and D8 cases, expected outcomes typed by hand before they were run",
+  "templates": {
+    "activity": {"eventVersion": "1.08", "userIdentity": {"type": "AssumedRole", "principalId": "AROAROBUST0000000001:rb", "arn": "arn:aws:sts::000044445555:assumed-role/robust-role/rb", "accountId": "000044445555", "accessKeyId": "RBKEY000000000000001", "sessionContext": {"sessionIssuer": {"type": "Role", "principalId": "AROAROBUST0000000001", "arn": "arn:aws:iam::000044445555:role/robust-role", "accountId": "000044445555", "userName": "robust-role"}, "attributes": {"creationDate": "2026-04-01T09:00:00Z", "mfaAuthenticated": "false"}}}, "eventTime": "2026-04-01T09:30:00Z", "eventSource": "s3.amazonaws.com", "eventName": "ListBuckets", "awsRegion": "us-east-1", "sourceIPAddress": "192.0.2.50", "userAgent": "aws-cli/2.17.1", "requestParameters": null, "responseElements": null, "eventID": "rb-activity", "readOnly": true, "eventType": "AwsApiCall", "recipientAccountId": "000044445555"},
+    "issue": {"eventVersion": "1.08", "userIdentity": {"type": "IAMUser", "principalId": "AIDAROBUSTUSER000001", "arn": "arn:aws:iam::000044445555:user/rb-user", "accountId": "000044445555", "accessKeyId": "RBUSERKEY00000000001", "userName": "rb-user"}, "eventTime": "2026-04-01T09:00:00Z", "eventSource": "sts.amazonaws.com", "eventName": "AssumeRole", "awsRegion": "us-east-1", "sourceIPAddress": "192.0.2.50", "userAgent": "aws-cli/2.17.1", "requestParameters": {"roleArn": "arn:aws:iam::000044445555:role/robust-role", "roleSessionName": "rb", "durationSeconds": 3600}, "responseElements": {"credentials": {"accessKeyId": "RBKEY000000000000001", "sessionToken": "synthetic-placeholder-not-a-session-token", "expiration": "Apr 1, 2026, 10:00:00 AM"}, "assumedRoleUser": {"assumedRoleId": "AROAROBUST0000000001:rb", "arn": "arn:aws:sts::000044445555:assumed-role/robust-role/rb"}}, "eventID": "rb-issue", "readOnly": true, "eventType": "AwsApiCall", "recipientAccountId": "000044445555"}
+  },
+  "list": [
+    {"id": "D2-malformed-json", "files": [{"name": "bad.json", "text": "{\"Records\": [{\"eventVersion\": \"1.08\", "}],
+     "expect": {"exit": 2, "state": "incomplete", "input_errors": {"bad.json": "malformed_json"}, "counts": {"unique_events": 0}}},
+    {"id": "D2-mixed-lines", "files": [{"name": "mixed.jsonl", "lines": [
+        {"from": "activity", "set": {"/eventID": "ok-1"}},
+        {"build": "bad_utf8"},
+        {"raw": "{\"eventID\": \"x\", \"eventID\": \"y\"}"},
+        {"raw": "{\"eventVersion\": \"1.08\", \"value\": NaN}"},
+        {"raw": "{\"eventVersion\": \"1.08\", \"value\": 1e999}"},
+        {"from": "activity", "set": {"/eventID": "bad-time-type", "/eventTime": 12345}},
+        {"from": "activity", "remove": ["/eventID"]},
+        {"from": "activity", "set": {"/eventID": "ok-2", "/eventTime": "2026-04-01T09:31:00Z"}}]}],
+     "expect": {"exit": 0, "state": "partial", "counts": {"unique_events": 2, "credential_groups": 1},
+                "rejected_by_code": {"invalid_utf8": 1, "duplicate_key": 1, "non_finite_number": 1, "number_overflow": 1, "wrong_type": 1, "missing_field": 1}}},
+    {"id": "D2-size-and-depth", "files": [{"name": "big.jsonl", "lines": [
+        {"from": "activity", "set": {"/eventID": "ok-1"}},
+        {"build": "deep", "depth": 100},
+        {"build": "unterminated", "bytes": 1500000},
+        {"build": "padded", "from": "activity", "bytes": 2600000},
+        {"from": "activity", "set": {"/eventID": "ok-2"}}]}],
+     "expect": {"exit": 0, "state": "partial", "counts": {"unique_events": 2},
+                "rejected_by_code": {"too_deep": 1, "malformed_json": 1, "event_too_large": 1}}},
+    {"id": "D3-gzip-truncated", "files": [
+        {"name": "cut.json.gz", "gzip": true, "corrupt": "truncate", "records": [{"from": "activity", "set": {"/eventID": "g1"}}, {"from": "activity", "set": {"/eventID": "g2"}}, {"from": "issue"}]},
+        {"name": "fine.json", "records": [{"from": "activity", "set": {"/eventID": "g4"}}]}],
+     "expect": {"exit": 2, "state": "incomplete", "input_errors": {"cut.json.gz": "gzip_truncated"}, "counts": {"unique_events": 1}}},
+    {"id": "D3-gzip-bad-crc", "files": [
+        {"name": "crc.json.gz", "gzip": true, "corrupt": "crc", "records": [{"from": "activity"}]}],
+     "expect": {"exit": 2, "state": "incomplete", "input_errors": {"crc.json.gz": "gzip_bad_crc"}, "counts": {"unique_events": 0}}},
+    {"id": "D3-gzip-oversized", "files": [{"name": "bomb.json.gz", "bomb_mib": 40}],
+     "expect": {"exit": 2, "state": "incomplete", "input_errors": {"bomb.json.gz": "decompressed_too_large"}}},
+    {"id": "C4-unsupported-carriers", "files": [
+        {"name": "lookup.json", "lookup_wrapper": {"from": "activity"}},
+        {"name": "array.json", "text": "[{\"eventID\": \"a\"}]"},
+        {"name": "lake.json", "text": "{\"QueryResultRows\": [], \"QueryStatistics\": {}}"}],
+     "expect": {"exit": 2, "state": "incomplete", "input_errors": {"lookup.json": "unsupported_carrier", "array.json": "unsupported_carrier", "lake.json": "unsupported_carrier"}}},
+    {"id": "C4-out-of-profile", "files": [{"name": "mixed.json", "records": [
+        {"from": "activity", "set": {"/eventID": "svc", "/userIdentity": {"type": "AWSService", "invokedBy": "lambda.amazonaws.com"}}},
+        {"from": "activity", "set": {"/eventID": "root", "/userIdentity": {"type": "Root", "principalId": "000044445555", "arn": "arn:aws:iam::000044445555:root", "accountId": "000044445555", "accessKeyId": "ROOTKEY0000000000001"}}},
+        {"from": "issue", "set": {"/eventID": "web", "/eventName": "AssumeRoleWithWebIdentity", "/userIdentity": {"type": "WebIdentityUser", "principalId": "accounts.example.com:app:user-1", "userName": "user-1", "identityProvider": "accounts.example.com"}, "/responseElements/credentials/accessKeyId": "WEBKEY00000000000001"}},
+        {"from": "activity", "set": {"/eventID": "uses-web", "/userIdentity/accessKeyId": "WEBKEY00000000000001"}},
+        {"from": "activity", "set": {"/eventID": "v2", "/eventVersion": "2.0"}}]}],
+     "expect": {"exit": 0, "state": "complete", "out_of_scope_by_code": {"unsupported_major_version": 1},
+                "counts": {"events_by_identity_type": {"AWSService": 1, "AssumedRole": 1, "Root": 1, "WebIdentityUser": 1}, "exact_origin_links": 0, "parent_links": 0},
+                "origins": {"WEBKEY00000000000001": {"category": "UNRESOLVED", "reason": "issuance_api_outside_profile"}}}},
+    {"id": "D6-time-forms", "files": [{"name": "time.json", "records": [
+        {"from": "issue", "set": {"/eventID": "t-issue", "/eventTime": "2026-04-01T10:00:00Z", "/responseElements/credentials/accessKeyId": "TIMEKEY0000000000001", "/responseElements/credentials/expiration": "Apr 1, 2026, 11:00:00 AM"}},
+        {"from": "activity", "set": {"/eventID": "t1", "/eventTime": "2026-04-01T15:31:00+05:30", "/userIdentity/accessKeyId": "TIMEKEY0000000000001", "/userIdentity/sessionContext/attributes/creationDate": "20260401T100000Z"}},
+        {"from": "activity", "set": {"/eventID": "t2", "/eventTime": "2026-04-01T10:01:00Z", "/userIdentity/accessKeyId": "TIMEKEY0000000000001", "/userIdentity/sessionContext/attributes/creationDate": "2026-04-01T10:00:00Z"}}]}],
+     "expect": {"exit": 0, "state": "complete", "counts": {"events_sharing_a_timestamp": 2, "exact_origin_links": 1},
+                "event_times": {"t1": "2026-04-01T10:01:00Z"}, "creation_dates": {"t1": "2026-04-01T10:00:00Z"},
+                "notes": {"t-issue": "expiration_unparsed_no_timezone"},
+                "origins": {"TIMEKEY0000000000001": {"category": "EXACT_KEY_JOIN"}}}},
+    {"id": "C1-conflicting-copies", "files": [
+        {"name": "first.json", "records": [{"from": "issue", "set": {"/eventID": "rc-iss"}}, {"from": "activity", "set": {"/eventID": "rc-act"}}, {"from": "activity", "set": {"/eventID": "rc-ok"}}]},
+        {"name": "second.json", "records": [{"from": "issue", "set": {"/eventID": "rc-iss", "/responseElements/credentials/accessKeyId": "OTHERKEY000000000009"}}, {"from": "activity", "set": {"/eventID": "rc-act", "/userIdentity/accessKeyId": "OTHERKEY000000000009"}}]}],
+     "expect": {"exit": 0, "state": "complete", "conflicted": ["rc-act", "rc-iss"], "counts": {"conflicted_event_ids": 2},
+                "origins": {"RBKEY000000000000001": {"category": "CONFLICTED", "reason": "record_conflict"}}}},
+    {"id": "C1-conflicting-copies-reversed", "same_as": "C1-conflicting-copies", "reverse_files": true},
+    {"id": "C3-account-contradiction", "files": [{"name": "c3.json", "records": [
+        {"from": "issue"},
+        {"from": "activity", "set": {"/eventID": "c3-a", "/userIdentity/sessionContext/sessionIssuer/accountId": "000099998888"}}]}],
+     "expect": {"exit": 0, "state": "complete", "counts": {"exact_origin_links": 0},
+                "origins": {"RBKEY000000000000001": {"category": "CONFLICTED", "reason": "context_conflict"}}}},
+    {"id": "D7-time-out-of-range", "files": [{"name": "range.json", "records": [{"from": "activity", "set": {"/eventID": "low", "/eventTime": "0001-01-01T00:00:00+01:00"}}, {"from": "activity", "set": {"/eventID": "high", "/eventTime": "9999-12-31T23:59:59-01:00"}}, {"from": "activity", "set": {"/eventID": "kept"}}]}], "expect": {"exit": 0, "state": "partial", "rejected_by_code": {"time_out_of_range": 2}, "counts": {"unique_events": 1, "credential_groups": 1}}},
+    {"id": "D7-optional-time-out-of-range", "files": [{"name": "optional.json", "records": [{"from": "issue", "set": {"/eventID": "o-issue", "/responseElements/credentials/expiration": "0001-01-01T00:00:00+01:00"}}, {"from": "activity", "set": {"/eventID": "o-act", "/userIdentity/sessionContext/attributes/creationDate": "9999-12-31T23:59:59-01:00"}}]}], "expect": {"exit": 0, "state": "complete", "counts": {"unique_events": 2, "exact_origin_links": 1}, "notes": {"o-issue": "expiration_out_of_range", "o-act": "creation_date_out_of_range"}, "origins": {"RBKEY000000000000001": {"category": "EXACT_KEY_JOIN"}}}},
+    {"id": "D8-fraction-after-whole-second", "files": [{"name": "after.json", "records": [{"from": "issue", "set": {"/eventID": "f-issue", "/eventTime": "2026-04-01T09:00:00Z"}}, {"from": "activity", "set": {"/eventID": "f-act", "/eventTime": "2026-04-01T09:00:00.250Z"}}]}], "expect": {"exit": 0, "state": "complete", "event_times": {"f-act": "2026-04-01T09:00:00.25Z"}, "origins": {"RBKEY000000000000001": {"category": "EXACT_KEY_JOIN"}}}},
+    {"id": "D8-whole-second-before-fraction", "files": [{"name": "before.json", "records": [{"from": "issue", "set": {"/eventID": "g-issue", "/eventTime": "2026-04-01T09:00:00.500Z"}}, {"from": "activity", "set": {"/eventID": "g-act", "/eventTime": "2026-04-01T09:00:00Z"}}]}], "expect": {"exit": 0, "state": "complete", "origins": {"RBKEY000000000000001": {"category": "CONFLICTED", "reason": "context_conflict"}}}},
+    {"id": "D8-nanoseconds-kept", "files": [{"name": "ns.json", "records": [{"from": "activity", "set": {"/eventID": "n-1", "/eventTime": "2026-04-01T14:30:00.123456789+05:30"}}, {"from": "activity", "set": {"/eventID": "n-2", "/eventTime": "2026-04-01T09:00:00.1234567891Z"}}]}], "expect": {"exit": 0, "state": "partial", "rejected_by_code": {"invalid_time": 1}, "event_times": {"n-1": "2026-04-01T09:00:00.123456789Z"}}}
+  ]
+}

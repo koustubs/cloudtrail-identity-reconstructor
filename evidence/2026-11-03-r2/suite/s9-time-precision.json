@@ -1,0 +1,29 @@
+{
+  "ledger": "s9",
+  "title": "sub-second event times, a UTC offset, and keyless issuances half a second either side of the activity",
+  "version": 2,
+  "accounts": ["main"],
+  "users": {"hal": {"account": "main", "ip": "192.0.2.41", "agent": "aws-sdk-java/2.25.0"}},
+  "roles": {"ops": {"account": "main", "path": "/"}},
+  "credentials": {
+    "hal-key": {"user": "hal"},
+    "c1": {"role": "ops", "session": "h-1", "issued_by": "i1"},
+    "c2": {"role": "ops", "session": "h-2", "issued_by": "i2", "contradicted": true},
+    "c3": {"role": "ops", "session": "h-3", "issued_by": "i3"},
+    "c4": {"role": "ops", "session": "night", "issued_by": "i4", "contradicted": true},
+    "c5": {"role": "ops", "session": "night", "issued_by": "i5"}
+  },
+  "events": [
+    {"id": "i1", "kind": "assume_role", "caller": "hal-key", "issues": "c1", "t": 0},
+    {"id": "a1", "kind": "call", "credential": "c1", "t": 0.5, "api": "ssm:GetParameter"},
+    {"id": "i2", "kind": "assume_role", "caller": "hal-key", "issues": "c2", "t": 100.5},
+    {"id": "b1", "kind": "call", "credential": "c2", "t": 100, "api": "ssm:GetParameter"},
+    {"id": "i3", "kind": "assume_role", "caller": "hal-key", "issues": "c3", "t": 200, "tz": "+05:30"},
+    {"id": "x1", "kind": "call", "credential": "c3", "t": 200, "api": "ssm:GetParameter"},
+    {"id": "x2", "kind": "call", "credential": "c3", "t": 260.25, "tz": "-03:00", "api": "ssm:GetParameter"},
+    {"id": "i5", "kind": "assume_role", "caller": "hal-key", "issues": "c5", "t": 299.75, "render": {"issued_key": "absent"}},
+    {"id": "i4", "kind": "assume_role", "caller": "hal-key", "issues": "c4", "t": 300.5, "render": {"issued_key": "absent"}},
+    {"id": "d1", "kind": "call", "credential": "c4", "t": 300, "api": "ssm:GetParameter"},
+    {"id": "e1", "kind": "call", "credential": "c5", "t": 330, "api": "ssm:GetParameter"}
+  ]
+}

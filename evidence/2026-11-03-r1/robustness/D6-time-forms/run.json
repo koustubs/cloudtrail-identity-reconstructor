@@ -1,0 +1,14 @@
+{
+ "command": [
+  "p08-trace",
+  "analyse",
+  "--input",
+  "robustness/D6-time-forms/inputs/time.json",
+  "--output",
+  "robustness/D6-time-forms/analysis"
+ ],
+ "exit_code": 0,
+ "seconds": 0.094,
+ "stderr": "",
+ "stdout": "complete: 3 events, 1 groups, 1 exact origin links -> /home/user/cloudtrail-identity-attribution/evidence/.2026-11-03-r1.9es8wfo2/robustness/D6-time-forms/analysis"
+}

@@ -1,0 +1,145 @@
+{
+ "condition": "loss-10-s101",
+ "duplicates": [],
+ "field_changes": [],
+ "files": {
+  "events-s1.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 6,
+   "sha256": "5da14609449608fcbd3bc3af71952c63291afe2e75526ce8f7e5f1a3e36b91c2"
+  },
+  "events-s2.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 7,
+   "sha256": "b66f2e60397ad2a81ec425fcaa39b58bbd66974115bf76d5b3bbec7ea8593a0e"
+  },
+  "events-s3.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 7,
+   "sha256": "bfee2d84f07d23e7559109a972a2ad111f8ceea4854a07d51b103122ee288656"
+  },
+  "events-s4.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 9,
+   "sha256": "5e531bd1d06a0c716f3321337200e2582ff38a4d08f90ed06353f5e3bacd95a4"
+  },
+  "events-s5.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 10,
+   "sha256": "d648dafc990d35d95fd9f849bac0b7d365661a9db4a1a6c3ce62f67b028dd2e4"
+  },
+  "events-s6.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 9,
+   "sha256": "463f3990e13ea503c656edafeb9f96feca6d9e8154c6895dfa282f429936731c"
+  },
+  "events-s7.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 14,
+   "sha256": "69a6191344768ab16361e6a6966cef354806bc00c67d968ec886ae695708f93a"
+  },
+  "events-s8.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 16,
+   "sha256": "5fcf4ec5858ef22337ab3d5cfbccb1acaa7b57e82dc3c748b28f203e8e6d517d"
+  },
+  "events-s9.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 10,
+   "sha256": "de720a12df9a3ff0e666806660a574881cc02cf4f5551904132996d975f06d05"
+  }
+ },
+ "rate": 0.1,
+ "removed": [
+  {
+   "event_id": "18e34510-0085-581d-6285-cb2394f9b760",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "a6",
+   "scenario": "s1"
+  },
+  {
+   "event_id": "0f7c5891-5c87-0f64-6bbf-30b18b774553",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "b3",
+   "scenario": "s2"
+  },
+  {
+   "event_id": "f248f587-6ced-cabf-00cb-a579947aa7e9",
+   "identity_type": "IAMUser",
+   "kind": "issuance",
+   "logical": "i2",
+   "scenario": "s3"
+  },
+  {
+   "event_id": "d543e05e-d919-b522-48ef-3d01547ca215",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "r2",
+   "scenario": "s4"
+  },
+  {
+   "event_id": "4184ba53-9285-a91e-7566-f10dcadc7d6c",
+   "identity_type": "IAMUser",
+   "kind": "issuance",
+   "logical": "i4",
+   "scenario": "s5"
+  },
+  {
+   "event_id": "a85068cc-b8b5-9a0b-71e6-cfdb1944b9d0",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "v1",
+   "scenario": "s6"
+  },
+  {
+   "event_id": "5fb224a0-1939-d1f2-991f-d9a565c531f0",
+   "identity_type": "IAMUser",
+   "kind": "issuance",
+   "logical": "i4",
+   "scenario": "s7"
+  },
+  {
+   "event_id": "ac925f49-88e6-369e-25b3-b4fcd6912709",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "e4",
+   "scenario": "s7"
+  },
+  {
+   "event_id": "69bfd786-e056-c1b7-3391-baf6305e3fff",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "v4",
+   "scenario": "s8"
+  },
+  {
+   "event_id": "40cc30e9-d8aa-c24d-c71a-ef715a9c6166",
+   "identity_type": "AWSAccount",
+   "kind": "issuance",
+   "logical": "i5",
+   "scenario": "s8"
+  },
+  {
+   "event_id": "04d4e67b-4434-089c-64f8-1b4e9635d7f7",
+   "identity_type": "AssumedRole",
+   "kind": "activity",
+   "logical": "d1",
+   "scenario": "s9"
+  }
+ ],
+ "render_seed": 101,
+ "sampling": "per scenario, round(rate * n) distinct eventIDs are drawn without replacement with random.Random(f'loss:{rate}:{seed}:{scenario}') from the eventIDs in ledger order; every copy of a drawn eventID is removed",
+ "seed": 101,
+ "type": "loss"
+}

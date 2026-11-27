@@ -1,0 +1,12 @@
+{
+ "counts": {
+  "unique_events": 2
+ },
+ "exit": 0,
+ "rejected_by_code": {
+  "event_too_large": 1,
+  "malformed_json": 1,
+  "too_deep": 1
+ },
+ "state": "partial"
+}

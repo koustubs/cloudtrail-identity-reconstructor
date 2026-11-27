@@ -1,0 +1,183 @@
+{
+ "condition": "duplicated-s303",
+ "duplicates": [
+  {
+   "event_id": "3020f157-4f5b-36a0-eb2b-d58173fc598c",
+   "file": "overlap.jsonl"
+  },
+  {
+   "event_id": "e2ba73d0-4815-b2fb-20a0-cff51cccd7f2",
+   "file": "overlap.jsonl"
+  },
+  {
+   "event_id": "c417bc18-f013-d886-f812-b7318300b91a",
+   "file": "overlap.jsonl"
+  },
+  {
+   "event_id": "9ecfda60-6295-7b6c-10d2-4e2885ef96da",
+   "file": "overlap.jsonl"
+  },
+  {
+   "event_id": "baa0a6a7-c941-7864-6d03-d30bec4663bc",
+   "file": "overlap.jsonl"
+  },
+  {
+   "event_id": "277f509b-dd5b-a2d7-71de-99d3fc30d93e",
+   "file": "overlap.jsonl"
+  },
+  {
+   "event_id": "ccac637f-0052-8fd7-067e-790c4b053751",
+   "file": "overlap.jsonl"
+  },
+  {
+   "event_id": "f53e8442-ea74-25fe-2c8c-2ca75024d3ed",
+   "file": "overlap.jsonl"
+  },
+  {
+   "event_id": "0f7c5891-5c87-0f64-6bbf-30b18b774553",
+   "file": "overlap.jsonl"
+  },
+  {
+   "event_id": "49bfce45-6e63-fb28-79f2-2fee4db16efb",
+   "file": "overlap.jsonl"
+  },
+  {
+   "event_id": "ec8fd3df-4be8-de8a-309a-5ab29838c7e4",
+   "file": "overlap.jsonl"
+  },
+  {
+   "event_id": "da7f08a5-c56b-9d4c-1cf5-62820a91cee1",
+   "file": "overlap.jsonl"
+  },
+  {
+   "event_id": "8937568a-2337-d3e2-9bdc-7e2fa4a208b0",
+   "file": "overlap.jsonl"
+  },
+  {
+   "event_id": "04d4e67b-4434-089c-64f8-1b4e9635d7f7",
+   "file": "overlap.jsonl"
+  },
+  {
+   "event_id": "e2bcc85b-4cbe-1423-c040-fcb8f0d71199",
+   "file": "overlap.jsonl"
+  },
+  {
+   "event_id": "20596819-e38f-4054-61d4-49ce22dc2909",
+   "file": "overlap.jsonl"
+  },
+  {
+   "event_id": "79c7ab79-3195-97e9-6163-7249a79239b0",
+   "file": "overlap.jsonl"
+  },
+  {
+   "event_id": "82c49105-efa5-a6a1-de4d-d53cbea7d1af",
+   "file": "overlap.jsonl"
+  },
+  {
+   "event_id": "e6ddd892-abaf-8a3e-b292-a8d022bf9928",
+   "file": "overlap.jsonl"
+  },
+  {
+   "event_id": "d52cd932-84d6-6c84-538c-77d90858f9d4",
+   "file": "overlap.jsonl"
+  },
+  {
+   "event_id": "4184ba53-9285-a91e-7566-f10dcadc7d6c",
+   "file": "overlap.jsonl"
+  },
+  {
+   "event_id": "184f9dd7-9d5f-02a2-3023-320affae6b0e",
+   "file": "overlap.jsonl"
+  },
+  {
+   "event_id": "18866402-4de1-964e-01b5-3261485b7548",
+   "file": "overlap.jsonl"
+  },
+  {
+   "event_id": "9dd4da34-2c62-a8df-f8c9-a3b2d174cff3",
+   "file": "overlap.jsonl"
+  },
+  {
+   "event_id": "70fb2f44-7d2c-5c62-1086-bc6a54f018f1",
+   "file": "overlap.jsonl"
+  }
+ ],
+ "field_changes": [],
+ "files": {
+  "events-s1-again.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 7,
+   "sha256": "cf5cf6e23134bdf1ecbec52420ef0d5106b2ec18c35dd1a6ff0cb013eaa644fd"
+  },
+  "events-s1.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 7,
+   "sha256": "cf5cf6e23134bdf1ecbec52420ef0d5106b2ec18c35dd1a6ff0cb013eaa644fd"
+  },
+  "events-s2.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 8,
+   "sha256": "05f5a664ccb91f44ceee847a5cef74287a76318b39657a14376618fce0a476d3"
+  },
+  "events-s3.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 8,
+   "sha256": "9e230ecb7fec04c27278de58699ae238c5d1317e2209460a79b4d7724d0ed3c8"
+  },
+  "events-s4.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 10,
+   "sha256": "897277854f0edb0c301f3bdd56bc73e92b11e3b875864e5503c83214e7597ffe"
+  },
+  "events-s5.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 11,
+   "sha256": "9dbece5d59243599a6a953a70125afd3657dd7e66f0db062882e72e5637c8d6f"
+  },
+  "events-s6.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 11,
+   "sha256": "a0958691b9d2c160540fd8dd833a02632257eff621c68529e949804c13dfb145"
+  },
+  "events-s7.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 16,
+   "sha256": "56ee83399c34f32ddfd3dcfa7eb1e9a81603f1f5d3c402a3fdeefa3133ae207e"
+  },
+  "events-s8.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 18,
+   "sha256": "93b68a060eeb45336e21c5bade88ae04eabdf6ddbf23238300bc09fb952fe001"
+  },
+  "events-s9.json": {
+   "carrier": "records",
+   "gzip": false,
+   "records": 11,
+   "sha256": "ef2b6af9133229e6bdfd58a76cc5044ef2d453854a606087edaf019d4b7018c5"
+  },
+  "overlap.jsonl": {
+   "carrier": "jsonl",
+   "gzip": false,
+   "records": 25,
+   "sha256": "f5be2dffa90507c15662db104514f9960ecd6babb28cfa7aed7ce7fd7cfb213d"
+  }
+ },
+ "fraction": 0.25,
+ "removed": [],
+ "render_seed": 101,
+ "repeated_file": {
+  "repeated_file": "events-s1-again.json",
+  "same_bytes_as": "events-s1.json"
+ },
+ "seed": 303,
+ "type": "duplicated"
+}

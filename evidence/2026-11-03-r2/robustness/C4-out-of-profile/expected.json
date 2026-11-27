@@ -1,0 +1,23 @@
+{
+ "counts": {
+  "events_by_identity_type": {
+   "AWSService": 1,
+   "AssumedRole": 1,
+   "Root": 1,
+   "WebIdentityUser": 1
+  },
+  "exact_origin_links": 0,
+  "parent_links": 0
+ },
+ "exit": 0,
+ "origins": {
+  "WEBKEY00000000000001": {
+   "category": "UNRESOLVED",
+   "reason": "issuance_api_outside_profile"
+  }
+ },
+ "out_of_scope_by_code": {
+  "unsupported_major_version": 1
+ },
+ "state": "complete"
+}
